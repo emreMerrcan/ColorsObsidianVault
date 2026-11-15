@@ -4,6 +4,12 @@
 
 (bembeyaz bir sonsuzluğu anlat, ardından ortasında kıvılcım gibi açan tek yaşam belirtisi, yaşbahar çiçeği, ve zamana yenilmiş her şey geri hayata tutunur, tabiat nefes alır, donmuş kalbi çözünür atmaya devam eder, sonraki paragrafta bu çiçeğin nasıl bayramda açtığı ve içinde o gücü barındırdığından bahset. Bucaksız dağların ve karın olduğu memlekettee... diyerekte konuyu doğuma bağla.)
 
+((Pahinaz daha part birde elindeki kelebeği serçeğe çevirip onu gözetlemeye yollar. Abalı ana sürekli böyle tedaviler ve küçük dokunuşlar yapmaktadır (ulmakı çok daha korkunç yapıyor bunlar)  (kargalılar sınırsız kullanımdan ötürü hor görülür
+
+Ilman kartal eğitmeni olacak ve Asena'ya haberini kartalla iletecek.))
+
+
+
 Van’Asen yolculuğu Ayazan adındaki dağlık bir memlekette başladı. Rüzgârı daima kuzeyden esen, asla da dinmeyen bir köyde.
 
 (mişten du ya geçiceksin zaman kipi) Beklenen gün ise yaşbaharların açışına denk gelmiş. Bir bayram sabahına uyanan Ferya Hanım’ın günü, öğlen vakti başlayan erken ve beklenmedik doğumla ızdıraplı bir yaşam mücadelesine dönüşmüş. Sancılı doğumu gün boyu sürmüş. Yaşbahar hasadından dönen köylülerin toyuk ateşi etrafında söyledikleri şarkıları odasının penceresinden işitiyormuş. Kadın resmen canını teslim ediyormuş çünkü bu ilk gebeliğiymiş. Kanama arttıkça kadının çığlıkları başında bekleyen kocasının dualarını bastırır olmuş. Eşi başında dualar ediyor, ebeler onu hayata tutundurmak için bildikleri tüm kocakarı yöntemlerini kullanıyorlardı. Ancak çok kan dökülmüş, tiz çığlıklar cansız debelenmelere, nihayetinde tamamen bir bilinçsizliğe düşmüştü. Ebeler annenin sağ çıkamayacağını anlayınca yalnız bebeği kurtarmaya uğraşmışlar. Kadının vücudu bembeyaz kesilip ruhu söndü. Neticede bir yaşamın doğması için, bir diğerinin yutulması gerekiyordu.

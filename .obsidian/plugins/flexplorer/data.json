@@ -1993,6 +1993,7 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "Karakter Çalışmaları",
         "Arşiv",
         "Asena Kitap Notları.md",
         "Kapak, Arka Kapak ve Ön söz.md",
@@ -2041,7 +2042,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1793459661036,
-      "mtime": 1794167901911
+      "mtime": 1794491983570
     },
     "Kitaplar/Yaşbahar Mucizesi/Kısım 5 - Bağlar Kökü.md": {
       "isPinned": false,
@@ -2764,7 +2765,9 @@
       "isPinned": false,
       "isHidden": false,
       "sortOrder": "custom",
-      "customOrder": [],
+      "customOrder": [
+        "Notlar.md"
+      ],
       "ctime": 1794144623406,
       "mtime": 1794144623406
     },
@@ -2772,7 +2775,9 @@
       "isPinned": false,
       "isHidden": false,
       "sortOrder": "custom",
-      "customOrder": [],
+      "customOrder": [
+        "Notlar.md"
+      ],
       "ctime": 1794144628722,
       "mtime": 1794144628722
     },
@@ -2856,19 +2861,20 @@
     "Kitaplar/Renksiz/Eski Arşiv": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "2. Taslak",
         "3. Taslak",
         "4. Taslak",
         "Lise Dönemi Diğerleri"
       ],
-      "sortOrder": "custom",
       "ctime": 1794428480035,
       "mtime": 1794428480035
     },
     "Kitaplar/Renksiz/Eski Arşiv/2. Taslak": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "2nd Edition.md",
         "(eski) 0- Son.md",
@@ -2892,23 +2898,23 @@
         "24- Kontak.md",
         "25- İğne İzi.md"
       ],
-      "sortOrder": "custom",
       "ctime": 1794428490726,
       "mtime": 1794428490726
     },
     "Kitaplar/Renksiz/Eski Arşiv/3. Taslak": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "3th Edition.md"
       ],
-      "sortOrder": "custom",
       "ctime": 1794428502866,
       "mtime": 1794428502866
     },
     "Kitaplar/Renksiz/Eski Arşiv/4. Taslak": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "0- An.md",
         "1- Ziyaret.md",
@@ -2925,13 +2931,13 @@
         "12- İstihza.md",
         "13- Devrim.md"
       ],
-      "sortOrder": "custom",
       "ctime": 1794428518781,
       "mtime": 1794428518781
     },
     "Kitaplar/Renksiz/Eski Arşiv/Lise Dönemi Diğerleri": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "Özel Diyaloglar.md",
         "NICK'S STORY.md",
@@ -2940,7 +2946,6 @@
         "REWORK ARŞİVİ.md",
         "REWORK ALANI.md"
       ],
-      "sortOrder": "custom",
       "ctime": 1794428529073,
       "mtime": 1794428529073
     },
@@ -3259,6 +3264,7 @@
     "Kitaplar/Kısa Hikayeler/Eski Arşiv": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "Kara Mesih.md",
         "Shifting (Değişken).md",
@@ -3280,7 +3286,6 @@
         "Simyacının Hayatı.md",
         "Daimi Vahşet.md"
       ],
-      "sortOrder": "custom",
       "ctime": 1794431162081,
       "mtime": 1794431162081
     },
@@ -3365,10 +3370,10 @@
     "Kitaplar/Yaşbahar Mucizesi/Arşiv": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "2024 Temmuz hikaye planı.md"
       ],
-      "sortOrder": "custom",
       "ctime": 1794431575224,
       "mtime": 1794431575224
     },
@@ -3381,16 +3386,16 @@
     "Kitaplar/Kısa Hikayeler/Eski Arşiv/Untitled": {
       "isPinned": false,
       "isHidden": false,
-      "customOrder": [],
       "sortOrder": "custom",
+      "customOrder": [],
       "ctime": 1794431665146,
       "mtime": 1794431665146
     },
     "Kitaplar/Kısa Hikayeler/Eski Arşiv/Untitled 1": {
       "isPinned": false,
       "isHidden": false,
-      "customOrder": [],
       "sortOrder": "custom",
+      "customOrder": [],
       "ctime": 1794431688903,
       "mtime": 1794431688903
     },
@@ -3481,16 +3486,17 @@
     "Kitaplar/Xetra": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "Eski Arşiv"
       ],
-      "sortOrder": "custom",
       "ctime": 1794432410862,
       "mtime": 1794432410862
     },
     "Kitaplar/Xetra/Eski Arşiv": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "UYKU.md",
         "0- Çirkin.md",
@@ -3501,7 +3507,6 @@
         "4- Amaçlar Örgüsü.md",
         "NOT.md"
       ],
-      "sortOrder": "custom",
       "ctime": 1794432532542,
       "mtime": 1794432532542
     },
@@ -3592,20 +3597,20 @@
     "Kitaplar/Çekirdek": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "Tanık"
       ],
-      "sortOrder": "custom",
       "ctime": 1794432869252,
       "mtime": 1794432869252
     },
     "Kitaplar/Çekirdek/Tanık": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "Eski Arşiv.md"
       ],
-      "sortOrder": "custom",
       "ctime": 1794432919754,
       "mtime": 1794432919754
     },
@@ -3630,6 +3635,7 @@
     "Kitaplar/Portre/Wattpad Çıktısı": {
       "isPinned": false,
       "isHidden": false,
+      "sortOrder": "custom",
       "customOrder": [
         "Portre Eski.md",
         "1.md",
@@ -3640,7 +3646,6 @@
         "- 7 -.md",
         "- 1 deneysel -.md"
       ],
-      "sortOrder": "custom",
       "ctime": 1794433107930,
       "mtime": 1794433107930
     },
@@ -3697,6 +3702,90 @@
       "isHidden": false,
       "ctime": 1794433541791,
       "mtime": 1794433541791
+    },
+    "Kitaplar/Yaşbahar Mucizesi/Karakter Çalışmaları": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "Han Kılıçları ve Derinkuyu Kahinleri.md",
+        "Kulaksızların Karakteristikleri ve Rhenes Yönetim Sistemi.md",
+        "Hamuroğlan.md",
+        "Pahinaz.md",
+        "Alaz ve Ferya.md",
+        "Gabuk ve Ilumen.md",
+        "Rayan ve İlde.md",
+        "Asena.md",
+        "Sedine.md"
+      ],
+      "ctime": 1794491804390,
+      "mtime": 1794491804390
+    },
+    "Kitaplar/Yaşbahar Mucizesi/Karakter Çalışmaları/Sedine.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1794491818127,
+      "mtime": 1794491985635
+    },
+    "Kitaplar/Yaşbahar Mucizesi/Karakter Çalışmaları/Asena.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1794491823647,
+      "mtime": 1794492001862
+    },
+    "Kitaplar/Yaşbahar Mucizesi/Karakter Çalışmaları/Alaz ve Ferya.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1794491835524,
+      "mtime": 1794491835524
+    },
+    "Kitaplar/Yaşbahar Mucizesi/Karakter Çalışmaları/Gabuk ve Ilumen.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1794491832422,
+      "mtime": 1794491880283
+    },
+    "Kitaplar/Yaşbahar Mucizesi/Karakter Çalışmaları/Pahinaz.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1794491838232,
+      "mtime": 1794491962519
+    },
+    "Kitaplar/Yaşbahar Mucizesi/Karakter Çalışmaları/Rayan ve İlde.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1794491827914,
+      "mtime": 1794491827914
+    },
+    "Kitaplar/Yaşbahar Mucizesi/Karakter Çalışmaları/Hamuroğlan.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1794491888940,
+      "mtime": 1794491934899
+    },
+    "Kitaplar/Yaşbahar Mucizesi/Karakter Çalışmaları/Kulaksızların Karakteristikleri ve Rhenes Yönetim Sistemi.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1794492032608,
+      "mtime": 1794492032608
+    },
+    "Kitaplar/Yaşbahar Mucizesi/Karakter Çalışmaları/Han Kılıçları ve Derinkuyu Kahinleri.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1794492058090,
+      "mtime": 1794492058090
+    },
+    "Kitaplar/Shattering/A/Notlar.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1794492121600,
+      "mtime": 1794492131703
+    },
+    "Kitaplar/Shattering/B/Notlar.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1794492134448,
+      "mtime": 1794492134448
     }
   },
   "showHidden": false,

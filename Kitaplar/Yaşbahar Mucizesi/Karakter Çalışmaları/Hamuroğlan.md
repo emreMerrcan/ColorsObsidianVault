@@ -1,0 +1,1 @@
+Tutkuyla gelişir. Demir ören orijinalle çalışır

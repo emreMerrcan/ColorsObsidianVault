@@ -1,0 +1,1 @@
+Yarısını yitirdiği ruhuyla limitlenmiş bir gece gizi dehası. Zaemphea cadılarının dikkatini çeker

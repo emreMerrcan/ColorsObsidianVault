@@ -1,0 +1,1 @@
+Katip köle ve mavi efendisi
