@@ -1974,6 +1974,8 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "Kuklaların Sahibi.md",
+        "NOTLAR.md",
         "Eski Arşiv",
         "Semavi Kumandan Luis.md",
         "Babel Rebuilt",
@@ -2042,13 +2044,13 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1793459661036,
-      "mtime": 1794491983570
+      "mtime": 1795113418555
     },
     "Kitaplar/Yaşbahar Mucizesi/Kısım 5 - Bağlar Kökü.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1793460608688,
-      "mtime": 1793460608688
+      "mtime": 1795122478544
     },
     "Kitaplar/Yaşbahar Mucizesi/Kısım 6 - Altın Doğuş.md": {
       "isPinned": false,
@@ -2733,6 +2735,7 @@
       "sortOrder": "custom",
       "customOrder": [
         "Eski Arşiv",
+        "Lacey.md",
         "Notlar.md"
       ],
       "ctime": 1794144441629,
@@ -2791,7 +2794,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1794144923350,
-      "mtime": 1794144930549
+      "mtime": 1795122458001
     },
     "Kitaplar/Kısa Hikayeler/Babel Rebuilt": {
       "isPinned": false,
@@ -3488,6 +3491,7 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "Notlar.md",
         "Eski Arşiv"
       ],
       "ctime": 1794432410862,
@@ -3786,6 +3790,30 @@
       "isHidden": false,
       "ctime": 1794492134448,
       "mtime": 1794492134448
+    },
+    "Kitaplar/Renksiz/Lacey.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795122431048,
+      "mtime": 1795122441148
+    },
+    "Kitaplar/Xetra/Notlar.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795122495279,
+      "mtime": 1795122497157
+    },
+    "Kitaplar/Kısa Hikayeler/NOTLAR.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795452458469,
+      "mtime": 1795452530768
+    },
+    "Kitaplar/Kısa Hikayeler/Kuklaların Sahibi.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795995165528,
+      "mtime": 1795995165528
     }
   },
   "showHidden": false,

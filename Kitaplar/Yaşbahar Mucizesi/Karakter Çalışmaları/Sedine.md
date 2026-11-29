@@ -1,3 +1,5 @@
+Vampire countess sedine, aldhamenorda köleler alıp yiyen bir kadın
+
 -Sedine'in direk ruhuna bağlı bir killswitch en büyük düşmanının elinde  
 -Bu düşman geleceği sezebiliyor ve o yüzden sedine hiçbir zaman niyetini belli edemez yoksa onu bitirirler  
 -Asenayla ilişkilendirildiği an ölür  

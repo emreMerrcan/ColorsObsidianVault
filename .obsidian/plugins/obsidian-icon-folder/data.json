@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiArrowUpWideNarrow",
+      "🗣",
       "LiSunDim",
       "LiScanLine",
-      "LiCircleDot",
-      "LiInfinity",
-      "LiArchive"
+      "LiCircleDot"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -106,5 +106,6 @@
   "Kitaplar/Çekirdek": {
     "iconName": "LiSunDim",
     "iconColor": "#ffffff"
-  }
+  },
+  "Kitaplar/Kısa Hikayeler/NOTLAR.md": "LiArrowUpWideNarrow"
 }

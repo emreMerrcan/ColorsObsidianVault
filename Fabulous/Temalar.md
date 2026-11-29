@@ -11,3 +11,20 @@ Meyal Ayıklık:
 Öteye Yolculuk: Diyarın sınırlarının ötesinde bambaşka gerçekliklere yürüyebilirsin
 Derinlere Yolculuk: Her bir boş nesne bile içine gerilebilir anlam uzayına, bağlantılar ağında bir yere sahiptir
 Yankılar: Hiçbir aksiyon, dilek, söz boşa gitmez
+
+
+
+### Renk temaları
+Sarı mavi en antik taş uygarlığı  
+Saf gümüşi beyaz inciler  
+Kızıl beyaz xea  
+  
+Sarı yeşil patton  
+Sarı kırmızı Menor  
+  
+Kırmızı yeşil düpuzuk  
+Mavi siyah Ayazan  
+Mavi kırmızı taykar  
+  
+Lacivert yeşil calibarrion  
+Her renk + beyaz sintra

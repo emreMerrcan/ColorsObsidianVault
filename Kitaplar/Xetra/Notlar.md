@@ -1,0 +1,2 @@
+As we fall  
+En kilit anda, tüm hikayenin sonuçlanacağı kırılma anında, gerçekliği aşıp nihayet tanrıyla yüzleşecekleri noktada bunun için gönderdikleri adam, Vreid, tüm yaradılışın özünün perdesini araladığında, hükmünü alabileceği bir varlıkla değil, ölmüş ve unutulmuş, hatta hiçbir zaman var olmamış bir kadının silik görüntüsüyle karşılaşır. O an başka bir adam uyanır, ve kör gözleriyle yürümeye başlar görüntüye.

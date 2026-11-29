@@ -1,0 +1,3 @@
+Asena zihin girişlerini engelleyen bir büyü taşır. Aksi taktirde karvirin işgal edebilir onu. Karvirin tırnağını bu büyünün üstünde gezdirir ve tırnağıyla söküp çıkarabilecekken uğraşmayı tercih eder.  
+  
+O Kharan Asena'yı görmüştü. Eğer Karvirin bunu öğrenirse tüm yapbozu birleştirecekti. Asena'nın bundan ödü kopar ama sonra hiçbir şey olmaz. Karvirin bir kharanın onu daha önce gördüğünü sezip o zihine erişmeye çalışır, ancak ufak Kharan sebebini öğrenince kahkaha atıp kapıyı suratına çarpar.

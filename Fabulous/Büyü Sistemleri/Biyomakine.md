@@ -1,0 +1,15 @@
+
+
+Fabulous konsepti  
+  
+Hayvanların, canlıların, direk yaşamın belirli formları olduğunu önermek saçma hissettirdi bir anda. Geyiklerin ancak geyik doğup geyik büyüyebileceği ve geyik ölebileceği bir dünya..... yanlış geliyor. Yaşamın altın forülleri içerisinde biçim değiştiren ve ne gerekiyorsa ona evrilen canlılar... ormandaki geyiklerin bütün otları öldüren o salgının ardından sivri dişler çıkarıp yırtıcılara saldırması. Ertesi yaz gelince geyikten çok boynuzlu kurtlara benzemeleri, ve aradan bir yaz daha geçince ancak "Bu ormanda bir zamanlar geyikler yaşardı." denilebilecek olması. Kimse o sırtlanvari, sıçrayarak gezen boynuzlu kurtların nereden peydah olduğunu bilemedi, ya da bilseler bile bizzat gözleriyle görmediler.  
+  
+Neden tüm papağanları vurup avlasan bile ertesi yaz yine bir sürü papağan oluyor biliyor musun? Çünkü diğer kuşların onların yokluğunda cevizlere dokunmaması enayilik olurdu ve... onları da ancak iri gagalar ve bununla beraber gelen bir dizi daha değişimle yapabilirlerdi.  
+  
+Bu dünyada inekler doğup inek ölmüyorlar. Çiçekten polen saçılıyor, arı bunu alıp kovanında bal yapıyor, ve ardından arılar bereket içinde değişiyor ve bazıları çiçeklerden hiç ayrılmadan yapraklarını yiyor. Bu şişman tırtıllar parmaklar büyütüyorlar ve büyüdükçe dallara tutunan memelileri andırıyorlar. Sonra çayırlardaki otları o kadar yiyorlar ki... bir de bakmışsın, benekli ineklerden bir sürü var karşında. Birkaç yıl önce böyle bir hayvan yoktu bile, ancak şimdi buradalar, ve otluyorlar, ve büyümeye devam ediyorlar.  
+  
+Buna bir kural, bir nevi magic sistemi eklemek istersekte dünyamızın evrim ağacını baz alabiliriz. Bir kuşun bir yarasaya uzaklığı dinozorlarla memelilerin ayrıştığı o noktaya göre belirlenen bir mesafede. Örneğin insanla orangutan neredeyse bitişik. Ya da zebrayla at. Ancak zebra ve fil? Orta mesafe. Ama bu hard sistemin, etin esneyip özgürce büyüyebildiği bir dünyanın büyüsünden bizi koparacağına inanıyorum. O yüzden gereksiz.  
+  
+Fabulous Yıldız Formülü
+
+Bir karganın bunun hakkında kayıtlar tuttuğunu hayal edebiliyorum. Diyor ki, hayvanlar neye ihtiyaç duyarsa ona göre şekil bulurlar. Kıtlıkta bir hale bürünür, bollukta bir hale bürünür, avlandıklarında ya da avlayacaklarında. İnsanlar bu bağlamda şekil değiştirmeyen tek canlılardır. İnsanların formülü oturmuştur, mükemmeldir, o değişen yaşam hamurundan kopmuş kusursuz bir heykeldir. İnsan ihtiyaçlarının hepsini dünyayı kendi elinde bükerek karşılar, kendini dünya karşısında bükerek değil. Bunun için de kurnazca tasarılar yapar. İnsanı yaşamın kalanından düşünmesi ayırır. Erikanların kalanının da sahip olmadığı bir düşünme ve organizasyon yetisidir bu. Onlar dünyaya uyar ve onun sularında savrulup giderlerken uyum sağlayacak yollar bulurlar. İnsansa yelken icat eder, küreğini çeker ve nereye isterse oraya seyahat eder.

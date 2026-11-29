@@ -1,5 +1,6 @@
 # Emir Kulları
 
+# Cadılar ve Çaresizlik
 ## 1
 Yıllar geçti.  
   
@@ -609,9 +610,668 @@ Asena ellerini iki yana açtı. Bir şey diyemedi.
 
 "Peki o zaman. Esirimiz ayılmadan atı buradan çıkarsak iyi olur. Askerlere neden bir bâi misafirimiz olduğunu açıklamak güç olurdu."
 
+Sedine atı doğruca aşağı, şehre doğru yönlendirdi.
 
+("Bunca vakittir peşindeler mi?" Asena evet diyor, kasabalarda peşine düşen paralı askerlerden bahsediyor, aslında düşenler oluyor ödül için, ancak bazıları kanasusamış ve kendi canları pahasına saldırıyor ve... asena o varlığın iradesini onların gözlerinde sezebiliyor. Sonra ağaç altında uyurken yaşadığını anlatıyor, nasıl uyanınca ağacın eğilip onu dallarına dolamış olduğundan ve ancak onu yakıp sonra kırarak kurtulabildiğinden bahsediyor. Ağaç uzanıyor ama yetişemiyor, kızda ormanda uyuyacak başka bir yer buluyor.)
+
+Neredeyse şehre varıyorlardı ki Sedine "Duralım." dedi. Parmağını sağa dikti. Karanlık ormanı işaret etti. "Sür."  
+  
+Asena da, XXX gibi tereddüt etti. Sedine "AY EVRESİ , dolundan uzak, bize ilişemezler." dedi.  
+  
+Atı ağaçların arasına sürdü. Şimdi ağaç kökleri ve dağdan düşen kayalar tarafından üstü örtülmüş eski bir taş yola vardılar. Yamaç boyu kıvrıla kıvrıla gidiyordu.  
+  
+Dağın diğer tüm yüzleri sarp kayalıktı ve bu yüzünde de sık sık yürünebilir yollar darboğazlara varıyordu. Şehrin bitiminden biraz sonra, bu darboğazların ilkinde eski bir savunma kulesi dikilmiş ve yol boyu duvarlar örülmüştü. Bu surların yıkıntılarından geriye kalan birkaç yığın gördüler. Arından bir kayalık açıklığında kuleye vardılar.  
+  
+Burası kuleden ziyade bir hisar gibi tasarlanmıştı. İki katlıydı ve pek çok savunma mevkisi vardı. İçi iyi korunuyor olmalıydı vaktinde, ancak şimdi duvarları deliklerle bezeliydi ve sütunlu odaları bailerin işine gelecek yerdi. XXX'i harabenin dibine bağladılar. Sedine taş merdivenleri tırmandı ve onları çatıya çıkardı. Burası düz bi açıklıktı, ancak ne halta hizmetse daire düzlükten bir dizi sütun inşa etmişlerdi. Bir şeyi ayakta tutmak için falanda tasarlanmadıkları aşikardı, her biri farklı uzunluktaydı.  
+  
+"Düzlükte olacağız sanıyordum."  
+  
+"En açık alan bu. -
+
+Ağaçların hepsinden yüksekte, etrafında bir korkuluk, tutunacak bir şey yok, ve ancak o sütunlara konum alabilirler ki, onlarında her an yıkılmayacağı belirsiz. Aşağı uzun bir düşüş var ki, ağırlıklar hesap edilince kuleden aşağı fırlatılanlar Asena'lar değil, onlar olurdu.  
+  
+Asena esiri taşıyordu. Ayılmıştı da iplerinden kurtulmaya çalışıyordu. Onu taş zemine koydu ve kafasını arkaya bastırdı. Dişleriyle halatı kemirsin istemiyordu.  
+  
+Sedine elini yaratığın alnına koydu. Ardından derin bir nefes alarak yaratığın ruhunu emmeye koyuldu. Yaratık acıyla kıvranırken ve sızlanırken yeşil bir ışık koluna tırmanıyordu Sedine'in. Zehir gibi bir yeşil, git gide koyulaştı. Gözlerinden yeşil ateşler damlamaya ve döktükleri yeri yakmaya başladılar. Çırpınıyordu. Bu onun kıvılcımı değildi. Eline dolan yeşil kıvılcımlar kızıla bürünüyor, Sedine'i etkilemeden ona güç sağlıyordu. Sedine çektikçe çekti. Yaratığın kıvılcımı sönmek üzereydi. Nihayet bir yırtılma yaşandı, ve kıvılcımlar koyu bir mora döndü. Debelenmeyi kesti.  
+  
+"Tadı bir anda değişti." dedi Sedine. "Bambaşka birinin iradesiydi o yediğim."  
+  
+Asena elini yaratığın boynuna koydu. Buz gibi soğuktu ve nabzı... var la yok arasında kararsızdı sanki. "Geriye bir şey kalmamış." dedi Asena.  
+  
+Yaratığın gözleri hafifçe aralandı. Şimdi bakışlarında bir parıltı vardı sanki, tüm güçsüzlüğüne rağmen. Sonra korkuyla titredi. Ellerini kurtarmaya çalıştı ve debelenmeye başladı. Asena onun omuzlarına bastırdı. "Sakin ol!" diye emretti. Bai bir anda durdu.  
+  
+"Dilimizi anlıyor musun?" dedi Sedine.  
+  
+Yaratık başını salladı. Kadınlar birbirlerine bakıp tekrar ona döndüler. Sedine bir soru daha sormaya hazırlanıyordu ki Bai cılız bir sesle "Teşekkür." dedi. Göğsüne bastıran Asena'nın koluna tutundu. Elinin içi pamuk gibi yumuşaktı.  
+  
+Asena parmağıyla yaratığın yüzündeki kumu, yaprağı temizledi. Az önceye kadar onu bir canlı olarak görmemişti sanki. Yerde sürümüş, atın sırtında bırakıp gitmiş ve akılsız bir canavar gibi düşünmüştü. "Arkadaşların buraya geliyorlar. Peşimizdeler."  
+  
+Bai yine başını salladı. "Ben izliyordu." dedi. "Ama ben durduramadı." Eline baktı. "Onlar iyi. Onlar ben gibi. Lütfen." Bağlı elleriyle önce Asena'nın koluna, sonra da Sedine'in bacağına tutundu. Avuçları reçine gibi, değdiği yüzeyden ayrılmıyordu. "Onlara zarar verme. Yardım et. Lütfen."  
+  
+"Senin... bir adın var mı?"  
+  
+Bai başını salladı. "Bohani." dedi.  
+  
+Asena başını salladı. Ardından hançerini çıkardı. Bainin iplerini çözmeye kalkınca Sedine onu durdurdu. "Emin miyiz?"  
+  
+"Baksana, zavallı acı çekiyor."  
+  
+"Bunun bir taklit olmadığını nereden biliyoruz? Saldırganların bir kurnazlığıysa, ve büyü hala kırılmamışsa? Tatlı konuşuyor diye dediklerine inanacak mıyız?"  
+  
+Asena derin bir nefes aldı. "İnanmak zorundayız." İpi kesti. Bir an bainin ansızın yapacağı hamleye hazırlandı, ancak hiçbir şey gelmedi. Zavallı, başını ancak dik tutabiliyordu. Ayağa yardım almadan kalkamazdı, ve hatta Sedine'in içtiği miktar düşünülünce, bilinçli olması bile bir mucizeydi.  
+  
+"Birazını ona geri vermen lazım." dedi Asena.  
+  
+Sedine kaşlarını çattı. "Yanımızda mı savaşacak? Ondan bilgi alacağız sanıyordum."  
+  
+Asena ufaklığın koca kara gözlerine baktı. "Bence öyle bize daha faydası dokunur. Ayrıca iradesi alıkonmuş kardeşlerini kurtarma fırsatını hak ediyor."  
+  
+Sedine gözlerini kıstı. "O bir bai, insan yiyen bir canavar halkından geliyor."  
+  
+Asena tek kaşını kaldırdı. "Ne olmuş yani?"  
+  
+"O ve biz, farklı türleriz." Başını iki yana salladı. "Çizgiyi canavarlarda çekiyorsun sanıyordum."  
+  
+"O iradesi dışında hareket ediyordu, ve şimdi kendini kanıtlamak için bir fırsatı var."  
+  
+Sedine iyice kaşlarını çattı. "Madem öyle..." dedi. Eğildi. Baiyi yakasından tuttu ve çekip dizlerinin üstüne oturttu. "Pekala. Şimdi düzgünce söylüyorsun bana. Biz eğer gerekirse, durum o çıkmaza gelirse, senin tüm arkadaşlarını öldüreceğiz. Velevki bu sana uymuyorsa, işler ters gidince bizi sırtımızdan bıçaklayacaksan şimdiden söyle. Böylece seni de öldürmek zorunda kalmayız."  
+  
+Bai duraksadı. Sonra gözlerine bir kabulleniş çöktü. Sessizce başını salladı.
+
+Sedine onu yere bıraktı. Elini yaratığın ağzına dayadı. Sonra kolundan akan kızıl ışık elinden baiye aktı. Çalınan kıvılcımı yerine koyması dikkat gerektiriyordu. Çok hızlı üflese, bainin özünü yakabilirdi. Çok yavaş üflese, bu sefer kıvılcım özüne tutunamadan sönerdi.  
+  
+Asena güldü. Sedine zavallı yaratığı emziriyor gibiydi, ve bunun her anından nefret ediyordu. O da boş durmadı, ve hala vakitleri olduğunu düşündüğünden kuleden inip odun toplamaya gitti. Birkaç kütüğü kulenin merkezine atıp bir ateş yaktı. Bailerin zifiri karanlıkta ne denli tehlikeli olduğunu görmüştü ve bu aysız gecede aynı hatayı tekrarlamaya cüret edemezdi.  
+  
+Bohani diçleşti. Kulakları dikleşti ve gözleri açıldı. Sedine'in elini itti. Küçücük dudaklarına kan gidince kıpkırmızı olmuşlardı. Ama yüzünde avına kilitlenmiş bir kedinin ifadesi vardı. Dimdirek ormana bakıyordu. "İzliyor onlar." dedi.
+
+Karanlığın içinden gölgeler gibi geldiler ve sıra sıra dizili sütunlara kondular. Hençerleri meydandaki ateşte parlıyordu, ve şimdi eşgalleri seçilebiliyordu. Gözlerinde ne bir şuur vardı, ne bir merhamet.  
+  
+Asena biçerini, Sedine kılıcını çekti. Asena arakladığı hançerleri Bohani'ye uzattı. O da sıçrayıp Asena'nın omzuna kondu.  
+
+Bailerden biri atlayıp kuleye iner inmez Asena biçerini salladı. Mecburen geldiği ağaca geri sıçradı. O esnada bir diğeri atladığı gibi tekrar sıçrayıp bir sütunun üstüne kondu. Derken bir diğer, derken bir diğeri.  
+  
+Asena sırıttı. Hepsinin gözleri ona kilitlenmişti.
+  
+Bir bai atlarken ona biçerini savurdu. Öldürücü bir saldırı yapmaktan kaçınıyordu, ki bailer bundan faydalandı. Yaratık üstüne basıp ittirdi ve geri sütununun üzerine kondu. O esnada ensesine bir tanesi daha saldırmaktaydı ki, dönüp yakalamak için elini savurdu. Bai koluna hançerini sapladı. Köküne kadar girip öbür ucundan çıktı. Bai hançeri çekip kurtardı ve geldiği hızla geri sütunun tepesine sekti. Asena onu tutamadı.  
+  
+Kolunun acısından bir an duraksadı. Yere oluk oluk kan dökülüyordu. Bu bir anlık boşluğu üç saldırıyla daha cezalandırıldı. Asena sol eliyle kaptığı biçeriyle kendi üstünde bir çember çizdi. Bailer darbeden kaçınmak için havada öyle bir kıvrıldılar ki, ancak biri yeterince hızlı değildi, ve karnının kenarından ciddi bir kesik aldı. Üçü de yere düştüler. Sağlam ikisi anında toparlanıp tekrar sıçradılar ve sütunlarına döndüler. Yaralı olan yerde kıvranırken Asena onun göğsüne ayağını koydu.  
+  
+İki bai Sedine'i aralarına almış, aynı taktiği uyguluyor, birisi onu hamle yapmaya zorlarken diğeri açık kolluyordu. Asena gerileyerek ateşe kadar dayandı. Bu ortamda bile resmen avlanıyorlardı. Bacaklarından ısırıklar ala ala devirilen, etrafı çevrili bizonlar gibi.  
+  
+Arkasından bir bai atılıp Asena'nın sırtına kondu. Kız hiçbir tepki vermedi. Tek bir kası bile oynamadı. "Ayy!" diye çığlık attı yüzünün dibindeki baiye. Bir an öleceğini sandı.  
+  
+Bu Bohani'ydi. "Bana bırak." dedi. Yere indi ve Asena'nın ayağı altındaki baygın yaratığı sırtladı.  
+  
+O an Asena'nın sırtı ürperdi, ve kız ona saldıran diğer baileri karşılamak için saldırıya geçti. Bohani'yse baygın düşmanı Sedine'in ayaklarına serdi. Bailerle uğraşmaktan canı dişindeydi. İlk başta hiç düşünmeden baygın düşmana kılıcını sokmak istedi. Sonra Asena'nın aldığı yaralara rağmen nasıl savaştığını görünce bir küfür savurdu. "Koruyun beni!" dedi ve elini yerdeki bainin kafasına yapıştırdı.  
+  
+Asena gerileyerek kadının ardını örttü. Bohani'de sıçrayıp Asena'nın omzuna bindi.  
+  
+Beş tane kaldı.  
+  
+Saldırılar tekrar başladığında Asena ve Bohani birlikte hareket ediyordu. Asena'nın dengesini bozduğu ya da kaçmaya zorladığı baileri atladıkları yerde yakalıyor, hançer tokuşturuyordu. Asena acayip bir seziyle onun nerede olduğunu hep biliyordu. Bohani Sedine gibi kokuyordu. Yeni açmış yaz çiçekleri gibi, ve fırıl fırıl dönüp sütunların tepesinde türdeşlerini kovalıyor, dengelerini bozmaya çalışıyor, Asena'nın ensesine indiklerinde atlayıp onları iplere bağlıyordu. Hızı korkunçtu. Diğer bailer Asena'ya saldırırken hep aşırı temkinli hareket ediyor, ancak anlık boşluklar kolluyorlardı. Saldırıları öldürmek amaçlıydı. Bohaniyse türdeşlerine tereddütsüz atılıyordu.  
+  
+Bir bir eleniyorlardı. Kimini Asena ele geçirdi, kimini Bohani halatıyla alıkoydu. Sedine'de bayılanların başına çöküp onları birer birer tüketti. Ancak artık içmiyordu. Yeşil ruhu söktüğü gibi alevlenerek göğe yükselmesine izin veriyordu. Onu çok fazla içerse aynı iradenin onu etkileyeceğinden korkuyordu.  
+  
+Olan biteni fark edince, hedeflerini Asena'dan Sedine'e çevirdiler. Bohani birini bağlayınca diğeri halatı kesiyor, Asena birini sıkıştırınca araya giriyorlardı. Bir tanesi Bohani'yi kendi ipine dolamış boğuyordu. Asena ipi kesti ve baiyi ayağından tutup yere çarptı. Bohani acıyla yere yığıldı. Başka bir saldırı gelmedi. Yerde altı bai vardı. Beşi baygın düşmanlar ve biri de güçbela nefes alan Bohani.  
+  
+Sonuncusu nerede?  
+  
+"Asena! Yardım-"  
+  
+Son bai, Sedine'in ensesine oturup ayaklarını dolamış, hançerini yüzüne sokmaya çalışıyordu. Sedine'se sapından tutmuş itiyor, ancak ittikçe dengesini kaybedip kulenin kıyısında yalpalıyordu. Can havliyle bağırırken dönüp duruyordu. "Yardım et! Asena!"
+
+Asena koştu. Sedine nereye gerilediğini bilmiyordu. Yalpalar dururken Asena'ya dönmüştü ki, gerileyen ayakları onu uçurumun kenarına götürdü. Baiyle birlikte düştüler. Asena son anda atıldı ve baiyi bileğinden yakaladı ancak ağırlık onu da epey aşağı çekti. Sedine çığlık atıyordu. Bainin ayağına tutunmuştu. Ayaklarını çırpıyordu. Gecenin karanlığında aşağıyı göremiyor, ancak dipsiz karanlığın içinde sağ çıkamayacağı kayalıkların beklediğini biliyordu.  
+  
+Asena onca kavgadan sonra tükenmişti. Elinin gevşediğini hissediyordu. Kanayan kolunu gözden çıkardı ve iki eliyle tutundu. Katil yaratık kocaman gözleriyle gülüyordu sanki. Seni yakaladım der gibi bir yüz ifadesi vardı. Gözlerinin derinlerinde, yeşil renkli başka bir çift göz açıktı ve ona bakıyorlardı.  
+  
+Asena onu çekmeye uğraşırken, bai diğer eliyle yedek hançerini çıkardı ve bir akrep gibi boynuna sokmaya çalıştı. Asena bir anda onları aşağı salınca kolu ucundan yetişmedi. Bai bir daha denedi, ve bir daha denedi. Bıçak Asena'nın çenesini sıyırıyor, kız arkaya can havliyle arkaya yaslanıyordu. "Aptal mahluk! Çekmeme izin vermezsen sende öleceksin!"  
+  
+Bai hançeri göğsüne, köprücük kemiğinin tam altına sokmaya çalıştı. Asena'nın göğüs zırhı hançeri yakaladı. Yoğun kumaş buna dirençli hazırlanmıştı. Yaratık cinayet hazzıyla kıvarnıyordu. Hançeri kuvvetle kaktırdıkça kumaş zedelendi, gevşedi ve nihayet yırtılmaya başladı. Bu sefer altındaki yün içliğe dayandı ve onu çabasızca delip geçti. Metal uç etine girdi, ve sıyırarak derine devam etti. Zırhta açılan delik genişledikçe, çıt, çıt, çıt, iplikler kesildikçe hançer içeri kaymaya devam etti. Asena dişlerini sıkıyordu. Soğuğu boynun içinde hissediyordu. Bir an daha tereddüt edemezdi. Bırakmak zorundaydı.  
+  
+Hançerin ilerlemesi durdu. Bainin gözleri kısıldı. Eli gevşedi. Hançer parmaklarından düştü. Ardından da tümüyle bayıldı.  
+  
+Sedine hepsini içmişti.  
+  
+Asena onları güçbela yukarı çekti. Ardından ateşin dibine yığıldı ve yattığı yerden uzun süre kalkamadı.  
+  
+Ufukta bir kırmızılık gördü. Güneş doğuyordu.  
+  
+"Ucu ucuna."
+
+Tatlı bir seher rüzgarı başladı. Kırmızı ateş, Sedine'in yüzünü aydınlatıyordu. Bohani baileri bir bir uyandırdı. Kendilerine gelemediler. Güneşten sakınarak pelerinlerine sarındılar. Ateşin başında sessizce oturdular. Bir tek çıplak ayakları açıkta kalmıştı. Beyaz tüyleri kısa ama gürdü. Ayaklarının altıysa pati gibi çıplak olmasına rağmen insan eli gibi uzun parmaklıydı. Bailer aralarında fısıldaştı. Kendi dillerinde konuşuyorlardı. Birbirlerini tanıyorlarmış gibi gözükmüyorlardı ancak bazı hareketleri öyle yabancıydı ki doğru bir çıkarım yaptığından emin olamıyordu.  
+  
+"Biz minnettar." dedi Bohani. "Biz gitmeli. Güneş çıkmadan. Vakit az."  
+  
+Asena başıyla onayladı. "Birkaç sorum var."  
+  
+Bohani kulaklarını dikti.  
+  
+"Peşime neden düştünüz?"  
+  
+Bohani başını iki yana salladı. "Bilmiyor." Üstündeki kıyafetleri çekiştirdi. "Biz tutsaktı. Sonra emir geldi." Elini kulağına koydu. "Günler sürdü. Ormanda, dağda, seni kovaladık. Şehirde yetiştik. Saldırdık. Hep biliyorduk sen nerede. Hep biliyorduk. Kesin öldürme emri. Biz saldırdık."  
+  
+"Sizi tutsak alanları hatırlıyor musunuz?"  
+  
+Bai başını evet anlamında salladı. Parmağını batıya dikti. "Şer efendisi. Ruhumuzu kapadı. Büyü ile."  
+  
+Asena kaşlarını kaldırdı. "Höreken'de mi bu kişi?"  
+  
+Bai başını salladı.  
+  
+Asena, Sedine'e baktı. O da başını salladı.  
+  
+Asena derin bir nefes aldı. "  
+  
+"Arkadaşınız için özür dilerim. Sizi kurtarabileceğimi daha erken fark etseydim, belki ona da yardım edebilirdim."
+
+"Biz küçüktü." Eliyle epeyce küçük bir boyutu gösterdi. "Yuvayı yok ettiler. Bizi aldılar."  
+  
+"Kim o? Bana adını ver, ya da eşgalini. Şu an tam olarak nerede olduğunu."  
+  
+Bailer birbirlerine bakındılar. Bohani sıkkınca püfledi. Sanki bilmiyor değil de, tarif edecek kelimelerden yoksun gibiydi. "Özür." dedi. "Bilsek." Omuz silkti. Sonra güneşe bir an bakıp çabucak önüne döndü. "Gitmek lazım. Düpuzuk." Parmağını güney batıya dikti.  
+  
+"Sizi oraya kadar götürebilecek tanıdıklarım var." dedi Sedine. "Her yer kolcu kaynıyor. Güvenli değil."  
+  
+"Yollar tehlikeli." dedi ve başını iki yana salladı. "Dağ iyi. Tünelleri biliriz"  
+  
+"Yolunuz açık olsun." dedi Asena. Onlardan bu yeni düşmanını bulup haklamakta yardım istemeyi düşündü. Sonra vaz geçti. Bu zavallılar ömür boyu tutsaklıktan yeni kurtulmuşlardı. Bu bir kulaksızdan sınırı geçer geçmez tekrar güneye bir sefere gelmesini istemek gibi olurdu.  
+  
+Bailer pelerinlerine sıkı sıkı sarındı. Öldürmek için çatılarda sıçramadıklarında küçük adımlı yürüyüşleri bir avuç çocuk gibi gösteriyordu onları. Ancak merdivenlere yürümediler. Kulenin kıyısına varılar ve yürümek kadar doğal bir şekilde duvarına tutunarak aşağı tırmandılar.  
+  
+Asena güldü. Sargılı kolunu ovaladı. Sırtında ve belindeki dikişli yaralar feci zonkluyordu. Tüm güçlüklere rağmen, elinden geleni yapmıştı. Onları kurtardığı için mutluydu.  
+  
+"Sen ciddi tehlike altındasın." dedi Sedine.  
+  
+Asena cadıların sözlerini hatırladı. Farkındalığını belirterek başını salladı. "Benden ne istiyorlar? Ne yaptım ki onlara? Hörekene adımımı bile atmadım ömrümde."  
+  
+"Yaptığın bir şeyden ötürü değil." Sedine ateşin yavaşça sönüşünü izliyordu. Büyülenmiş gibiydi. "Bir gün yapacağın bir şey için."  
+  
+Asena gözlerini kıstı. "Kim bunlar?"  
+  
+"Hilesen'in adanmışları. Derindüğüm Alimleri."  
+  
+"O medrese hocalarından mı bahsediyorsun? Yıldız izleyenler?"  
+  
+"Onlar yıldızdan çok daha fazlasını izler."  
+  
+"Evet. Sözcüsü olarak Hilesen'in ördüğü kaderi de görebiliyorlar. Hikayeleri biliyorum." Yumruğunu sıktı. "Peşime katil mi takıyorlar yani?"  
+  
+Sedine bir an yan gözle Asena'ya bakıp tekrar ateşe döndü. "Bu topraklarda bir dava sahibi olmanın bedeli budur. Yangına büyümeden kıvılcımı söndür." Elini göğsüne koydu.  
+  
+Asena derin bir nefes aldı. "Sana da mı musallat oldular?"  
+  
+Sessizlik. Sabahla beraber kuşlar ötmeye, doğa uyanmaya başlamıştı. Dağın içindeki huzursuz bitmiş, orman aydınlık bir ferahlıkla esiyordu.  
+  
+Sedine elini göğsüne koydu. "Hayır... hayır... senin durumun gibi değil." Yüzü tiksintiyle doldu.  
+  
+"Sana bailere yaptıklarını yaptılar."  
+  
+Sedine ona döndü. Başını iki yana salladı. "Özümü çaldı. Ruhumu ancak bir ot gibi yaşayabileceğim kadar budadılar ve... orada... bir yerde saklıyorlar." Ellerini kaldırdı. Ruh emmekten ellerine kan toplanmıştı. "Eğer bunu öğrenmemiş olsaydım seninle bunu konuşacak iradeyi bile gösteremezdim. Biliyorsun... gördün halimi!" Yüzünü ellerine gömdü. "Yapamıyorum. Hayal kuramıyorum. Bir amaca yürüyemiyorum. Tüm yapabildiğim, tüm bu hayatımla, hiçbir yere varmayacak uğraşlarla oyalanmak. Çünkü gelecekte önemli birine dönüşeceğim an, beni söndürürler. Bu hayali kurmam bile bir yarından beni öldürmelerine yeterli. Kalbimde bir istek büyüdüğü an, o yeşil hançerin kalbimde gezindiğini hissedebiliyorum."  
+  
+Asena bir şey diyemedi. Ardından "Yapabileceğimiz bir şey muhakkak vardır." dedi.  
+  
+Sedine başını iki yana salladı. "Hayır!" dedi. "Şu an bile, senin bana yardım edebileceğimi umduğum, istediğim anda bile, beni bu oluşacak gelecekten ötürü öldürme şanslarıyla karşı karşıyayım. Senin ruhun güzel bir kadere ve bir ağaca bağlanmış olabilir. Benim ağacımı yaktılar ve ruhumu çalıp kaderimi budadılar!"  
+  
+Her şey yerine oturuyor, diye düşündü Asena. İlk tanıştıkları günden beri açıklayamadığı şeyler...  
+  
+Sedine dişlerini sıktı. "Onların kökünü kazıyacaktım. Hepsinin." Gevşedi. "Ama yeterli değildi."
+
+Dağın ana patikasından konuşma sesleri ve at kişnemeleri duyuldu. Bunlar saraydan inen komutanlardı.  
+  
+Sedine elini savurdu. "Divanı kaçırdım. Lanet olsun. Şimdi elalemin ağzını aramak zorunda kalacağım."  
+  
+Asena gözlerini kıstı. "Eğer benimle alakadar olduğun anlaşılırsa, o zaman kaçıp saklanma gibi bir şansın da yok."  
+  
+Sedine başını salladı. "Eğer iki lafımı dinleseydin bunun hayat memat meselesi olduğunu çoktan algılamıştın!"  
+  
+"Ben hep... en kötü ihtimalle kaçabiliriz diye düşünüyordum."  
+  
+"Kaçmak çözüm değil. Bunu herkesten iyi bilmen gerekirdi."  
+  
+Asena'nın damarlarına hiddet aktı. Kaçmaktan bıkmıştı. "Bu tehditleri uzun sürmeyecek. Canım için geliyorlarsa, onlarla yüzleşmek zorundayım."  
+  
+Sedine başını iki yana salladı. "Hayır. Hiçbir şey yapmayacaksın."  
+  
+"Ne yani? Onlar peşime katiller gönderecek ve hiçbir şey yapmayacak mıyım? Bir sonraki sefere böyle şanslı olmayabilirim. Uykumda yakalanabilirim. Bu ertelenecek bir tehdit değil."  
+  
+"Yapmayacaksın dedim!" diye yineledi Sedine. "Buna niyetlendiğin esnada bile o düşman senin kapılarından gireceğin bir geleceği incelemeye başlıyor. Sen ne zaman, nerede onların karşısına çıkacaksın seziyorlar. Tamda bu yüzden şimdi seni ortadan kaldırmak istiyorlar." Küller elbisesine konmasın diye ateşten biraz uzaklaştı. "Seni hedef almaları, gelecekte onlara tehdit olacağın için. Tek yapman gereken o geleceğe kadar sağ çıkmak. Zaten ucunda kazanacak ve onları alt edecek olmasaydın, ilk başta peşine düşmezlerdi."
+  
+Seinde köze dönen ateşin son nefeslerini izledi. Arından kalktı. "Yol beni bekler. İş çok." Üstünü silkeledi. "Daima hareket halinde kal, ve yaz bitimine doğru yine bu şehirde buluşalım. Büyük bir mesele yaklaşıyor olabilir. Durumlar kesinleşince detaylı konuşuruz." Başını kaşıdı. "Yeni bir çete kurmam gerekecek."  
+  
+Asena gülümsedi. "Yine pis haydutlar kiralama bak."  
+  
+"Kiralamam, merak etme. Orduda sözümü dinleyecek birilerini toplamam lazım. Artık öl desem ölecek kas gücüne ihtiyacım yok. " Gülümsedi.  
+  
+Vedalaştılar. Sedine kuleden indi.  
+  
+Yine de büyük uğraşları var, diye düşündü. Tabii bir hizmetkar olmayı bırakmadığı sürece.
 
 ***
+
+## 3
+
+Çağlayandan akan buz gibi sular dibindeki gölete dökülüyor ve vahşi bir akıntıyla nehirden aşağı devam ediyordu. Asena suyun durgun olduğu bir kenarda, örgüsünü açtığı saçlarını suda güzelce yıkıyordu. İyice temizlendikten sonra biraz da keyfine yüzdü.  
+  
+Sudan çıkınca iyice silkelendi, saçlarını sıktı. Ancak hala cildi ıslaktı. Göğsündeki ocağı harladı ve ateş damarlarında soba demirlerini ısıttığı gibi yayıldı. Buharlar püskürterek gezindi. Temiz kıyafetlerini çıkardı. Giyindi. Sonra göl manzarasının ne kadar güzel olduğunu fark etti. Burada oturmaya, ateş yakmaya karar verdi. Ormanda gezindi. Kararmış ağaçlar güzel yanmazlardı. Birer tekmeyle iki kara ağacı ortasından kırdı. Kütükleri kaldırdığı gibi birer omzuna attı ve göl başında eşyalarının yanına döndü. İki çürük ağacı üst üste atıp eliyle yaktı. Ateş içeride yakacak pek az şey bulsa koca iki ağaç saatler boyu yetecekti.  
+  
+Ateş başında biraz uyukladı. Kuş cıvıltıları tek tük ormanda yankılanıyor, dökülen kara yapraklar başının üstünde uçuşuyorlardı. Gökyüzü hep o koyu seher görüntüsündeydi, vakit öğlen olduğu halde.  
+  
+Sonra kalktı. Biçerini aldı ve talim yapmaya başladı. Hareketleri tekrar etti. Başının üstünde çevirip saldırılar yaptı. Fırıl fırıl döndü ve silahın biçici gücünü tümüyle ortaya koydu. Artık adil bir savaşta olmadığını anlamıştı. O yüzden teke tek kavgalara değil, etrafı sarılı olduğu durumlar için hazırlanıyordu.  
+  
+Uzun silahı iki eliyle, ortadan kullanmak gerekiyordu tam kuvveti edinmek için. Asena ilk turlarını çift elle, kas gücüyle başlamış, saldırıları tekrarladıkça gücünü kastan çekip ivme koruyarak kesintisiz şekilde döndürmeye odaklamıştı. Nihayet akışı tümüyle yakaladığında tam kuvveti, parmak ucunda, tek elle savururken elde etmişti. Biçer ıslık çalıyordu. İnce gövdesi derin bir uğultuyla eğilip salınıyordu.  
+  
+Savurdu, döndü, sapladı, havayı kesen hamlelerin ardı arkası kesilmedi. Sonra birden durdu. Biçerin sapını yere sapladı, ve sıçrayıp tepesinde dengeye durdu. Biçerin ayak konacak genişlikte çıkıntıları vardı, kılıçlarda olduğu gibi. Onlara ayaklarının yarısını sığdırabilse de dengesini kordudu. Sonra bir ayağını basmak yerine karnına çekti. Gözleri kapalıydı. Tümüyle odaklanmıştı. Rüzgar esip dengesini kaydırırken, biçerin saplandığı toprak gevşeyip kayarken, en başta onun cüssesinde biri için imkansız olan bu denge numarası, ruhunun tamamen silahla bütünleşmiş olmasıyla mümkün oluyordu. Asena üçüncü bir ayak gibi toprağa değdiğini hissediyordu biçerin. O dengesini korumaya niyetlenmişti, ve biçerde cevap veriyordu. Birlikte, bir amacı yerine getiriyorlardı.  
+  
+Karnı guruldadı. İyice karnı acıkmıştı. Kalbindeki ocak onu soğuktan korusa da çabuk acıktırıyordu.  
+  
+Asena dudaklarını yaladı. Ama dengesini bir an kaybeder gibi olunca hemen tekrar odaklandı. Sulu et yemeklerinin hayalini zihninden atmaya çalıştı.  
+  
+Biçer toprakta kaymaya başladı. Kız kıçının üstüne düşmemek için kendisi atladı. Yere inince ayakları boşaldı. Bacakları uyuşmuştu. Biçer saplandığı topraktan kurtulup devriliyordu ki Asena elini ona doğrulttu. Ona gelmesini telkinledi. Kalbindeki ateşle istedi.  
+  
+Biçer düşmeyi kesti, ve öbür yöne düşmeye başlayarak Asena'nın avucuna kondu.  
+  
+Kız bir hayvanın izine denk gelene dek ormanda gezinirdi. Bunun için bohçasını hazırlıyor, bel kemerlerine eşyalarını yerleştiriyordu ki gölün öbür ucunda usul usul su içen bir yabani at gördü. Bu boyut olarak ufak bir attı. Orman atları atik ama küçük olurlardı.  
+  
+Dudaklarını yaladı.  
+  
+Gölün kıyısına yaklaştı. Hayvan başını dikip ona baktı. Burada gizlice yaklaşabilmesine imkan yoktu. Onu kovalayamazdı da. Yanında xxx olsa bile bir orman atını ormanda yakalayamazlardı. Zaten XXX olsa hayvancağızın önünde başka bir ata göz dikmezdi.  
+  
+"Ah..." Karnına vurdu. "... koca bir atı bile yiyebilirim."  
+  
+Biçerini kaldırdı. Omzunun üstünden iyice gerindi. Dikkatle nişan aldı, ve cirit atar gibi fırlattı.
+
+Demir niyetini biliyordu. O yüzden Asena ıskalamış olsa bile, demir rüzgarlı havada yalpalayarak uçarken yolunu buldu.  
+  
+Bir kazık gibi atın gövdesine indi biçer. Asena koştu. Acı çekmeden hayatına son verecekti ki, hayvancağız darbeyi aldığı an zaten ölmüştü.  
+  
+Kamp ateşinde butu kızarttı ve iştahla yedi. Öyle lezzetliydi ki. Çenesinden etin yağları damlıyor, derisi kızarıp kahverengiye dönmüş, dişleriyle çektikçe sünüyordu. Sonra ikinci budu da gömdü. Atlarda yağdan çok kas olduğundan özellikle yağlı yerlerini bıçağıyla dilimliyor ve ağzına atıyordu. Baharda göbeği erimişti de, cüssesini korumak için tekrardan kilo alması gerekiyordu.  
+  
+Ormandan etrafı koklaya koklaya bir cüsse geziniyordu. Sonra hırlama duyuldu. Asena biçerini alıp ayağa kalktı. Çalıların arasından bir ak ayı çıktı. Yoğun tüylerinin içinde şirin bir suratı vardı, ancak etten pay talep eden dev çenesini açıp kükrediğinde kemiklerini titretiyordu. Asena biçeri bıraktı. Atın bir budunu kökünden ayırıp ayıya attı.  
+  
+Ayı budu ırıdı, pençeleriyle evirip çevirdi, sonra hemen Asena'ya tekrar kilitlendi ve kükredi. Atın tamamı için geliyordu. Asena kaşlarını çattı. "Bir but daha veririm, ama onunla da yetinmeyeceksin sen. Şu güzel keyfimi bozdun ya!"  
+  
+Kakıp ayının üstüne koştu. Hayvan başta geri çekilip rakibini tarttı. Sonra iki ayağının üstüne kalkıp kükreyerek boy ölçüştü. Asena ellerini kaldırıp ona bağırdı. Ayı da kükrüyordu. İyice yaklaştılar. Ayı pes etmeyecekti. Asena bir anda eğilip öne atıldı. Ayıda öldürücü bir ısırık için tepesine binmeye kalktı ancak Asena onu karnından kavradığı gibi hayvanı havaya kaldırdı. Ayı ne olduğunu anlamadan Asena onu gölden tarafa doğru devirdi. Hayvan suyun içine yuvarlandı, ve dört ayak üstünde kaçmaya başladı. Asena bir but daha kopardı ve ateşinden uzağa bıraktı. Yerine geri oturdu. Yemeğinin tadını çıkardı.  
+  
+Bir vakit sonra ayı ürkekçe tekrar yanaştı. Budu alıp uzağa götürdü ve orada kemirdi. Asena bohçasını sırtlanıp ateşini söndürdüğündü. Tekrardan yola düştü. Atın tamamı da ayıya kaldı.
+
+Ormanın bitimine kadar nehri takip ederek yürüdü. Yollar uzayıp giderken o da adım adım su yatağını gözlüyordu. Su cam gibi berraktı. Vakit akşam oldu. Nihayet sık orman son buldu ve bir çayıra çıktı. Birkaç tepeyi daha aştımmı kervan yoluna ulaştı. Biraz da onu takip edince, ayın tepeye vardığı sıralarda kervansaraya ulaşmıştı. Burası hiçliğin ortasında, etrafı güzelce aydınlatılmış, birkaç haneden oluşan bir avluydu. Asena han sahibine vardı. Durumu anlattı ve han sahibi ona bir avuç altın sikke verdi. Dağın yamacındaki nehir tıkanmıştı ve çayırlar susuzluktan kuruyordu. Bölgenin hayat damarını açmasını isetmişlerdi ve onu dağdaki aziz bir bekçiye karşı uyarmışlardı.
+
+Bu dev bekçiyi bulmuştu Asena. Üstünden yosunlar sarkan, taş gibi derisi acayipti. Bir sürü bodur eli uzun vücuduna yapışıktı. Ağızsız, gözsüz, ama yine de inleyen ve önündekini gören bir yaratıktı. O avuçlarından birine bu hanın tamamı sığdırılırdı. Yaratık sakindi, ve kaya kemirip oyalanıyordu yalnızca. Asena'yı görmüş, ona eğilip bakmış, sonra tekrar tembelliğine dönmüştü. Asena'da öyle yapmıştı. Nehri tıkayan düşmüş ağaçları kırıp barajı açtığında öyle güzel bir pınar serberst kalmıştı ki, gidip akşama kadar altında keyif çatmıştı.
+
+O da konaklamak için durmuş kervancıların akşam eğlencesine katıldı. Birkaç sikkeyi burada harcamakyan kaçınmadı. Yolda herp daha çok iş bekliyordu çünkü. ZZZ nin etkisi çökmeye başlayınca hancıyı çağırdı. "Bana örgücü bir oğlan getirin de saçlarımı örsün." dedi. Yabanda yaşamaktan dağınık saçla gezmeye, at sürmeye alışmıştı. Ancak istikamet büyük şehre olunca göze batmamak için saçını örmesi gerekiyordu.
+
+Sonra mekana yeni misafirler girdi. Kolcu pelerinlerine sıkı sıkı sarınmış bir avuç yeni yetme... Asena bir şey demeden kalktı, ve onlar girip ortama ısınırken gecenin soğuğuna çıktı. Hancı peşinden geldi. Ona kalması için ısrar etse de, Asena ahırdan XXX'i aldı ve tekrar yollara düştü.
+
+Gecenin dipsiz karanlığında, yıldızların ışığı karlı arazilerde parladığından yer, gökten aydınlıktı hep. Bu sefer bir köye denk geldi. Yalnızca birkaç haneden oluşuyordu. Kervansarayı veya hanı yoktu. O da köyü gören bir tepede, bir ağacın altında kıvrıldı ve kürk kepeneğine sarındı. Kaçaklığının ilk yılı yabanda uyumaya korkuyordu. O yüzden gittiği köylerde kapıları tıklatır, "Yardım edin, beni Onyuk iletti size, misafiriniz olabilir miyim?" derdi. Bir kere bile geri çevirilmemişti. Kimi sevinerek, kimi de söverekte olsa, herkes ona kapısını açmıştı. Ancak Asena yıllar içinde alışılmadık bir nam kazanmıştı. Bu dev gibi, saçı başı birbirine girmiş dağ kadını ansızın kapılarını çalınca insanlar korkuyordu. Başka bir zaman olsa kapılarını çalmış, o sıcak sobaların altında bir döşekte uyuyordu şimdi. Ancak işin doğrusu, zaman içinde, ağaç tiplerinde kar üstünde uyumayı daha rahat bulur olmuştu. Derken uykuya daldı.
+
+Sabah onu çobanlardan biri uyandırdı. Ağacın altında bulduğu yabancının merakındaydı o, ancak Asena çabucak köye indi. Kahvehanedeki yaşlılara selam verdi ve aralarına oturup güzel bir gözlemeli kahvaltı etti. Köy yemekleri dişinin kovuğuna yetmiyordu artık, ancak ona yuvasını hatırlatan tatlar yabanda değil, yalnız bir ailenin sobasında pişen şeylerdi. Peynirli gözlemeleri ardı ardına yedi, sonra da amacalara sordu, "Ey ahali. Anlatın, bir derdiniz var mıdır civarda, ilgileneyim."
+
+Ahali önce şükretti, sonra da yavaştan dert yakınmaya durdular. Civarda bir kurt olduğundan ve köye, kümese dadandığından bahsettiler. "Bu memlekette kurt olmazdı." dediler. "Buralarda sadece tavşan ve yılan gezerdi. Geyiğin, koyunun eksik olduğu yerde kurt ne yapsın?"
+
+Asena başını salladı. Zavallı hayvan, vuran kıtlıktan ötürü göçe mecbur kalan bir diğer candı. Asena icabına bakacağını söyledi ve bir çiğ tavuk talep etti. Tazesinden bir tane kestiler ve tüylerini yolup ona verdiler. Asena da beline astığı tavukla XXX'e atladı. Parmağını yalayıp rüzgarın yönüne baktı. Hep olduğu gibi kuzeyden esiyordu. O da dümdüz kuzeye, taşraya doğru sürdü.
+
+Köyden çok uzaklaşmamıştı ki, ağaçların bir nebze sıklaştığı engebeli bir arazide durdu. Memlekete gerçekten yabancıysa, köy dışında gidip belenebileceği bir alan olmayacağından civarında dönüyor olurdu. Bulduğu çalı çırpıyı yığıp ateş yaktı. Tavuktan bir but ayırdı ve onu kendisi yemek için pişiredurdu. Tavuğun kalanına bıçağıyla kesikler attı ve ağaca iple bağladı. Bu kurt dünyanın bir ucunda olsa bile bu kokuyu alırdı artık.
+
+Aradan vakit geçti. Hırlayan canavar sivri dişlerini bilemiş şekilde ağaçların gölgelerinin arasından belirdi. Ancak bu bir kurt değildi. Tümüyle değildi, en azından.
+
+Geyik boynuzları kavislenerek ve budaklanarak yükseliyordu. Toynaktan dönme iki dev tırnağı toprağa sıkıca tutunmuştu. Uzun bacakları atılmaya hazır şekilde gergindi.
+
+Asena kemerinden bir halat çıkardı. Kurt atıldığı gibi ipi boynuna dolayıp hayvanı yere çaldı. Ardından ağzını, başını ve ayaklarını sıkıca düğümleyerek onu tümüyle mıhladı. Zavallı çırpınıp dururken, Asena ateşi söndürdü ve tavuğun kalanını atına yükledi. Arıdan halatın kalanıyla kurdu XXX'e kervancıların çuval sabitlediği gibi bağladı.
+
+İstikameti kuzeye koydu ve öğlen vaktine kadar yol aldı. Geniş çayırlar bitti, dağlık araziler başladı. Vadilerden gittikçe, sık ve gür, yemyeşil ormanlarla bezeli topraklara vardı. Dağlara bakınca, Fundaman kasabasının birkaç gün doğusunda kaldığını tahmin ediyordu. 
+
+Kurdu attan indirdi ve halatı çözdü. Hayvan kurtulur kurtulmaz kaçtı. "Teşekkür bile yok mu?" dedi arkasından. Sonra deşelediği tavuğu yere attı. Atına binip, geldiği yoldan köye geri döndü.
+
+Kaçak hayatının ilk yılı Yanuz'u ziyarete gelene dek bu kadar kuzeye çıkmamıştı. Buranın havasını özlemişti. Havanın içindeki yoğunluğu ve rüzgarların o ilik donduran soğuğu hemen hissediliyordu. Ağaçların ve pınarların yanında, dökülen yaprakların altından yürüyorlardı. Yaprakların bazıları sararmıştı ve uçlarında zehrin kara dokunuşu gözüküyordu.
+
+Asena'nın yüzü düştü. Bu yaşam dolu topraklar bile ömürlerinin sonuna dayanmıştı. Kurdu buraya getirerek soruna ancak geçici bir çözüm bulabilmişti.
+
+Yokluğun bir hayvana ne yapabildiğini biliyordu. Hikayeler ot bulamayan ineğin et kemireceğini anlatırdı. Zaman içinde, ona bir inek demek bile mümkün olmazdı.
+
+Aynının insanlar için de geçerli olmamasını umuyordu.
+
+Asena güneye, geldiği köye geri sürdü. Kahvehanedeki amcalar para topladı ve birkaç sikke çıkarabildiler. Ödemesini alan kadın tekrar yola düştü. İstikamet batıydı. Ağır ağır yollarda ilerledi. XXX'i koşarak yormadı. Geceleri yol kenarlarında uyukladı ve sabah terkar yol aldı. Çayırlar bitti, ormanlık tepeler başladı, sorna da kayalık vadiler. 
+
+İki tarafı ağaçların püskürdüğü kayalıklarla çevreli bir kanyondan ilerliyordu. Kervanlar için Oymalı'ya giden en kısa yol burası olmuştu hep, ancak başka bir yolcuya hiç rast gelmedi. Bu memleketler kıtlıktan etkilense de, zehir özlerine işlmememişti. Çevredeki ağaçların yaprakları yeşil ve eğriağaçlar tüm kuzey cephelerini kaplamıştı.
+
+Derken önünde yılan gibi kıvrılan bir cüsse belirdi. İki kayanın arasından kayarak yola indi ve yolu kapadı. Yaratığın yılan gözleri, timsah ağzı ve dört çevik bacağı vardı. Sırtı mızrak gibi yükselen dikenlerle kaplıydı ve derisi pulluydu. Cidli maviden mora ve oradan beyaza desenleniyordu. Bir sığır iriliğinde, ama çok daha uzun, yassı bir vücuda sahipti. Ağzını araladığında boğazında kıvılcımlar patladı.
+
+Bu bir etiyon şahmeranıydı. Korkunç ateşi yaşayan her şeyi yakar, göz açıp kapayana dek kemiklerine kadar eritirdi. 
+
+Asena XXX'den indi ve hayvana geri çekilmesini işaret etti. Biçerini gelişigüzel döndürdü. Kasten kayalara ve ağaçlara yakın yürüyordu. Her an gelecek saldırıya hazır, ağır adımlarla yaklaşıyordu.
+
+Şahmeran yanlamasına kayalara tırmanarak yüksekliğe çıktı. Ardından çenesini ardına kadar açtı ve o yakıcı nefesini saldı. Gözle görünür bir şey değildi. Hava ısıyla dalgalanmıştı. Ardından bademciklerinden kıvılcımları patlattı. O dalgalanan hava mavi-mor alevlerle kaplandı. Asena tam bir ağaca sırtını dayamış, ardına saklanmıştı. Ateş şiddetle çarpınca ağaç sallandı. Ancak etiyonun ateşi cansızı incitemezdi. Ağacın kabuğu ısınmıyordu bile.
+
+Etiyonun ateşi tükendi ve nefeslenmek için geri çekildi. O esnada Asena fırladı. Biçerini yere sapladı ve ona basarak zıpladı. Etiyonun kayasının hizasına kadar yükseliyordu ki, biçere emredip onu eline çağırdı. Silah sökülüp eline uçtu. Asena geniş bir saldırıyla hayvanı çenesinden karnına kadar yardı.
+
+Yere indiğinde cesette ardına çakıldı. Kıvılcımı patlatmak için kullandığı morlu sıvı kanla karışık kanyonu dolduruyordu. Asena hançerini çıkardı ve yaratığın dişlerini, ardından da bademciklerindeki kesecikleri kesip aldı.
+
+XXX'e atlayıp yoluna devam etti. Çok geçmeden, bir sürü kervana denk geldi. Sapasağlam kervanlar yol boyu gelişigüzel saçılmış öylece duruyorlardı. Üstlerinde kimsecikler yoktu. Yaklaşınca akıbetleri anlaşıldı. Sürücüler ve arabalarında canlı ne varsa, geriye yalnızca kemikleri kalmış, onlar da güzelce çiğnenip geriye kırıntıları bırakılmıştı. Bu şekilde onlarca araba vardı. Kimisi göç kervanıydı da, şöyle bir göz atmayla bile kasada onlarca insana ait kemikler seçilebiliyordu. İyice bir bakındı. O ruhlara huzur verebilecek bir cenaze için geriye kalan başka bir şey varmı diye, ancak bir yığın kemik tozundan cenaze olmazdı. Heyulalar rüzgara karışıp sonsuza dek yok olmuştu.
+
+Asena yoluna baktı. Vadiden çıktı, dağlık bir memlekete vardı. Irmağı takip ederek akşama kadar devam etti. Yol üstünde denk geldiği kervancılara artık kanyonun güvenli olduğunu söyledi. Laf çabucak yayılacaktı. Kervanlar ana yollarına düşen tehlikeyi fark edince başka dağlardan dolanmak zorunda kalmışlardı. Etiyon epeydir orayı mesken edinmişti ki, Asena han kılıçlarının neden bir şey yapmadığını sorguladı.
+
+Sonra ırmak güneye kıvrıldı ve patika sessizliğe gömüldü. İnsan boyuna varan otlarla bezeli çayırlara vardı. Patikadan ayrılmadan usul usul yürüdüler. Günler geçtikçe nihayet toprak kararmaya durdu. Camdan bir doku edindi. Güneş doğarken, Oymalı'nın alevlenen dağı karşısındaydı. Asena kervanların arasına karıştı. Kolcu devriyelerinden hep aynı yöntemleriyle sıyrıldı. Ancak bu sefer han kılıçları beklemiyordu şehrin kapılarında.
+
+Onca yılın ardından ilk defa Oymalı'yı böyle sakin görüyordu. Akşam sokakları evler boyu dizilmiş değerli mücevherler ve aydıntaşlar ile ışıl ışıldı, ancak sadece sokak köpeklerine ve kürklerine sarınmış titreyen evsizlere yarıyordu. O her akşamı şenlik olan şehir sönmüştü. Soğuktan kızarmış, çaresiz yüzler buraya ait değildi. Anlaşılan kıtlığın pençesinde, insanlar mücevher şehrin onlara imkan sağlayabileceğine inanmıştı. Ancak Oymalı'da mücevherler dağ gibi yığılmaya devam etse de, fazladan yiyecek tek lokma yemek yetişmiyor, herkesin ancak kendine yetebildiği bir dönemdeyse zenginliğini takas edemiyordu. Açlıktan ölen adamın ışıltılı taşlarla işi olmazdı.  
+  
+Asena şehrin merkezine dolandı. Yanuz'un dükkanının önünden geçerken hasretle içeriyi gözledi. Tabii dükkan kapanmış, sahipleri uyumuştu. O sebeple bir hana sürdü. Atını bağladı ve insanların minderlerde uyuduğu geniş odadan bir köşe buldu kendine.  
+  
+Burayı düşünmek bile içine keder düşürüyordu. Bir kase YYY istedi. İçki boğazını yakarken uyku yavaşça ensesine tırmanıyordu.  
+Kaçak hayatının ilk aylarında, nereye gideceğini bilemediği vakit ayakları onu ilk yolculuğunun izine düşürmüştü. Önce Ayazev'e yürümüş, şehrin kapılarından girmeye cesaret edemeyince de Oymalı'ya dönmüştü. Yanuz'a birkaç gün misafir olmuş, onun ekmeğini yemiş, suyunu içmişti. Yanuz anlamıştı bir kabahati olduğunu ama hiç sormamıştı ne olduğunu. Asena da dillendirmemişti. Evde saklanmış, günler boyu köstebek gibi, ne zaman müşteri gelse arka odalara kilitlenir olmuştu. Nihayey Yanuz onun koluna girmiş ve şehirde gezdirmişti. Kepeneğini içinde eşgalini ayırt edemeyenler Asena'yı erkek sanmış, sonunda sevgili buldu diye dedikodu çıkarmışlardı. Mahallenin meraklı teyzeleri bu yabancıyı görmek için dükkana geliyor, Asena'nın saklandığı arka odaları gözleyerek oyalanıyorlardı. Gözler dikilince, eşgali de halk ağzında yayılmaya durunca Asena tekrar yollara düşmüştü.
+
+Ertesi yaz geldiğinde Yanuz'un laneti kalbine ulaşmıştı. Kızın Asena'yı hatırlamadı vakit aldı. Zaten bacakları aksıyor, kemikleri titriyor ve kulakları yarı duyuyordu. Resmen çökmüştü. Asena paniklemişti. Onun solup gitmesine tahammül edemezdi. Asena bir gün onun elini tutmuştu. "Benimle gel." demişti.  
+  
+Yanuz başını sallamıştı. "Ben sana köstek olurum. Yetişemem. Taşrada iyileşsem bile, o hayata yetişemem."  
+  
+"Ben seni beklerim. Hem ikimiz de dikişten anlıyoruz. Seyyar satıcı oluruz. Geçiniriz, ve durumun biraz olsun iyileşince geri gelirsin, söz veriyorum!"  
+  
+Yanuz gülümsemişti. Belki o da bunu istiyordu içten içe, ancak taşradaki haydutların onu götürmeye çalıştığı hayata, şimdi Asena'yı takip etmeyecekti. Annesini bir başına bırakamazdı. Burada onu ne bekliyorsa, yüzleşmeye hazırdı.  
+  
+Esrarengiz aşığı geri döndü diye dedikodular yayılınca, Asena bir kez daha kaçmak zorunda kalmıştı.  
+  
+Kaseyi bitirdi Asena. Horultuların yükseldiği handa boş bir köşe buldu kendine. Uzandı. İyice sarındı. Aşağılık kadın, diye düşündü. Senin bir yol arkadaşı talep etmeye hakkın yok. Ilman'a yaptığından sonra yok.  
+  
+Bir sonraki yıl geldiğinde acı haberi öğrenmişti. Yanuz aylardır ölüm döşeğindeydi. Ne duyuyor, ne görüyor, ne de isimleri tanıyordu. Onun bakımı olmadan annesinin hastalığı da çökmüş, kadın vefat etmişti. Dükkanlarına reis buyruğuyla dikişten anlayan yeni bir hane taşınmıştı. El işleri vasattı, ancak devralırken Yanuz'a da göz kulak olmakla görevlendirilmişlerdi.  
+  
+Dükkanın yeni sahibi yıllar önceden kalma dedikoduları biliyordu. Asena, Yanuz'u görmek istediğinde imalı ifadelerle ağırlamışlardı onu. Yanuz onu tanımamıştı. Ne dediyse, nasıl dürttüyse tepki vermiyordu. Canı çekilip gitmişti.  
+  
+Asena veda ederken onu alnından öpünce, kız onu elinden tutmuştu aniden. Dudaklarındansa iki kelime düşmüştü. "Götür beni."  
+  
+Çok geçti. Yanuz ertesi sabaha çıkmamıştı. Asena'da dileğini yerine getirip, cenazeyi kaçırmış, onu atalarının koşturduğu çayırlarda, bulduğu en güzel çiçek ağacının altına gömmüştü.
+
+Asena onu bir daha görebilmek için nelerini vermezdi. Ama gitmişti işte. Gencecik yaşta göçüp gitmişti.  
+  
+Yürekli bir kızdı. Yavaşça öldüğünü görse bile sevdiği ve istediği hayattan vaz geçmemişti. Kader onun yolunu tıkadığında, o dümdüz yürümeye devam etmişti. Asena ona öyle imreniyor, ama bir yandan da öyle kin güdüyordu ki! Nasıl da bencilce, kendi tercihin için ölebilmek! Geride bıraktıklarını umursamadan. Annesi de onunla birlikte göçmüştü işte, ve o dükkanda bir daha asla göze şayan bir elbise dikilmeyecekti. Bir daha Asena asla onu göremeyecekti. Yanuz bunların hepsini bilmiş, yine de seçiminde diretmişti.  
+  
+Atalarının kanı ve o vahşi dünyaya aidiyeti, onun kalbindeki kadını öldürmüştü. Yanuz ya bir aksilikle yanlış bedene doğmuş, ya da Hilesen bile bile pis bir oyun oynamıştı. Fıtratı onun kalbine dar gelmişti.  
+  
+Asena asla affetmeyecekti. Bunların hiçbiri yaşanmayabilirdi. Onu elinden tutup bir götürebilse... cüret edip belki bunu zorla yapmalıydı. Bir haydut gibi kaçırıp götürmeli, yaban hayatında iyileşmeye zorlamalıydı. O zamanlar Yanuz'un kararına saygı duymuştu. Gözler önünde çürürken, onun seçini, diye düşünmüştü. Ne kolaydı, onun seçimi, deyip geçebilmek. Şimdi, hiçbir şeyin onun canından kıymetli olmadığını biliyordu.  
+  
+Bir defa... sadece bir defa yüzünü görmek istiyordu. Onunla konuşmak için mezarını ziyaret etmişti. Çiçeklerle bezenmiş bir mezar bekliyordu, ancak onu gömdüğü ağacı bulamadı. Zira tüm çayır kara zehirle çürüyüp ölmüştü.  
+  
+Asena haline güldü. Başkasına hayalinden vaz geç demesi de kolay tabii.  
+  
+Sabahın yaygarasına uyandı. Masalar alt üst edilmiş, temizlik yapılıyor, uyuklayan misafirler tekmelenerek yerlerinden ediliyordu. Çırak bir çocuk, elindeki çalı süpürgesiyle Asena'yı tekmeledi. "Kalk hadi oradan, temizlik yapıyoruz, görmüyor musun?" diye bağırdı. Asena başını eğdi, bohçasını sırtlandı ve geldiği gibi usulca şehri terk etti.
+
+Sabahın telaşına uyanmıştı. Oymalı'nın cam kayalarını kemiren keçileri çobanların peşine düşmüş, aş evleri ocaklarını yakmışlardı. Güneşin ışıltısı hayal meyal vuruyordu ki, geceden hallice vakitte aydın taşlar ışıldamaya devam ediyordu. Sokak köpekleri havlıyor, kuşların her biri aynı anda havalanıp kaçışıyordu. Asena'nın kalbini bir kahır sardı. Sonra korkunç bir sessizlik oldu. Köpekler havlıyordu. Atın toynakları taş yolları dövüyor, üstündeki demirler birbirine vuruyor, sokaktaki teyzeler konuşmaya devam ediyordu, ancak hiçbirinden bir ses zerresi bile çıkmıyordu. Teyzeler şaşkınca etrafa bakınıyordu, seslerinin eksikliği onları korkutmuştu.  
+  
+Üflenen mum ateşine olduğu gibi, çatıları süsleyen aydın taşların ışıltıları güneye doğru eğilip sündü ve başka bir yeri aydınlatmaz oldu. Gürleyen dağların ardındaki üstünde gezinen bulutlar sanki bir anda tutulup çekildi. Feci bir rüzgar dalgası vurdu. Fırtına öyle sert, ve ansızın öyle soğuktu ki, hava çıtırdayarak kırıldı. Ansızın kar yağışı başlamıştı. Teyzeler göğüslerini tutup yere düştü. XXX şaha kalktı, ve Asena göğsüne çekiştiren yanma hissiyle kıvrandı. Şehirdeki... şehirlerdeki, Ayazan'daki tüm kalplerden kıvılcımlar yırtılarak koparıldı ve ışık süzülüp rüzgara karıştı. Işıltıların hepsi aynı yöne havalanıyordu. Kalpler sömürülürken, insanlar bir bir sokaklarda bayılırken, başını kaldırıp bakabilen bir tek Asena kalmıştı.  
+  
+Güneyden bir nefes alındı, ve hepsini derince içine çekti.  
+  
+Sonra acı bitti. Ahali bir bir ayaklandı. Çocuklar ağlayıp ebeveynlerine koştu ve hayvanlar kaçıştı. Hava ise git gide kötüleşti. Göz açıp kapayana kadar, o kara bulutlar memleketi sardı. Hava soğudukça soğudu ve korkunç bir tipi bastırdı.  
+  
+Asena şehirde mahsur kalmıştı. Tipi bitene kadar Oymalı'da geçindi. Burada kalmaktan nefret ediyordu. Zira yerliler hiçbir şeyi sikkeyle veya mücevherle takas etmiyordu artık. Yoldaki çakıl kadar boldu bu. Yalnızca emek kabul ediyor, karşılığında da mücevher veriyorlardı. Asena, "Yemeğe ihtiyacım var. Çalışayım, onunla da bana yemek verin." dediğinde kimse yanaşmıyordu.  
+  
+Sonra cenazeler kaldırılmaya başlandı. Nefes bünyesi zayıflara öldürücüydü. Pek çoğunu da sakat bırakmıştı. Kimileri düştükleri sokaklardan hiç kalkmamış, kimse de gidip onları kaldırmakla uğraşmamıştı. Nihayet ceset toplayıcılar, ölen hayvanlara yaptıkları gibi onları arabalara yüklemiş ve dağın kalbine götürdüler. Oymalı'nın camdan ağaçlarına ruh tutunmazdı. Gömülecek bir toprakları da yoktu. O yüzden yeryüzünün derinlerine, aydıntaşlardan bir çukura bırakılır, ruhları kristal koridorlarda ebediyen yankılanırdı. Vatandaş, koruya gitmek yerine atalarını burada ziyaret eder, mücevher duvarlarda onların yansımalarını görürdü.  
+  
+Cenaze arabalarının bazıları, özellikle göçebelerin bedenlerini toplayanlarsa o mağaralara gitmiyorlardı. Onlar şehrin çok dışında ulu orta bir yere atılıp unutuluyorlardı. "Mağaramız sayılı. Çok cenaze götürürsek, taşlardaki görüntüleri bulanıyor, atalarımızı duyamıyoruz. Yabancılar için en uygunu, yabancı topraklara bırakılmaları. Ağaca gömülen memleketten gelmişler, bizde onları ağaçlara atıyoruz işte!" derdi vatandaş. Asena onları bir nebze anlıyordu. Birileri atalarının koruluğuna gelip onların ağaçlarına gömülse ve bu yüzden atalarının ruhlarını kaybetse o da isyan ederdi. Ancak Oymalı'lar buna bir çözüm bulmuyor, başka canları ellerinin tersiyle savuşturuyorlardı.  
+  
+Hikayelerde anlatılan o Zalim mücevher efendileri hala Oymalı'nın kalbinde yaşıyordu.  
+  
+Günler geçti ve nihayet havalar tekrar açıldı. Asena yola düştü. Daha da doğuya sürdü. Cam topraklar sonlandı, bir kasabaya denk geldi. Konakladığı vakit iş sordu. Ona varlıklı bir sığır çobanı yanaştı. "Oğlumun düğünü var, dillere destan olacak! Namını civarda bilmeyen yok. Düğünüme gel, soframıza otur. Yiğit oğlumu varlığınla onurlandır. İşte o zaman dillerden düşmez!" dedi. Koluna, sırtına dokunup, el atıp duruyordu.  
+  
+Asena adamı itti. "Ben ailenin süsü olmam." dedi. "Bir de sofraya davetlisin diyor, pek cömertmişsin vallahi!"  
+  
+Kasabada dişine değer başka bir iş bulamayınca tekrar yola düştü.
+
+Yollar kıvrılıp uzadı. Nihayet ufak bir köye denk geldi. Ahaliye derdini sorunca, kimse sesini çıkarmadı. Biraz vakit öldürüp tekrar yola düşüyordu ki, köyün çıkışında bir teyze koşup yetişti. Kadın yaşlıydı. Ufak tefek bedeni titriyor, değneğinden güç alarak ancak yürüyebiliyordu. Belki bir asır yaşamıştı.  
+  
+Asena atından atlayıp talebi üstüne ona misafir oldu. Teyzenin kız torunları çay, çörek ikram ettiler. Sıcacık öyle güzelerdi ki. Sonunda teyze derdini söküldü. "Baharın ilk haftası han kılıçları yeni savaşçılar bulmak için geldi. Delikanlı bir torunum vardı, hanemde kalan son erkek. O şimdi kayıp. Kuzeye sefere gittiğini biliyorum, ama bir daha haber alamadım. Mutlaka mektup yazardı."  
+  
+"Nereye yollandı, bahsetmiş miydi?"  
+  
+"Evet. Çağlayan Dağ'ın oradaki karakola yollanmıştı. Akarvadi'ye sefere gidecekti."  
+  
+Asena kaşlarını çattı. "Oradaki leşdoğan sorununu çözdüler sanıyordum."  
+  
+"Yok be kızım... yaz gelince bunlar yine hortlamış. Ormanlar, dağlar kaynıyor diyorlardı. Benim torun da tahliye için görevlendirildi. Oradaki halkı tahliye için yani." "Leşdoğanlar ordu gibi geziyormuş. Geldiler de benim torunumu aldılar ya! Aman... memlekette asker kalmamış..."  
+  
+"Geçen sene ordu yollamışlardı. Geriye tek tük dolaşan bir avuç kaldı sanıyordum." Asena derin bir iç çekti. Elini kadının omzuna koydu. "Tamam, oğlunu bulacağım. Sana söz veriyorum." dedi.  
+  
+Sonunda dişime dokunur bir uğraş.  
+  
+Sonra kadın özür dilemeye durdu. "Ama evladım, benim sana verebileceğim hiçbir şey yok. Kızlarımla bir başımıza geçiniyoruz. Elimden ne gelir bilmiyorum."  
+  
+"Zaten istikametim o yöneydi teyze, sen dert etme." dedi çabuk bir yalanla. Çörekler için teşekkür ederken kadının elini öptü. "Bana şans dilesen yeter."  
+  
+XXX'e atladı. Bu sefer tam ters yöne, tekrardan Oymalı'ya doğru döndü. Doğuya gidecekti. (Fundaman epey güneyi) Tahliyeye yardım edecekti.  
+  
+Oyalanmadan sürdü atını.
+
+Ormana avlanamaya girip yoldan çıkınca daha önce görmediği, duymadığı bir köye varacak, bir abalı kişi çıkacak ve bir isteğimiz var diyecek, bir hastamız var, yakında kıvılcımı sönecek, o ise bu olmadan sonlanmasını istiyor, hangimiz yapsak eli kanlı olacak, vicdanımız el vermiyor, bizim için bunu yapar mısın? asena da onun bir şifacıya ihtiyacı var çabalayıp hayata tutunabilir diyor (babasının da ruhunun çözünerek öldüğüni anımsar vaz geçsin istemez) ancak adam başını iki yana sallıyor ve yok o uzun zaman önce vaz geçti ve onu bekleyen sonla barıştı, biz artık güneyden bir nefes daha çekilirse onu ne halde bulacağımızdan korkuyoruz, lütfen o hala kendi adını söyleyebiliyorken son ver diyecek sonra asena kabul edecek ve vücudunun çoğu kararmış bir adam görecek sakallı gözlüklü adam gülümseyip son sözünü iletecek ve asena boynunu kıracak (son sözü söyledikten sonra Asena'nın odadan çıkıp dışarda bekleyen kişiye "Teslim alabilirsiniz." dediğini göster sadece, öldürdüğü anı gösterme). Cenazesi ağacının altına gömülüyor nasıl gür bir ağaç olduğunu görüyor asena onun ve tezat kalbini parçalıyor, en yaşama arzusuna sahip kalpler aynı zamanda en kırılganları oluyor  
+  
+Acayip bir adetle, bu ahali heyula koruluğunu köylerinin içinde tutuyorlar, evlerin arası falan full ağaçlarla dolu. Cenaze sokakta oluyor yani. Abalı kişi onunla oturuyor. Ona yol tarif ediyor ve "Ahalimiz nesillerdir dostlarıdır. Onlara söyledim, seni kollayacaklar. Leylekleri izle, onlar tehlikeye varırsan seni uyaracak." Sonra bir de nazar boncuklu bilezik veriyor. "Kem gözlerden korusun." diyor.  
+  
+Bazı ağaçların kuruduğunu görüyor. Abalı "Nesillerimize bu atamızı kazandırdın. O şanslıydı. Pek çokları o kadar değil. Nefes vurduğunda bir daha kalkmayanlar olur. Ağaçları kurudu. Ruhlarından da bir ses duymadık."  
+  
+Asena onlara veda edip kuzeye devam ediyor. Yolda şaibeli tipler kervanlar görüyor. Biri bize eşlik et para verelim diyince ben paralı asker değilim diyor eşgallerini beğenmeyip (haydut bunlar baya). Sonra sürücü kadın kervanın perdesini açıyor ve yaralı adamları gösteriyor. Asena "O tarafta olup bitenden haberiniz yok mu? Ne diye yaralıları oraya götürüyorsunuz?" diyince "Bildiğimiz bir şifacı var. Bu bölgeyi atlatsak yeter." diyorlar.  
+  
+Asena onların yanında sürüyor, ve gece vakti nöbet tutuyor onlar için. Onlarda gündüz kervanda uyumasına izin veriyorlar. Asena onların ne halt çevirdiğini anlamak için ağızlarını arıyor ancak haydutlar kurnaz, lafı şakaya çevirip, "Hayat zor be ablacım!" diyerek geçiştiriyorlar. Yaşlı başlı kadınların ve adamların ona abla demesi midesini yavan buluyor. Sonra yol kenarlarında leşdoğanların cesetleri ve kemiklerini buluyorlar sağda solda, acayip, bozulmuş bedenler, uzuvları yanlış yerde ve kemiklerinin her biri başka boyutta.  
+  
+Nihayet tahliye bölgesine varıyorlar. Bir köy beliriyor. Evlerin yarısı boş ve ahali korkarak bakıyor camlardan. Toprağa kazıklar saplamışlar hep pencerelerin önüne ve köyün etrafına çember halinde. Kazıklarda kan izleri var. Asena ödemesini alıyor ve haydutları yoluna gönderiyor ama gözleri kısık. Ne iş çeviriyor bunlar diye. Ancak görmediği bir suçu cezalandıracak değil. Benimle de bir daha denkleşmeyecek kadar akıllılar, diye düşünüyor.  
+  
+Ahaliye soruyor Asena, kolcular nerede diye. "Epey önce tahliyeye geldiler de, uyarmak için devam köylere gitmişlerdi" diyorlar.  
+"Haber yok mu? Diğer köylere ne oldu."  
+"Hepsi darmaduman. Köylerin hepsi yerle bir olmuş, sağ kalanlar anlattı. Kolculara güvenmişler. Leşdoğanlar onları dağıtmış, korucular da köyleri koruyamayacağız diye dağlara mevkilenmiş. Şimdi oradan savaşıyorlar."  
+Asena kızıyor. "Leşdoğanları durduran yok yani. Siz ne diye gitmiyorsunuz öyleyse?"  
+"Nereye gidelim yahu? Gidenin hali bundan iyi mi sanki!" diyor ihtiyar bir kadın. "Oymalı sokaklarında dileneceğime takviye gelene dek evimizi savunuruz!"  
+"Takviye mi? Nereden gelecekmiş bu takviye?"  
+"Sınırdan komutanları görevlendirmişler, yakında gelecekler yardıma."
+
+Sınırdan mı... ta sınırdan neden asker konuşlandırıyorlar buraya? Mevzu o kadar büyükse, neden ordu gelmiyor?  
+Asena yüzlere bir daha baktı. Aralarında korkanlar da vardı, eşyaları toplanmış, kaçmaya hazır bekleyenler de. O yaşlı teyze ve çevresindekilerse silahların kulanmış, ölümüne dek savaşmaya hazırdı.  
+Asena bu delilik, diye düşünüyor. Gururları izin vermiyor göçmelerine, ancak takviyeye umut bağlamışlar.  
+Asena atına atlıyor. "Bir uçurumun kıyısındasınız ve altınızdaki toprak gevşiyor. Eğer düşerseniz, hepiniz düşeceksiniz." Sonra kazıklardan birini tekmeliyor ve yere sağlam sabitlenmediğinden devriliyor. "Ancak eğer duracaksanız, sıkı durmak zorundasınız. Bir ağacın kökü, gevşeyen toprağı bir arada tutabilir. Atalarınızın işlediği bu toprakları, ancak tek yürek olursanız bir arada tutabilirsiniz."  
+  
+Yoluna devam ediyor. Artık kaçsalar da, kalsalar da, iyi iş çıkarırlar diye dua ediyor.  
+  
+Sonra geniş çayırlara varıyor. Hafif sisli, ıslak bir gün. Ufukta, uzun kara otların içinde yürüyen gölgeler görüyor. İrili ufaklı insan siluetleri, Öylece dikiliyorlar, yürüyorlar, bakınıyorlar. Asena biçerini çekiyor. Hepsinden uzak sürüyor atını. Onların insan olmadığını biliyor. Bazılarının gölgesi bile öyle acayip ki, ileride ağaç mı var, kaya mı, yoksa bir leşdoğan mı ayırt edemiyor. Hele çalının içinden bir tanesi ayaklanacak diye pür dikkat. O an bir ata değil, kamgıra biniyor olmayı diliyor.  
+  
+Vakit epey geçmiş ki, bir köye denk geliyor. Ancak içeride kimsecikler yok. Evleri geziyor, sesleniyor, ancak bir yanıt yok. Bir kavga da yok. Sadece aceleyle toplanmış eşyalar ve telaşla yola çıkmış yük hayvanlarının izleri kalmış.  
+  
+Yola devam ediyor. Çayırın yanlarında toprak yükseliyor ve gittikçe uçsuz bucaksız bir vadide ilerler oluyor. Daha sonra bu yükseltiler karlı dağlara dönüşüyor. Dağların aralarından akan ırmaklar bereketli vadiler oluşturmuş. Sonra bir köy daha görüyor, ancak buradan duman tüttüğünü görüyor. Dizginlere asılıyor, XXX dört nala atılıyor.
+
+Köy darmaduman. Evler yıkılmış, taş duvarlar saçılmış. Asena olup biteni anlamaya çalışıyor. Dev ayak izleri var. Yere çapa gibi saplanmış bir şeyin izleri her yerde, ancak anlamsız bir şekilde hepsi birbirinden farklı izler. Kar yağdığından çoğu iz kapanmış, insanlara ne olduğunu anlayamıyor. Ayağının altında çakıl gibi bir şeyler oynuyor. Elini atınca, taş gelmesini beklerken yumruk gibi bir kemik buluyor. Karın seyreldiği bir ara sokak bulunca, yerlerin irili ufaklı kemiklerle kaplı olduğunu görüyor. Bir yılan iskeleti gibi yol boyu kıvrılan bir kemik dizini var. Bir sürü kafatası etrafı süslüyor, ve hayvanlara ait olabilecek kemikler.  
+  
+Asena yıkılmamış evleri arıyor. İnsanlar hazırlanmaktayken yakalanmışlar. Bir evin penceresi patlamış ve evin ortasında dört tane insan şekilli kemik duruyor. Bunlar insan iskeletleri değiller. Yere çökmüş, başlarını eğmiş figürler, tamamen kemikten birer kalıp kesilmişler. Üstlerinde kıyafetler duruyor, ve parmakları, yüzleri, hepsi kemikten, kaskatı, desenli cam gibi birbirine oturmuş.  
+  
+Asena bir sürü kemik yığını buluyor. Köydeki insanlara ait olamayacak kadar fazla, irili ufaklı kemikler, ve bazıları reçineyle tutturulmuş gibi yapılarını koruyor, dik duruyor, köşelerde dikiliyor. Asena bir tıkırtı ve sürtünme sesi duyuyor. Bu tek duvarı yıkılmış bir evden geliyor. Köşeyi dönecekken biçerini çekiyor. İçeri bakınca, boş. Diğer yerlerdeki gibi bir kemik yığını buluyor yalnızca. Kanlı sarılı bir sıvı kemiklerin arasını doldurmuş.  
+  
+Yığın titremeye başlıyor, ve Asena gardını indirmişken, kemikten dizilmiş eklemli bir pençe yılan gibi fırlıyor. Asena'yı göğsünden yakaladığı gibi korkunç bir güçle çekiyor. Ne olduğunu anlamadan, kemik yığının içinden böcek ayağı gibi eklemli ayaklar çıkıyor, üç, beş, on tanesi, ve Asena'yı baskılayarak içlerine gömmeye çalışıyorlar. Yığının ortasına ayağını basınca, bacaklarının gücü direnmeye yetiyor. Biçerini yere düşürmüş. Onu yıkmaya çalışan kemik bacakları da tuttuğu gibi eklem yerlerinden koparıp atıyor. O esnada göğsüne yapışmış pençeden bir iğnenin etine girdiğini hissediyor. Korkunç bir yanma hissi akciğerlerini dolduruyor. Asena'nın sağ kolu gevşiyor, bir şok vuruyor, ve Asena'nın kendisine yönelip onu boğmaya başlıyor. Bacakları gevşiyor, beli bükülüyor, ancak felç oluyor gibi değil, iradesi dışında bükülür gibi, kuvvetle ona ters düşüyorlar. Bu şok kemiklerinin ta içinden geliyor. O iğne büyüyor, ve giderek Asena'nın iskeletinin içine büyürken, kızın bedenine hükmediyor. Asena bir dizinin üstüne çöküyor. Hala hissedebildiği sol koluyla biçerini alıyor yerden ve göğsüne saplanan pençeyi kökünden koparıyor. Uzuv cansız düşerken, Asena kemiklerinin iliğinden kayarak bir şeyin sıyrılıp çıktığını hissediyor, ve o koca, etli iğne yere düşüyor. Kemik yığını hala kıpırdanıyor. Boyutu küçülüyor ve içerideki kemiklerden, eklem eklem yeni bir pençe diziyor kendine. Uzuv yükselirken, Asena onu da parçalıyor. Ardından biçeri ardı ardına indiriyor yığına, ateşini de üflüyor silahının içine ve alevler yutuyor kemikleri. Bir daha vuruyor, ve sonra bir daha. Geriye yanmış kemik tozundan başka bir şey kalmayana dek eziyor. Sonra kendini dışarı atıyor.  
+  
+Kıyafetini parçalamış koca bir delik oluşmuş, XXX'e varıp yedek kıyafetlerini giyiniyor, sonra da hayvanı sıkıca bağlıyor. Leşdoğan bölgelerinde asla onu bağlamaz, çünkü hayvan gerekirse kaçabilsin diye, bunu zor yoldan öğrenmişti bir keresinde. Ancak fark etmeden bir kemik yığınına yürümesini göze alamazdı.  
+  
+İskeletin içine büyüyen bir yaratık. Bu bir leşdoğan değil. Bu bambaşka bir şey.  
+  
+Ev ev geziyor, ve bu korkunç kaderle yüzleşmiş başka insanlar buluyor. Hala aklında bir soru var. Kemikleşmiş insanlar bir elin parmağını geçmez, ve kalanının ne cesedi var, ne de leşdoğanlara heba olmuşlar. Buradan götürülmüş olmalılar, diye düşünüyor.  
+  
+Nihayet, bir sokakta, kolcu zırhı ve elinde biçeriyle ölmüş birini görüyor. Yanına varıyor. Tümüyle kemik kesilmiş. Üstünü arıyor. Bir defter buluyor. Emirler yazılmış. Ardından da kolcu bölgede ne gördüyse yazıya dökmüş. Gözcülük yapıyormuş.
+
+İlk sayfada "Egemen piyade, üçüncü birlikten, gözlem raporu." diye başlık atmıştı. Buldum, diye düşündü Asena. Defterin başında atandığı ilk günleri anlatıyor. Ardından tersliklerin başladığı ve ana ordunun dağıtıldığının haberinin gelmesini. Halkı göçe hazır etmekteki çabalarını ve onların inatçılığını anlatıyor. Sonra acayip gölgelerin taşrada gezdiğini söylüyor. Leşdoğan değil. İhtişamlı patikacı değil. Acayip, bin boynuzlu, korkunç bir gölge, derin nefesler alarak çayırın karanlığında köyü gözlüyor. Bir sayfada, halkın ağzında dolanan bir efsaneye yer veriyor. Bu köyün ta mazisinden beridir ona musallat olmuş kargalı kişiler olduğundan bahsediyor. "Halk hep bir ataları olduğundan, bir de kargalı kişileri olduğundan bahsediyor. Bugün bir kadın bana hediye olarak bir koyunun kalbini söküp getirdi. Geleneklerini anlamıyorum. İlk göçe çağırdığımda olduğu gibi, ne zaman şansa veya bir mevzuyu tez halletmek isteseler, işe koyulmak yerine ellerine bıçak alıp bir hayvan kurban ediyorlar. Kan içiyorlar, ve bunun onları kargalı kişilerden koruduğunu söylüyorlar. Memnun olmadıklarını, ama bedelinin bu olduğunu söylüyorlar." Sonraki sayfada tek bir cümle yazıyordu. "Kabuslarımın arasında, bazen kardeşlerimi görüyorum rüyamda, ve kendimi evde zannediyorum, ağlayarak uyanıyorum ve artık dayanamıyorum." Defter birkaç günü daha kayda alıyor. Anlam veremediği yüzlerin pencerelerde belirdiğinden bahsediyor, komutana burada acılı ölümlerden ötürü gaddar heyulaların dolaşıyor diye uyarıyor. Ahalinin geceleri asla dışarı çıkmadığından ve "Bir daha giremezsin." diye de onu uyardığını iletiyor. Rüzgar uludukça içinde çığlıklar duyduğuna yemin ediyor.  
+  
+Sonra bir sayfa daha. "İki fersah doğuda dev çobanlar dev bir leşdoğan buldu. Tırtıl gibi sulu ve boğumluydu. Çoktan öldürülmüştü, ve karnından bebekler dökülmüştü. İnsan bebeklerine benziyorlardı. Kenardakiler donmuş ama yığının içindekiler hala çırpınıyorlardı." Son sayfada, bir komutana yazılmış gözlem raporu değil, annesine yazdığı bir son söz yer alıyordu. "Gölgeler büyüyor, ve güneş sönüyor. Hala nefes alsam da, ceset gibi çürüyorum. Özür dilerim anne, umudumu yitirdim. Özür dilerim... özür dilerim." Defterin kalanı bomboştu.  
+  
+Asena defteri kepeneğinin iç cebine tıkıştırıyor. İlk görevinde yitip gitmiş bu zavallının son sözlerini ailesine mutlaka iletecek. Kapalı alandan çıkınca evleri darmaduman eden her neydiyse Asena'yı bir kere daha şaşırtıyor. Mutlaka iz bırakmış olmalıdır, diye düşünüyor. Bu toprakları kendi haline terk edecek değil.  
+  
+Köyün çevresinde ağır ağır geziniyor, her üç beş adımda bir çömüp iz arıyordu. Kar üstünü örtse de, ev yıkacak boyutta bir mahluk toprağa işleyen izler bırakırdı. Biçerini kardan zemine yakın savurunca, onun rüzgarıyla bir alanı temizliyordu. Ancak nafile. Hiçbir iz bulamadı.  
+  
+Derken bir şahin çığlığı duydu. Bu kolcuların aralarında haberleşmek için kullandığı bir çığlıktı. Döndü. Taşranın ta uzağında ona doğru yürüyen iki kolcu geliyordu. Ona sesleniyorlardı.
+
+(DEĞİŞİM! Asena önce bu kemikleşmiş cesetleri falan buluyor, sonra defteri buluyor ve okuyor, sonra iz aramak için etrafı geziniyor, bir şey çıkmayınca ipucu aramak için köye geri giriyor, o sırada ses duyup yaratığın kapanına yakalanıyor, ancak yaratık onun direnmek için koyduğu bacağını çekip onu komple yere mıhlamayı başarıyor ve bu versiyonda Asena'yı neredeyse tümüyle kukla gibi yönetiyor, kız ocağını harlıyor onu kendi içinde yakmak için ancak o soğuk hisse erişemiyor, fazla derinde geziniyor, onu yakamıyor, ve tamamen kaybederken bağırışmalar duyuyor iki kolcu yetişip kesiyorlar yaratığı. onlar vura vura kemik tozuna dönüştürüyor yığını. Asena da hala yarı felç gibi şok içerisinde kenara yığılıyor.) (bide önceye bir sahne, haydutların arabasındayken ve ne halt çevirdiklerini anlamaya çalışırken onlara "Burada çok kolcu gezer mi?" diye soruyor. Onlar da "Bilmem, ama denk gelirsen eyvah olsun, artık kimsin, ne halt ediyosun diye bile sormuyorlar, direk doğramaya giriyor herifler, akıllarını yitirmişler." diye gülüyorlar. Asena da yararlılardan birinin koca kılıç kesiğini gösterip "Kolcular yapmadı değil mi bunu?" diyor. Elemanda "Kim yaptıysa bok gibi sallıyodu kılıcı diyor." iyice sırıtıp)  
+  
+Asena duvara sırtını dayamış soluklanıyordu. Göğsünde kıyafeti parçalanmış, kocaman mor bir delik görüyordu, ancak ne kan akıyordu, ne de bir acı hissediyordu, o acayip uyuşma sancısından başka.  
+  
+Kolcuların biri kız, birsi oğlandı. Asena biçerine uzanmaya yeltendiyse de kolu gevşedi ve bir türlü sapını tutturamadı. Bunu gören kolcu sert bir tekme vurdu eline. Boynuna biçerini dayadı. "Sen buralardan değilsin? Kimsin sen!" dedi.  
+  
+"Ben... buraya haber bulmaya gelmedim."  
+  
+"Ne haberi? Hangi efendiye hizmet ediyorsun?"  
+  
+"Efendi? Eh... ben bir aile için oğullarından haber bulmaya yollandım. Oymalı civarında bir hane."  
+  
+"Oymalı mı? Ne işin olurmuş ta oradan buraya? Söyle şimdi, haydut musun, hırsız mı?"  
+  
+Asena yumruğunu sıkıp gevşetiyor, yavaşça kollarının güç kazandığını hissediyordu. "Egemen piyade, cesedi iki ev aşağıda. Onu arıyordum ve buldum."  
+  
+Kolcu ikna olmaz. Asena'yı öldürmeye niyetlenmiştir ki, diğer kolcu "Dur hele." diye araya girer. "Şu çayırdaki at senin mi?"  
+  
+Asena başını sallar. Kolcular kulaktan kulağa fısıldaşır. Asena atın üstündeki çantaları aradıklarını anlar. Oradaki canavar ganimetlerini bulduklarını umdu.  
+  
+Sonra erkek olan elini uzattı. Asena'yı ayağa kaldırdı. Kızın bacakları titriyordu ancak sırtını duvara yaslayarak durabildi.  
+  
+"Aramaya geldin madem, anlat bakalım neler buldun?"  
+  
+Asena başını salladı. "Pek bir şey değil. Köyü dev bir şey talan etmiş, ve geriye bu kemikler... her neyse... bunları saçmış. Dört yanda izini aradım ama nafile." Biçeri şimdi yerdeydi, ve uzanma şansı yoktu. Kadın olan kolcunun gözlerinde cinayet vardı hala.  
+  
+Bulgularını paylaşırlar. Kolcular mevzilerdeki durumu anlatır. Asena'da burada gördüğü şeyin nasıl cadı efsanelerine bağlandığından. Kolcular Asena'nın dün ziyaret ettiği köyün göçe çıktığını söyleyince, Asena rahatlar ve "Öyleyse tüm takviye kuvvetlerini bu kötülüğün kalbine yönlendirmelisiniz." der. "Burada olan biten leşdoğan mevzusunu aşıyor. Bu köye bir canavarın saldırdığını düşünmüyorum." Defterdeki satırları düşündü. "Burayı izliyor, ve ardından kurban toplamaya geliyorlardı. Leşdoğanları saçan bir güç var bu topraklarda. Belki kargalı kişiler, belki başka bir şey." Aklına en kötüsü geldi. Dokunduğu topraktan canavarlar doğuran o dev silüeti gördü. Kavar'ın görüntüsü kalbine oturdu.  
+  
+"Sen nereden biliyorsun tüm bunları?"  
+  
+"Eğer evinize dönmek istiyorsanız bana güvenmek zorundasın. Kaynağı söndürmeden, ölümün filizlenişini durduramazsınız."  
+  
+Kadın kolcunun yüzü kedere gömülmüştü. "Haklı olabilir." dedi. "Bu yeni değil."  
+  
+Asena gözlerini kıstı. "Buralı mısın?"  
+  
+"Evet. Sınırda görevlendirilmiştim, ancak aslen buralıyım. Dedem buralıydı, biz de mevsimden mevsime uğrardık. Adetlerini bilirim. Hikayelerini bilirim. Anlattıkların asırlardır bilinen şeyler."  
+  
+"Neden bahsediyorsun?" dedi erkek kolcu.
+
+Kadın devam etti. "Buranın kuzeyinde, iki dağın arasında demirden bir kale olduğu anlatılırdı. Gölge gibi süzülen cadıların iniydi. Buraya bir günlük mesafede. Oraya kimse yaklaşmazdı, kolcular bile."  
+  
+Asena elini göğsüne koydu. "Köyünü böyle bulmana üzüldüm."  
+  
+Kadın yıkık duvardan dışarıyı gösterdi. "Sokaklar neden bu kadar geniş biliyor musun? Buralar hep çiçek bahçesiydi. Çayırda hep rengarenk olurdu. Daha birkaç yaz önceye kadar... şimdi kurudu gitti."  
+  
+"Burada yaşananların ona bağlantılı olduğunu düşünüyorum. Şimdi yolum oraya. Belki kaçırılanlardan hayatta olanlar vardır."  
+  
+Kadın hala biçerini sıkı sıkı tutuyordu. "İlk gördüğümde... senin onlardan biri olduğunu düşünmüştüm."  
+  
+Asena, belki de onlara anlatarak hata ettim, diye düşündü. Artık çok geçti. Dikleşti. "Kadim cadılarla yüzleşeceğim. Şerlerine birinin son vermesi gerek." Biçerini yerden aldı. Kolcular tepki vermedi. "Komutanlarınıza haber edin. Burada öğrendiklerinizi değerlendirsinler. Toprağı onun halkından iyi bilen yoktur. Halkın asırlardır anlattığı hikaye buysa, dikkate almalılar."  
+  
+Erkek başını salladı. "Komutanlar bunu takmaz bile. İki kolcunun köydeki bir yabancıdan duyduğu hikayelere dayanarak mı?"  
+  
+Asena elini kepeneğine soktu. "Bir gözcünüzün raporları fikrini değiştirir mi peki?" Defteri onlara uzattı.  
+  
+Kolcu sayfaları karıştırdı. "Vay anasını... evet. Bu durumu açıklayabilir."  
+  
+"Defteri verin, sonra da gördüklerinizi anlatın. Beni lafa hiç karıştırmazsanız en iyisi." Asena elini uzattı. "Defter Egemen'in annesine son mektubunu barındırıyor, o sayfaları almak zorundayım."  
+  
+"Olmaz. Komutan yırtık sayfalara ne diyecek?"  
+  
+"Uzlaşmamızın tek yolu bu." dedi Asena.  
+  
+Kolcu bir an zor kullanmayı gözden geçirse de, nihayetinde defteri isteksizce uzaktı. Asena askerin hislerini paylaştığı sayfaları yırttı ve özenle katlayıp cebine koydu.
+
+Asena dimdirek kuzeye sürdü. Hikayede tasvir edilen dağa doğru. Yol üstünde gariplikler çoğaldı. Derken bir ağaçlıkta, acayip bir leşdoğanın dimdirek ona baktığını gördü. Vücudu tümüyle pasparlak ve kıpkırmızılardı. Asena şaşkınlıktan atı durdurdu. Mahluk insan şeklinde görünüyordu ancak sağ kolunun olması gereken yerde kocaman, kılıç gibi bir kemik püskürüyordu. Diğer koluysa kısacıktı, bir bebeğinki gibi ve koltuk altına küçük dal parçaları tıkıştırmıştı. Bacakları da bir atınki gibi tersine bükümlüydü. Kendini ileri fırlata fırlata yürüyor, dengesini sağlamakta zorlanıyordu. Dudakları yoktu. İnlerken hep salyası akıyordu. Asena'nın atına doğru yürüdü. Sonra kardan bir tepeciği aşamayıp yüz üstü yere düştü. Asena atından atladı. Boynunu vurmadan önce vereceği tepkiyi izledi, ancak yerdeki mahluk kar üstünde uzanırken öylece durdu. Kımıldıyor, yukarı, Asena'ya bakıyordu. Küçük kolunun gücü kalkmasına yetmiyordu. Kemikli olanı yere saplayıp kalkmaya çalışıyordu.  
+  
+Asena boynunu vurdu. Sonra elini alnına koydu. Ne oluyor ulan burada?  
+  
+Yakından inceleyince, yaratığın uzuvlarının birbirine ince, gümüş bir iplike düğümlenmiş olduğunu gördü. Tam uzuv buğumlarında ve eklem yerlerinde kolunun, bacağının rengi bir anda değişiyordu. O sulu kırmızı tümüyle derisi yırtılmış ve sürekli kan sızdıran bir bedenin rengiydi. Leşdoğanların saçma bedenlerinin aksine, dikkatli bakınca, bu yaratığın kas yapısı bir insanınkine tamamen uyuyordu.  
+  
+Bu bir insan...  
+  
+Atına döndü ve ağaçlıkta ilerlemeye devam etti. Tepe tepe aştı. Gece oldu, gölge bir kuytulukta uyudu. Ateş yakamayınca soğuk bir ayrı çarpıyordu. Ancak leşdoğanlar ateş gördümmü güveler gibi koşup gelirlerdi. Bu zaafları ölümcüldü. Kolcular meşaleleri bir yöne uzatırken diğer yönden kılıç vurur, leşdoğanlar ateşe bakacam derken kellelerinden olurlardı. Hep bilindik yöntemlerdi bunlar.  
+  
+Ertesi şafakta tekrar yola düştü. Çok geçmeden, ormanlığın içinde bir düzlükte bir köye denk geldi. Bu kadar derinde tahliye etmemiş insanlar mı var?  
+  
+Burada orman keldi. Tek kabinlik kulübeler gibi gözüken tek kapılı evler, derindeki mağara gibi oyulmuş odalara çıkıyordu. İpliklere deriler asılmış kuruyordu. Kemikler dizilerek çitler ve tezghlar yapılmıştı. Köyün meydanına kocaman bir ateş yakılmış, küllerini etrafına saçarken insanlar etrafında sırnaşıyordu. Ahali canavar gibi çarpıktı. Asena tereddütle köyün içine yürürken, eşgallerini görünce dört nala kaçmak istedi. XXX bile huysuzlanmıştı.  
+  
+Tırmıklarını ve tırpanlarını kuşandılar. Bir anda Asena'nın etrafı sarılmıştı. Hepsinin eti kırmızı, vücutları parça parçaydı. Bağırmaya, çığlıklar atmaya başladılar. Kiminin ağzı beş parçaya açılıyordu, kiminin gagası vardı, kimininse yüzü bomboştu.  
+  
+Asena sakinliğini korudu. Zarar vermeye gelmediğini, ne olup bittiğini anlamaya çalıştığını söyledi. Hep bir ağızdan bağırıştılar. Onu istemediklerini, öldüreceklerini söylediler. Asena onlara kim olduklarını sorar, ve verdikleri tek cevap "Biz buralıyız, senin işine ne!" olur. Asena'nın saksı çalışır. "Ben kolculardan değilim. Gezginim sadece. Yol sorucaktım." Bir tırmık boynuna dayanınca gülümsedi. "Kolcuları siz mi dağıttınız! Bana dediler ki hepsi etrafa kaçışmış."  
+  
+Yaratıklar gülmemeye durdu. Aralarından sırık gibi bir tanesi, suratından dışarı halka halka dişler püsküren, konuştu. "Öyle bir sıçtık ki ağızlarına! Gelmiş dallama bize tahliyeden bahsediyor. Onu orada öldürecektik. Sonra sürüsünü getirdi de ormanda kaçımızı helak ettiler." Tırmıklar geri çekilirken, sırık böbürlenmeye devam etti. "Bizde kamplarını bulduk, ve leşdoğanları doğruca oraya sürdük. Kahrolasılar bir orduyla gelmiş neredeyse. Şimdi hepsi darmaduman!"  
+  
+Asena gözden geçirir. Tırmıkları gör, vücutları zayıftır. Biçeriyle tüm köyü temizlemesi çok vaktini almaz. Ya da dönüp kolcuları uyarması. Ancak içinde başka bir his büyür. Kalbi heyecanla çarpar. "Mahsuru yoksa, yoluma gitmeden evvel biraz dinlenebilir miyim?"  
+  
+XXX'i bir kemik kazığa bağlar ve onlara ateşin başında katılır.
+
+Yaratık ahali kalın kürklere giyinmişti hep, ancak yakası açık kıyafetlerinden ya da umursamazca giydikleri donlarla yarı çıplak gezenleri vardı. Kadınların memeler, erkeklerin çükleri sarkıyordu. Sadece ısınmak için giyiniyorlardı anlaşılan. Çocuklar çarpık uzuvlarıyla etrafta yürüyor, birbirilerine sürtünüyorlardı. Asena'nın çevresinde olmayan kimse konuşmuyor, oyun oyamıyor, ya da bir işle ilgilenmiyordu. Oturaklar yoktu. Sokak ortasında öylece toprağa oturuyorlardı. Kediler gibi, birbirlerinin et vücutlarını ve dikiş izlerini yalıyorlardı. Bazıları ıslak bezler değdiriyordu. Etlerini nemli tutuyorlardı.  
+  
+Ateş başında biri karşısına oturur. Adamın göbeği açıktır, çünkü ağzı göbeğindedir ve çevresinden sakalı püskürmekedir. "Sen taze halktansın değil mi? Vah vaah!" der göbeğini tutar. "Hatırlıyorum. Nasılda açtık, nasılda üşürdük. Hastalık sarardı, bide leşdoğan dalardı. Şimdi hepsi bitti. Bu ateşimiz bile keyfi. Kış bile incitemiyor artık bizi!"  
+  
+Asena başını salladı ama adamın gözleri yoktu, o yüzden sesli cevap vermek zorunda kaldı "Dikişlerin ağrımıyor mu?" dedi. Yaratık somurtunca göbeği sarktı. "Başta çok acıyor, ama şimdi sadece kaşınıyor. Cadılar bide kukla etmese, pek iyi! Canına sıçtıklarım, eline giydiriyor da ha babam yürü, bir yerlerden bir şeyler toplatıyor falan, keyfim kaçıyor!"  
+  
+Kafası hilal şeklinde, ördek gibi kısa bacaklı biri ona bir tas çorba getirdi. "Siz tez kanlılar ne yer bilemedik ama, beğenmezsen söyleyiver başka bişi edelim!" dedi. Kasenin içinde bir sürü böcek ezilip bulamaca çevirilmişti. Ancak pekte iyi ezilmemişlerdi ki arada kanatları, bacakları ve antenleri seçilebiliyordu.  
+  
+"Size bunu cadılar mı yaptı? Bu civarlarda inleri var diye duymuştum."  
+  
+Başka bir yaratık onu tuttu. "Hepsi onların işi." dedi. "Severler de, keserler de."  
+  
+Asena "Burası güvenli mi sizce?" deyince, "Leşdoğanlar bize ilişmez. Senin halkın da gelip katletmese biz halimizden memnunuz!" derler.  
+  
+"Sizi kaçırdıkları günü hatırlıyor musunuz? Bu... değişimi yaşadığınız günü."  
+  
+Yaratığın tek gözü açıldı. "Dağa götürüldüydük. Mahzende bir dikiş odası ve..." Elini alnına koydu. "...ne bileyim, hatırlamıyorum. Yaşlandık be artık!"  
+  
+Asena bir süre daha ateşte ısındı, ancak burası onu iyice germişti. "Bana müsaade." dedi ve XXX'i çözdü. Eli kıskaçlı bir çocuk ona el sallıyordu. Asena da ona el salladı. Sonra yoluna onların işaret ettiği dağa sürdü dimdirek.  
+  
+Vadi parçalandı, ve sanki devasa bir pençe toprağa geçirilip sürülmüş gibi, fersahlarca uzanan düz ardışık çukurlara bölündü. Asena düşmanın inini bulmuştu. İki dağın arasında kara demirden bir hisar duruyordu. Üstünde bir kuru kafanın göz çukurlarını andırır gibi kara delikler vardı. Issızdı. Sessizdi. Yüz yıllardır el değmemiş gibi.  
+  
+Ona varan düzlükse bir noktada ansızın devasa bir çukura açılıyordu. Asena temkinli sürüyor olmasa ağaçların arasından çıkınca içeri düşmesi içten bile değildi. Çukur acayip genişti. İçiyse kırmızı ve mor bir akıntı ile doluydu. Binlerce sinek ve böcek çukurun üstünde ve içinde vızıldıyordu. Burnuna iğrenç, çürüyen bir koku geldi. Bu bir akıntı değil, etten bir yüzeydi.  
+  
+Güneyde kolculuk yaparken gördüğü, toprağın içinde büyüyen o ceset beden...  
+  
+Asena kıyısına vardı. Aklı bu gördükleri karşısında anlamlı bir çıkarım yapmaya çalışıyordu. Bu canavarların hep güneyden geldiğini düşünmüştü. Yoksa herkes yanılmış mıydı?  
+  
+Adımları çıt bile çıkarmadı. Birisi, Asena'nın yanında dikiliyordu. Asena biçerini kaldırdı ve dizginlere asıldı. XXX'te korkuyla şaha kalktı. Diplerinde duran bu pelerinli gölgeye karşı yükseldiler.  
+  
+Atın toynakları yere davul gibi indi. Asena diline gelen ilk tehditleri savuruyordu ki, duraksadı. Nutku tutuldu.  
+  
+Karşısında simsiyah, perişan bir cüppeye sarınmış ufak tefek biri vardı. Bir elinde kemikten bir bastonu, ağırlığını çürüyen bacağından alıyordu. Sarı saçları durgun gözlerinin yanlarından göğsüne dökülüyordu.  
+  
+"Pahinaz?"  
+  
+Bu sahte bir görüntü olmalı, diye düşündü.  
+  
+Pahinaz tek kelime etmedi. Bu uzayan, anlamsız sessizlik Asena'nın gerginliğini dindirdi. Biçerini indirdi. "Ne yapıyorsun burada?"  
+  
+"Seni arıyordum." Bastonuyla kaleyi işaret etti. "Bu cadıları bir mühlettir gözlüyordum. Onların icabına bakmana yardım edeceğim."  
+  
+Asena gözlerini kıstı. "Ustan burada olan bitenden haberdar mı?"  
+  
+"Elbette."  
+  
+"Öyleyse neden bizzat el atmıyorlar? Bunların hepsi engellenebilirdi."  
+  
+"Atıyorlar. Bu yüzden buradayız."  
+  
+"Ben senin ustana hizmet için burada değilim. Benimle çalışmak istiyorsa yüzleşsin. Sisli rüyalarda fısıldayıp ortadan kaybolamaz."  
+  
+"Hayır, o istediği için buradasın."  
+  
+"Neredeler söyle. Gider ben görüşürüm."  
+  
+"Henüz hazır değilsin."
+
+
+
+
+
+
+
+
+
+
+
+Asena dehşetle titredi. Bu anın geleceğini düşünmemişti. Yüzü annesine yalan söylediğinde ve o da bunu anladığında olduğu gibi endişeyle kasılmıştı. Kaçmak istiyordu sanki.  
+  
+Hamuroğlansa gözlerine inanamadı. "Asena!" dedi sevinçle ve kıza kocaman sarıldı.
+
+# Valkan ve Aybena
+
+## 1
+Rayan kılıcı duvara saplamışken bile, Asena'nın boynunu o bir milimle sıyırmış olmayı değilde tümüyle deşmiş olmayı diliyordu. Elleri titriyordu. "Ah bir haini şuracıkta öldüremiyor olmak... ama elime geçireceğim seni. Bunu şimdi değil, mücadelenin en tepesinde, seninle yüzleştiğimde yapacağım." Kulağına eğildi. "Ya şafakta kaçıp gidersin, ve herkes gerçekte nasıl biri olduğunu görür, ya da en zirvede yüzleşiriz. Her halükarda, kılıcım elimde avlıyor olacağım seni."
+## 2
+## 3
+
+# Güney Seferi
+
+## 1
+## 2
+## 3
 
 # Future
 
@@ -627,64 +1287,6 @@ Cadılar Asena'ya "adanmış" diyecekler, bu ilk başta baş koyduğu için san�
 "Ustam seni kullanmak istiyor.")
 
 
-
-Asena dışarıda bir yerlerde sürtüyor iş veya keyif. Cadıların uyarısının hemen ardından alarma geçiyor ve entrafta tehdidi arayarak azıcık gezinmesinin ardından bir anda etrafının sarılı olduğunu fark ediyor. O esnada bir gölge atılıyor ve süratle kesip geri karanlığa karışıyor. Sonra bir kesik daha geliyor ancak tetikte bir timsah gibi olduğundan saldıgranlar risk almadan sıyırlmalı saldırılar yapıyor ancak asena EN UFAK bir ayak izi bile görmediğinden bir an gölgelerin kendisi saldırıyor diye düşünüyor. Hemen ardından ufacık bir hışırtı üstüne elini atmasıyla kafasının üstünden sıçrayarak geçerken birini yakalıyor ama o da sıratına ayağını basıp kıvrılıp kurtulmayı başarıyor lastik gibi esnek, asena kanlar içinde kalınca kaçmaya başlıyor, sokağı dönüyor ve han kılıçlarına çarpıyor tersliği anlarlar gibiyken Asena utanmış sarhoş kız taklidi yapıp sorun yok diyip kanları gizleyerek tekrar ana sokaktan ilerlemeye devam ediyor ve etrafındaki sokak aydınfenerlerinin bir bir söndüğünü görüyor çatılarda kapüşonlu figürler yaklaşıyor ve bir an içinde söndürüyorlar sıra sıra ve Asena bir taverna görüyor girmeyi düşünüyor ancak vaz geçiyor çünkü oradaki kaosta çok daha kolay yem olabilir dostları lazım ona. Yine de oradaki arka kapı geliyor aklına ve içeri dalıyor, sonra oranın ahıra bağlanan arka kapısından gizli bir ara sokağa çıkıp izini tümüyle kaybettiriyor. ve böylece tekrar koşmaya başlıyor kervansaraya kadar  
-  
-Orada ilk başta biraz daha sakin ama içinde yine izlendiğini hissediyor. O yeşil gözlü hayaleti merdivenlerden çıkarken görüyor bir anlığına. Sonra her yeri barikatlayın ve bacaları ateşe verin giremesinler diyor ve insanlar ne oldu diye yanına gelince ilk bai atlayıp saldırıyor çoktan içeri girmişler (evin zemininden girip trapdooru bıçakla söküyorlar çabucak) ve üç tanesiyle ufak bir dövüş yaşanıyor asena savaşıyor
-
-Asena biçerini yanlamasına sallayınca Bai ters takla atar, ellerinin üstüne iner ve o an ayağına fırlatmış olduğu hançerle ardındaki çocuğun kollarını keser (koparır değil feci bir yara açmaktan bahsediyorum). Asena da öldürmek yerine sırf koruma moduna geçerek, bir zamanalar rayana yaptığı gibi hantal silahından vaz geçerek eliyle atılır, bai yi saçından tutarak yere çarpar, bir diğeri onu tutan koluna derin bir yarık açınca ikisini de kaçırmamak için ikisine de sarılarak pencereye koşar ve kırıp onları aşağı atar çünkü onları zaptetmezse birileri ölecek, onları zaptederse kendisi ölecek. Dışarı atıyor o yüzden  
-  
-İki tanesini aklayıp pencereden dışarı fırlatır. Zemini hemen tekrar çivilerler ve asena mızrağıyla dikilirken kırık pencereye yaklaşmaz avcılar ancak onu izlemektedirler. Bu sırada plan yaparlar. Bu çözümü olmayan bir problem. Köpeklere yönelmeyi düşünür ancak onları en azılı yırtıcılar bile koklayamaz. Kaçmaya çalışabilir ancak onu her şehirde bulan her kim gönderdiyse yine buldurur. Üstelik eğer olur da bir vakit uyursa, o akşam boynunu kaybeder demektir.  
-  
-Onları saldırarak alt edemez  
-  
-O vurduğu çocuğun ölümünü hatırlayacak ve uyanınca çocuğun tamamen kendi dilinde konuştuğunu söylediklerini düşünecek.  
-  
-Bu yaratıklar bana yok yere saldırmıyor, diye düşünecek. O yaratık ölümü pahasına saldırırken bunu isteyerek yapmıyordu, diye düşünecek.  
-  
-Sedine'in peşine düşecek, onu yol üstünde yakalayacak ve ormandaki harabelere sürecekler.  
-  
-Yakalanan bai yi sedine e götürür. Ruhunu kırarlar ve o da ellerine sarılır, teşekkür eder. Arkadaşlarını kurtarmak istediğinden bahseder. Güvenip çözerler ve yardım eder. Harabelerde son bir dövüşte ateş ve biçerler kalan altı baiye karşı. Havalı birkaç an söyleyip geç, ve nihayet bir iki tanesini öldürmek zorunda kalabilirler ancak kalanları özgür kalır.  
-(Sedine onları özgür bırakabiliyor, asena tanklama ve yakalama, diğer bai ise yakalananları sedine e teslim edip ekstra utility işlevi görmekte)
-
-Bailer yas içindedir, çünkü yuvaları yok edilmiştir ve yıllardır anlık ayılmalar dışında birer kukla gibi başkasının iradesini giymektedirler. Asena bunların kim olduğunu sorar ve bailer cevap veremezler ancak Sedine cevabı çoktan biliyordur. Bunun üzerine, sedine kendi kıvılcımının çalınışını anlatır ama etrafındaki olaylara çok girmez. "Onların kurbanı mısın?" der asena. "Onların kökünü kazıyacaktım." der sedine. "Hepsinin." 
-
-"Bunca vakittir peşindeler mi?" Asena evet diyor, kasabalarda peşine düşen paralı askerlerden bahsediyor, aslında düşenler oluyor ödül için, ancak bazıları kanasusamış ve kendi canları pahasına saldırıyor ve... asena o varlığın iradesini onların gözlerinde sezebiliyor. Sonra ağaç altında uyurken yaşadığını anlatıyor, nasıl uyanınca ağacın eğilip onu dallarına dolamış olduğundan ve ancak onu yakıp sonra kırarak kurtulabildiğinden bahsediyor. Ağaç uzanıyor ama yetişemiyor, kızda ormanda uyuyacak başka bir yer buluyor.
-  
-Sedine Bai lere onları düpuzuğa bırakacak bir dostunu önerir ancak bailer gizlice gidebileceklerini söyleyerek reddeder. "Yollara yaklaşırsak tehlikelidir. Dağ daha iyidir" der  
-  
-Bai'ler gider. Sedine onu uyarır ve "Bu henüz yapmadığın bir şey için peşindeler. Daima hareket halinde kal, ve yazın bitimine doğru yine bu şehirde buluşalım. Büyük bir mesele yaklaşıyor olabilir, planlarımı yapmam lazım. Büyük bir organizasyon gerekecek."  
-  
-"Yine pis haydutlar kiralama bak."  
-  
-"Kiralamam, merak etme. Sen varken başka kimseye ihtiyacım yok."
-
-
-
-Asena şelale altında yıkanıyor buz gibi suda, sonra çıkıp iki yıkık ağaç parçasını yığıp eliyle yakarak başında kurulanıyor ve yeni kıyafetlerini giyiyor. Sonra biçerinini kaldırıyor, birkaç kere savuruyor. Ardından parmağının ucunda dengede tutuyor, tek ayağı üstünde, silahı tek parmağının ucunda uzun süre duruyor, rüzgar devirmeye çalışıyor, vücudu titriyor ancak hayır, kırılmaz bir kanun gibi denge sağlanıyor. Sonra karnı gurulduyor tekrar ve tekrar ve sonra gölün öbür ucunda su içen yabani bir at görüyor. Asena dudağını ıslatıyor böyle mmmm diye ve dikkati dağılınca biçer kayıyor tutuyor. Biçeri kaldırıyor, derin bir nefes alıyor, cirit gibi atıyor. Asena'nın isabet becerisinin bir ehemmiyeti yok, çünkü biçerde, dünya da o an hedefini bulacağı şekilde söz dinliyor.
-
-Koca bir budu ateşte pişirip yiyor. Sonra ağaçların arasından bir ayı çıkagelince kız kalkıp ona bağırarak üstüne koşuyor. Ayı ürkse de tekrar geliyor ve bu sefer saldırmak için atılıyor. Asena koşuyor, ölümcül çeneden kaçınarak karnına yapışıyor, onu tutuyor, ayaklarını yerden kesiyor ve göle doğru deviriyor. Ayı sırıl sıklam oluyor ve arkasına bakmadan kaçıyor.
-
-
-Sonra bir kasabaya varıyor. Kahvehaneye oturup gözleme yiyor damak tadını özlemiş. Diyor ki bir derdiniz var mı. Kurt var dadanan diyorlar, aslen burda kurt olmazmış o yüzen köye dalıp duruyor hep bataklık buralar. Asena yemekten sonra elini silkeleyip kalkıyor, bir tavuk siparişi veriyor ama çiğ. Gelince kanlı budu beline asıp gezmeye başlıyor batyaklıkta akşama doğru kurt hırlayarak geliyor yanına. Açlıktan Asena'ya saldıracak halde. Asena halat çıkarıyor, atılınca boynundan tutup kurdu halatı dolayıveriyor, ve hayvan anlamadan paketlenmiş oluyor. Sonra sırtına bağlayıp önce köye dönüyor ve ödemesini alıyor. Sonra kervana atlayıp sırtında çırpınan vahşi bir kurtla ormanlık memleketlere gidiyor, kurdun ağzına budu verip salıyor. Ancak ormanda yaprakların ucunun karardığını görünce canı sıkılıyor, ve sorunu bu günlük çözdüğünü düşünüyor yalnızca.
-
-Etiyonla savaşıcak, ağaçları barikat edinicek, sonra bir bakıcak Etiyon ateşi saçlarını aleve vermiş onu kökünden kesmek zorunda kalacak. Sonra hayvanı zaptedecek
-
-Bir köye gidecek ve o esnada nefes vuracak köyü. Biri diyecek ki düğünde bize eşlik edermisin kahraman herkes hatırlar böylece, o da ben maskot değilim diyecek. 
-
-başka köyde biri çıkacak ne olursun bana oğlumdan haber getir diyecek. Oğlum kuzeye göreve yollandı. Kolculuğa alındığı gibi oraya gönderdiler. 
-Nereye gitti
-Şu dağın şurası
-Orası kaynayan bir leşdoğan bölgesi
-Evet, oradaki köyleri tahliye edeceklerdi. Malum asker kalmadı memlekette ne yapsınlar
-Tahliye mi?
-Evet kızım. Orada bir ordu gibi yürüyorlarmış, yollarına çıkanı yok ediyorlarmış
-Onlar geçen sene yok edilmişlerdi. Geriye ormanlarda tek tük dolaşanlar kaldır sanıyordum
-Büyüyolar 
-Tamam, oğluna bakacağım, zaten yolum oraya düşecek gibiydi er ya da geç
-Kadın başını eğer, sana verecek bir şeyim yok dualarımdan başka der, asena onun ellerini sıkar ve bu bana yeter de artar bile diyerek onu alnından öper, şafakta yola çıkar
-
-başka köyde Biri çıkıp iyi para öderim kervanımı koru diyecek, ben paralı asker değilim diyecek. 
 
 Başka bir köye geçecek, biri çıkacak ve bir isteğimiz var diyecek, bir hastamız var, yakında kıvılcımı sönecek, o ise bu olmadan sonlanmasını istiyor, hangimiz yapsak eli kanlı olacak, vicdanımız el vermiyor, bizim için bunu yapar mısın? asena da onun bir şifacıya ihtiyacı var çabalayıp hayata tutunabilir diyor (babasının da ruhunun çözünerek öldüğüni anımsar vaz geçsin istemez) ancak adam başını iki yana sallıyor ve yok o uzun zaman önce vaz geçti ve bekleyenle barıştı, biz artık bir nefes daha çekilirse onu ne halde bulacağımızdan korkuyoruz, lütfen o hala kendi adaını söyleyebiliyorken son ver diyecek sonra asena kabul edecek ve vücudunun çoğu kararmış bir adam görecek sakallı gözlüklü adam gülümseyip son sözünü iletecek ve asena başını kesecek. Cenazesi ağacının altına gömülüyor nasıl gür bir ağaç olduğunu görüyor asena onun ve tezat kalbini parçalıyor
 
@@ -788,6 +1390,19 @@ Sedine kimliğini açıklayınca, bai hükümdarı onları misafir eder ve gelec
 ***
 
 # Notes
+
+CADI ARKININ SEMBOLIZMI:
+We will inspect their bodies in the witches lair  
+And then asena will move forward to inspect their stagnant hearts  
+  
+A beating has infinite potential for desire and change. They will not die, as long as nothing changes. Any change, will render them out of the picture. They have no potential to be made anything else at that point they're reduced.  
+  
+But that means, in the current change and crisis, humanity must find the will in its heart to change, or they would be proven correct. The pride is the stagnation in mens heart. Its the color of death within its infinitum. Other sins are imminent and gruesome. Pride will kill with time.
+
+Major deadly sins and blessed virtues of ayazan people. And their consequences
+
+
+
 Bin yıllık hikaye anlatılacak, buyuran krala giden bir masal. Buna yavaşça kurucaz sahneyi, insanların, yaşamın toprağa nasıl tutunduğunun hikayesini, farklı köylerde yolda görücez. Leşdoğanlarda antiyaşam olarak buna kontrast katıcak. 
 Explore the black goo  
   
