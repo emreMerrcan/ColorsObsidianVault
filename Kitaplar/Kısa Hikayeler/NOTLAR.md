@@ -1,4 +1,43 @@
-
+Seçim yaklaşıyor...  
+  
+Seçim yaklaşıyor!  
+  
+Bir seçim yapmak lazım.  
+  
+Ya ona oy vericeksin, ya bana. Ama sen şuna bir baksana, korkudan tir tir tiriyor. Ne dediği belli değil.  
+  
+Asıl sen ona bak! Biraz daha yüz verelim elimizde hiçbir şey kalmayacak! Bana ver oyunu! Yoksa o her şeyimizi alacak!  
+  
+Ben... seçebilirim sanıyordum.  
+  
+Bu titreği seçmeme hakkına sahipsin tabi.  
+  
+Bu caniyi seçmeme hakkına!  
+  
+Hayır... ben... sizden bahsetmiyorum. Sizi seçmek istemiyorum. Ah, yüzünüze bile bakmak istemiyorum! (sandalyeden fırlar) Doğduğumdan beridir aynı iki surat! Ama aslında yüzünüz bile yok değil mi? Aynadaki koca boşluğu PR ekiplerinizle örtüyorsunuz değil mi!  
+  
+Sakin ol genç adam, aman tadımız kaçmasın (muhalif)  
+  
+Evlat... ayağını denk al derim.  
+  
+Sizinle görülecek bir hesabım var.  
+  
+Getirirsin görürüz hesabını. Sandık günü her şey açığa kavuşur.  
+  
+Evet evet, sandığa kadar umut kaybetmek yok.  
+  
+Sandık mı... eğer vardığımda pusulada yine SİZ İKİNİZİN suratınızı göreceksem, sandığa da inancım kalmadı zaten! ... Yok arkadaş, bu iş böyle olmayacak!  
+  
+Hayda... gitti genç... allaaaah... napsak... kazanıcaz dedik... niye böyle yapıyorlar...  
+  
+[Radyo sesi] Bunu yakından takip edin  
+  
+Son title: BİRİNİ SEÇEBİLİRSİN, AMA KİMİLERİ SEÇEBİLECEĞİNİ DEĞİL  
+  
+İSTEDİĞİNİ DEĞİL, SANA SÖYLENENLERDEN YİYEBİLDİĞİN MUTFAKTA EV SAHİBİ DEĞİL, ANCAK MİSAFİRSİN  
+(alternatif, biri buzdalıbını açar ve karıştırırken NE YAPIYORSUN ORADA, ÇEK BAKAYIM ELİNİ der elemanda döner Noluyo ya, bakamaz mıyım, diyor, öbürü de Ben sana seçeneklerini verdim, geç koltuğuna önüne ne geliyosa onu ye! elemanın yüzü düşer, Ev sahibiyim lan ben burda, misafir mi sandın beni?)  
+  
+#seçimyok
 
 
 ---

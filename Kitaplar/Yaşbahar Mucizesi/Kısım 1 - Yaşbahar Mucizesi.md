@@ -1,3 +1,4 @@
+## Yeni eklemeler
 (Ufuk Yıldızı, tayhunlarda, gözünü kapasan bile yerini bildikleri, daimi bir yön belirleyici. Asena onu tipide bile seçebiliyor net bir şekilde. Çok büyük mitolojik anlamı ve felsefede yeri var. Ayazan)
 
 (hikayeye yaşbahardan çok azıcık bahsederek gir, kültürel öğeden değil, bir doğa mucizesi gibi bahset, toyuğa falanda girme)
@@ -9,6 +10,26 @@
 Ilman kartal eğitmeni olacak ve Asena'ya haberini kartalla iletecek.))
 
 
+(((Gökyüzü korkunç bir ışıkla aydınlandı. Gözlerini örttüler. Kör ediciydi. "Orada!" diye bağırdı birisi, parmağını güneye dikerek. Asena gözleri yanması pahasına bir anlığına olsa bakabilmişti. Güneş alev alev püskürüyordu. Işığı tüm göğe hükmediyor, alacakaranlık eşiğini aşarak gürleyen dağların ardına ulaşıyordu. Altından dökülen altın bir akıntı vardı. Yeryüzüne doğru çekilmiş parlak bir çizgi, ağlayan bir çehre gibi çenesinde toplanıyordu. Uzağa bir yerlerde, yakıcı, saf ışığı yeryüzüne dökülüyordu.  
+  
+Daha korkuncu, güneş bir daha kıpırdamadı. O parlama anında bulunduğu yerde kaldı, ve ışığı ne dindi, ne de titredi. Ahali daimi bir gündüze hapsolmuştu.  
+  
+Bereket gelir, toprak yeşerir, karlar erir.  
+  
+(reislik olayları)  
+Yıllar geçtikçe, güneşin dökülüşü devam etti. Kıpırdamadan durduğu noktada, ışığı git gide zayıfladı, alacakaranlık çizgisi çok geçmeden belirdi, ve ay geceye tekrar hakim oldu. Devamında, altın parıltısı koyulaştı ve önce kırmızıya, sonra kan gibi derin bir kırmızıya düştü. Nihayet, ateşi öyle azaldı ki, güneş tümüyle söndü. O vakit tam bir gece yaşandı. Ertesi sabaha, kızıl ışığı yeniden harlandı. O zaman da alacakaranlıkta bir gündüz yaşanıyordu. Bu sönme ve yeniden alevlenme döngüsü devam etti. Gece ve gündüz, şimdi eskisinin iki misli uzunluğunda vakit alarak, tekrar bir düzene oturmuştu.  
+  
+(part 2 kampta uyurlarken)  
+Asena kulaklarının dibinde bir nefes sesi duyunca sıçradı. Göğsüne bir hançer saplandı. Sancıyla sızlarken yüreği, çığlığı bastı, ve elleri göğsünü aradı, ancak ne bir hançer bulabildi, ne de başında birini.  
+  
+Çığlıklar aynı anda yükseldi. Tüm ahali korkarak sıçradı. Hepsi aynı kabusu görmüş, aynı hissi yaşamıştı. Sokulup uyuyanlar birbirini suçluyordu. Yalnız uyuyanlar akrabalarına sığınıyordu. Ferya'nın hançeri hissettiği gibi ilk yaptığı Asena'ya sarılmak olmuştu. Kız onu dirseğiyle itti ve ayağa fırladı. Ahaliye sakin olmaları için seslendi. Etrafına bakındı ve gözleri babasını aradı, ancak onu bulamadı.  
+  
+Alaz ve yanında iki korucu çok geçmeden mağaraya geri döndüler. Adam kargaşayı yatıştırdı ve insanları uykuya yatırdı. Sonra Beyrüm Ana ve Ermen Bey'in yanına vardı ve onlara danıştı. Her ne halt yaşandıysa, yarın icabına bakacaklardı.  
+  
+Yarın sabah tek kelime edilmedi. Ahali rahatsız rahatsız dizilip tekrar yola düştü.)))
+
+
+## Kitap
 
 Van’Asen yolculuğu Ayazan adındaki dağlık bir memlekette başladı. Rüzgârı daima kuzeyden esen, asla da dinmeyen bir köyde.
 

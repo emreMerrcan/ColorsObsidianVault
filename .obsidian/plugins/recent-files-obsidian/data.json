@@ -5,12 +5,44 @@
       "path": "Kitaplar/Yaşbahar Mucizesi/Kısım 4 - Kaçak Kahraman.md"
     },
     {
-      "basename": "Kısım 3 - Şergüzeli Tohumları",
-      "path": "Kitaplar/Yaşbahar Mucizesi/Kısım 3 - Şergüzeli Tohumları.md"
+      "basename": "Prompts",
+      "path": "OYUNLAR/Fabulous Centuries/Prompts.md"
+    },
+    {
+      "basename": "Kısım 1 - Yaşbahar Mucizesi",
+      "path": "Kitaplar/Yaşbahar Mucizesi/Kısım 1 - Yaşbahar Mucizesi.md"
+    },
+    {
+      "basename": "Martin",
+      "path": "Kitaplar/Renksiz/Martin.md"
+    },
+    {
+      "basename": "NOTLAR",
+      "path": "Kitaplar/Kısa Hikayeler/NOTLAR.md"
+    },
+    {
+      "basename": "Gözü Bürümüş",
+      "path": "Kitaplar/Kısa Hikayeler/Gözü Bürümüş.md"
+    },
+    {
+      "basename": "Emirlerin Sözcüsü",
+      "path": "Kitaplar/Kısa Hikayeler/Emirlerin Sözcüsü.md"
+    },
+    {
+      "basename": "Semavi Kumandan Luis",
+      "path": "Kitaplar/Kısa Hikayeler/Semavi Kumandan Luis.md"
     },
     {
       "basename": "Kuklaların Sahibi",
       "path": "Kitaplar/Kısa Hikayeler/Kuklaların Sahibi.md"
+    },
+    {
+      "basename": "ExternalLinkSystem",
+      "path": "attachments/ExternalLinkSystem.md"
+    },
+    {
+      "basename": "Kısım 3 - Şergüzeli Tohumları",
+      "path": "Kitaplar/Yaşbahar Mucizesi/Kısım 3 - Şergüzeli Tohumları.md"
     },
     {
       "basename": "Kısım 2 - Atalar ve Canavarlar",
@@ -33,10 +65,6 @@
       "path": "Kitaplar/Kısa Hikayeler/Babel Rebuilt/Notlar.md"
     },
     {
-      "basename": "NOTLAR",
-      "path": "Kitaplar/Kısa Hikayeler/NOTLAR.md"
-    },
-    {
       "basename": "Kısım 5 - Bağlar Kökü",
       "path": "Kitaplar/Yaşbahar Mucizesi/Kısım 5 - Bağlar Kökü.md"
     },
@@ -55,14 +83,6 @@
     {
       "basename": "Lacey",
       "path": "Kitaplar/Renksiz/Lacey.md"
-    },
-    {
-      "basename": "Kısım 1 - Yaşbahar Mucizesi",
-      "path": "Kitaplar/Yaşbahar Mucizesi/Kısım 1 - Yaşbahar Mucizesi.md"
-    },
-    {
-      "basename": "Semavi Kumandan Luis",
-      "path": "Kitaplar/Kısa Hikayeler/Semavi Kumandan Luis.md"
     },
     {
       "basename": "Sedine",
@@ -179,26 +199,6 @@
     {
       "basename": "2- İki Parmağın Hikayesi",
       "path": "Kitaplar/Xetra/Eski Arşiv/2- İki Parmağın Hikayesi.md"
-    },
-    {
-      "basename": "1- Adalet Timsali",
-      "path": "Kitaplar/Xetra/Eski Arşiv/1- Adalet Timsali.md"
-    },
-    {
-      "basename": "0- Çirkin",
-      "path": "Kitaplar/Xetra/Eski Arşiv/0- Çirkin.md"
-    },
-    {
-      "basename": "UYKU",
-      "path": "Kitaplar/Xetra/Eski Arşiv/UYKU.md"
-    },
-    {
-      "basename": "Shifting (Değişken)",
-      "path": "Kitaplar/Kısa Hikayeler/Eski Arşiv/Shifting (Değişken).md"
-    },
-    {
-      "basename": "Adalet",
-      "path": "Kitaplar/Kısa Hikayeler/Eski Arşiv/Adalet.md"
     }
   ],
   "omittedPaths": [],

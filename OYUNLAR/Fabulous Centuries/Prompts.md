@@ -1,6 +1,45 @@
 
+# Bekleyenler
+
+I have an additional implementation. This is more of a board game then a dedicated card game, So I wanted to represent the cards in square shapes when they're placed on the board. Here's some insturctions:  
+-On the hand, or deck, or on inspection panels, everywhere outside the board itself, the cards remain in their current rectangular layout and look  
+-On placing a card on the table, that card shrinks verically and turns into a square.  
+-Some elements are anchored to the bottom and some to the top, so the square layout remains spacious for all and consistent (i'll implement this, you just consider this done)  
+-On hovering over a card for more then a second, it elongates back to its rectangular form.  
+-A card square on the table is 150x150 (so a bit wider then how it is currently)  
+-The table grid is resized with its cells  
+-The change between rectangular and square forms is done by a smooth tween animation  
+-Add a "SquareForm" boolean on the CardView so i can see how both forms look on the prefab easily by switching it  
+  
+Before implementing, ask me if theres any ambiguous topics or thinks i left out to be decided, then when I say so we'll start implementing  
+  
+NOTE TO SELF EMRE:  
+Anchor the Art to the top, 9 slice the card frames
+
+--
+
+Now I want you to create the simplest version of the profile system. Opening the game for the first time, the game wants you to enter your Nickname and then the profile is created and on LAN its automatically that name. Right now a plain playerpref suffices with just the playername.  
+
+--
+  
+Alright, heres the lore text and the current names for each card in the game. I want you to write them to the current in game card data appropriately (also fixing their names doing it). Ignore missing cards, some have names but not lore texts it alright just correct the names, and give me the list of cards that has no correspondance in the game data yet (not legacy, not demo cards, within the current decks).
+
+--
+
+Create a simple settings panel that has 3 sound sliders (tied to the sound system), one for Master Sound, SFX and Music. and then a button at the bottom that says About The Demo, which holds an external link and routes the player there. For saving the settings use playerprefs and save with the panel close.  
+  
+Add the External Link system as mention here:![[ExternalLinkSystem]]
+
+--
+
+I want you to create a ping system, a very simple one for the test phase so the players can point at things easily. In the board view, there will be a toggle ping button at the top right corner of the game, and on clicking it, the player cant interact with the rest of the game until they turn the button off. And when they click, there appears a circular bright wave at the same position for both of the players. Also theres a limit to it. After pinging 10 times back to back, the button toggles itself off automatically.
+
+--
+
+Create a Close Game button script that on clicking to its button does an Application Quit
 
 
+# Verilenler
 Action creation steps:
 
 Action type (passive, move, turnly, trigger)
