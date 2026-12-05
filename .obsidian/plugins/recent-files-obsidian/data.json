@@ -1,12 +1,92 @@
 {
   "recentFiles": [
     {
+      "basename": "System Hub",
+      "path": "FRP - TTRPG/SYSTEM DESIGN/Narrative System/System Hub.md"
+    },
+    {
+      "basename": "Yeni Sistem İnşa Panosu",
+      "path": "FRP - TTRPG/SYSTEM DESIGN/Yeni Sistem İnşa Panosu.md"
+    },
+    {
+      "basename": "Uyarlama Soru Listesi",
+      "path": "FRP - TTRPG/SYSTEM DESIGN/Uyarlama Soru Listesi.md"
+    },
+    {
+      "basename": "Style Notes",
+      "path": "FRP - TTRPG/SYSTEM DESIGN/Style Notes.md"
+    },
+    {
+      "basename": "Soul Surge",
+      "path": "FRP - TTRPG/SYSTEM DESIGN/LEGACY SYSTEM/Beceri Sistemleri/Soul Surge.md"
+    },
+    {
+      "basename": "Repulsion",
+      "path": "FRP - TTRPG/SYSTEM DESIGN/LEGACY SYSTEM/Beceri Sistemleri/Repulsion.md"
+    },
+    {
+      "basename": "Kara Yürek İlmi",
+      "path": "FRP - TTRPG/SYSTEM DESIGN/LEGACY SYSTEM/Beceri Sistemleri/Kara Yürek İlmi.md"
+    },
+    {
+      "basename": "Dream Weaving",
+      "path": "FRP - TTRPG/SYSTEM DESIGN/LEGACY SYSTEM/Beceri Sistemleri/Dream Weaving.md"
+    },
+    {
+      "basename": "KURAL KITABI DERLEMESI",
+      "path": "FRP - TTRPG/SYSTEM DESIGN/KURAL KITABI DERLEMESI.md"
+    },
+    {
+      "basename": "Card Game Design Document",
+      "path": "OYUNLAR/Fabulous Centuries/Card Game Design Document.md"
+    },
+    {
+      "basename": "Emenos RPG",
+      "path": "OYUNLAR/Emenos RPG.md"
+    },
+    {
+      "basename": "12- İstihza",
+      "path": "Kitaplar/Renksiz/Eski Arşiv/4. Taslak/12- İstihza.md"
+    },
+    {
+      "basename": "5- İzleme",
+      "path": "Kitaplar/Renksiz/Eski Arşiv/4. Taslak/5- İzleme.md"
+    },
+    {
+      "basename": "9- Acımasız",
+      "path": "Kitaplar/Renksiz/Eski Arşiv/4. Taslak/9- Acımasız.md"
+    },
+    {
+      "basename": "ChompyShark",
+      "path": "file:C:/Users/emrek/Desktop/CALISMALAR/UNITY/Sharky/ChompyShark.md"
+    },
+    {
       "basename": "Kısım 4 - Kaçak Kahraman",
       "path": "Kitaplar/Yaşbahar Mucizesi/Kısım 4 - Kaçak Kahraman.md"
     },
     {
+      "basename": "GDD",
+      "path": "file:C:/Users/emrek/Desktop/CALISMALAR/UNITY/FabulousCenturies/Docs/GDD.md"
+    },
+    {
+      "basename": "Kısım 3 - Şergüzeli Tohumları",
+      "path": "Kitaplar/Yaşbahar Mucizesi/Kısım 3 - Şergüzeli Tohumları.md"
+    },
+    {
       "basename": "Prompts",
       "path": "OYUNLAR/Fabulous Centuries/Prompts.md"
+    },
+    {
+      "basename": "Untitled 4",
+      "path": "Untitled 4.base"
+    },
+    {
+      "basename": "Centuries To-Do List",
+      "path": "OYUNLAR/Fabulous Centuries/Centuries To-Do List.md"
+    },
+    {
+      "basename": "Semavi Kumandan Luis",
+      "path": "Kitaplar/Kısa Hikayeler/Semavi Kumandan Luis.md"
     },
     {
       "basename": "Kısım 1 - Yaşbahar Mucizesi",
@@ -29,20 +109,12 @@
       "path": "Kitaplar/Kısa Hikayeler/Emirlerin Sözcüsü.md"
     },
     {
-      "basename": "Semavi Kumandan Luis",
-      "path": "Kitaplar/Kısa Hikayeler/Semavi Kumandan Luis.md"
-    },
-    {
       "basename": "Kuklaların Sahibi",
       "path": "Kitaplar/Kısa Hikayeler/Kuklaların Sahibi.md"
     },
     {
       "basename": "ExternalLinkSystem",
       "path": "attachments/ExternalLinkSystem.md"
-    },
-    {
-      "basename": "Kısım 3 - Şergüzeli Tohumları",
-      "path": "Kitaplar/Yaşbahar Mucizesi/Kısım 3 - Şergüzeli Tohumları.md"
     },
     {
       "basename": "Kısım 2 - Atalar ve Canavarlar",
@@ -127,78 +199,6 @@
     {
       "basename": "Rayan ve İlde",
       "path": "Kitaplar/Yaşbahar Mucizesi/Karakter Çalışmaları/Rayan ve İlde.md"
-    },
-    {
-      "basename": "Asena",
-      "path": "Kitaplar/Yaşbahar Mucizesi/Karakter Çalışmaları/Asena.md"
-    },
-    {
-      "basename": "Taslaklar Deposu",
-      "path": "Kitaplar/Yaşbahar Mucizesi/Taslaklar Deposu.md"
-    },
-    {
-      "basename": "Notlar",
-      "path": "Kitaplar/Portre/Wattpad Çıktısı/Notlar.md"
-    },
-    {
-      "basename": "ŞEMA",
-      "path": "Kitaplar/Portre/Wattpad Çıktısı/ŞEMA.md"
-    },
-    {
-      "basename": "- 1 -",
-      "path": "Kitaplar/Portre/Wattpad Çıktısı/- 1 -.md"
-    },
-    {
-      "basename": "- 7 -",
-      "path": "Kitaplar/Portre/Wattpad Çıktısı/- 7 -.md"
-    },
-    {
-      "basename": "- 1 deneysel -",
-      "path": "Kitaplar/Portre/Wattpad Çıktısı/- 1 deneysel -.md"
-    },
-    {
-      "basename": "2",
-      "path": "Kitaplar/Portre/Wattpad Çıktısı/2.md"
-    },
-    {
-      "basename": "1",
-      "path": "Kitaplar/Portre/Wattpad Çıktısı/1.md"
-    },
-    {
-      "basename": "Portre Eski",
-      "path": "Kitaplar/Portre/Wattpad Çıktısı/Portre Eski.md"
-    },
-    {
-      "basename": "Tanrısız Cennetin Melekleri Eski Arşiv",
-      "path": "Kitaplar/Portre/Tanrısız Cennetin Melekleri Eski Arşiv.md"
-    },
-    {
-      "basename": "Eski Arşiv",
-      "path": "Kitaplar/Çekirdek/Tanık/Eski Arşiv.md"
-    },
-    {
-      "basename": "Kara Mesih",
-      "path": "Kitaplar/Kısa Hikayeler/Eski Arşiv/Kara Mesih.md"
-    },
-    {
-      "basename": "NOT",
-      "path": "Kitaplar/Xetra/Eski Arşiv/NOT.md"
-    },
-    {
-      "basename": "4- Amaçlar Örgüsü",
-      "path": "Kitaplar/Xetra/Eski Arşiv/4- Amaçlar Örgüsü.md"
-    },
-    {
-      "basename": "24- Renklendirilmiş",
-      "path": "Kitaplar/Xetra/Eski Arşiv/24- Renklendirilmiş.md"
-    },
-    {
-      "basename": "3- Göz Göze",
-      "path": "Kitaplar/Xetra/Eski Arşiv/3- Göz Göze.md"
-    },
-    {
-      "basename": "2- İki Parmağın Hikayesi",
-      "path": "Kitaplar/Xetra/Eski Arşiv/2- İki Parmağın Hikayesi.md"
     }
   ],
   "omittedPaths": [],
