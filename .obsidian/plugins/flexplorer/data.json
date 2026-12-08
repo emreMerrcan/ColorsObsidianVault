@@ -1176,7 +1176,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1693323566369,
-      "mtime": 1693325826013
+      "mtime": 1796762937269
     },
     "Fabulous/Temalar.md": {
       "isPinned": false,
@@ -1976,6 +1976,7 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "Baht.md",
         "Kuklaların Sahibi.md",
         "NOTLAR.md",
         "Eski Arşiv",
@@ -2016,7 +2017,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1774708470082,
-      "mtime": 1794145261775
+      "mtime": 1796764581770
     },
     "Kitaplar/Yaşbahar Mucizesi/Kapak, Arka Kapak ve Ön söz.md": {
       "isPinned": false,
@@ -2028,7 +2029,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1793459661036,
-      "mtime": 1794145151611
+      "mtime": 1796763090536
     },
     "Kitaplar/Yaşbahar Mucizesi/Kısım 2 - Atalar ve Canavarlar.md": {
       "isPinned": false,
@@ -2040,19 +2041,19 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1793459661036,
-      "mtime": 1794062088628
+      "mtime": 1796764293450
     },
     "Kitaplar/Yaşbahar Mucizesi/Kısım 4 - Kaçak Kahraman.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1793459661036,
-      "mtime": 1795113418555
+      "mtime": 1796764465127
     },
     "Kitaplar/Yaşbahar Mucizesi/Kısım 5 - Bağlar Kökü.md": {
       "isPinned": false,
       "isHidden": false,
       "ctime": 1793460608688,
-      "mtime": 1795122478544
+      "mtime": 1796762919023
     },
     "Kitaplar/Yaşbahar Mucizesi/Kısım 6 - Altın Doğuş.md": {
       "isPinned": false,
@@ -2666,7 +2667,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1773356883348,
-      "mtime": 1793564385820
+      "mtime": 1796763027163
     },
     "VİDEOLAR/Geçmiş Projeler.md": {
       "isPinned": false,
@@ -3810,7 +3811,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795452458469,
-      "mtime": 1796150119913
+      "mtime": 1796762898416
     },
     "Kitaplar/Kısa Hikayeler/Kuklaların Sahibi.md": {
       "isPinned": false,
@@ -3835,6 +3836,12 @@
       "isHidden": false,
       "ctime": 1796227340248,
       "mtime": 1796227340248
+    },
+    "Kitaplar/Kısa Hikayeler/Baht.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1796763209537,
+      "mtime": 1796763406352
     }
   },
   "showHidden": false,

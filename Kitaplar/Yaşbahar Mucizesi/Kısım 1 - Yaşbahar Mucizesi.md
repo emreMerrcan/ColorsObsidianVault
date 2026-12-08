@@ -9,6 +9,8 @@
 
 Ilman kartal eğitmeni olacak ve Asena'ya haberini kartalla iletecek.))
 
+((Breathing excersizes and the furnace heart turn on at will, all can do it, some needs more vind up, some do instantly, asena learns it on the cold lake and its used through the book with escelation))
+
 
 (((Gökyüzü korkunç bir ışıkla aydınlandı. Gözlerini örttüler. Kör ediciydi. "Orada!" diye bağırdı birisi, parmağını güneye dikerek. Asena gözleri yanması pahasına bir anlığına olsa bakabilmişti. Güneş alev alev püskürüyordu. Işığı tüm göğe hükmediyor, alacakaranlık eşiğini aşarak gürleyen dağların ardına ulaşıyordu. Altından dökülen altın bir akıntı vardı. Yeryüzüne doğru çekilmiş parlak bir çizgi, ağlayan bir çehre gibi çenesinde toplanıyordu. Uzağa bir yerlerde, yakıcı, saf ışığı yeryüzüne dökülüyordu.  
   
@@ -28,7 +30,7 @@ Alaz ve yanında iki korucu çok geçmeden mağaraya geri döndüler. Adam karga
   
 Yarın sabah tek kelime edilmedi. Ahali rahatsız rahatsız dizilip tekrar yola düştü.)))
 
-
+Ataların ruhlarına danışma, part 1 de güneş sönünce yapıyorlar, ardından reis ölüyo fln
 ## Kitap
 
 Van’Asen yolculuğu Ayazan adındaki dağlık bir memlekette başladı. Rüzgârı daima kuzeyden esen, asla da dinmeyen bir köyde.

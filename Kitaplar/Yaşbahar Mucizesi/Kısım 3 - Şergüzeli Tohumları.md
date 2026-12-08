@@ -4096,6 +4096,10 @@ Her öğlen göreve atanmamış kolcular toplanılarak talime çağırılırlard
 
 Antak’ın bir huyu vardı ki can tehlikesi olana dekte hiçbir dövüşü ayırmazdı. Kolcular nerede duracaklarını bilirlerdi ancak zaman zaman aynı çatı altında büyüyen rekabet ve kin kılıçların kana bulanmasına sebep olurdu.
 
+
+(((Rayan diğer herkese talimlerinde yardımcı olur. Kendisiyse belki de aralarındaki en yetenekli kılıç dövüşçüsü olduğu halde ve sürekli bu sınır karakolunu 'cehennem çukuru' olarak adlandırsa da, seçmelere katılmak ve tayinle başka bir yere atanmak gibi bir isteği yoktu. Asena'ya yardım ederken "Bu denli çok istiyorsun gitmeyi, hemde kendi köyünden." der. Asena da "Sen neden istemiyorsun anlamıyorum." deyince "Orası da buradan farklı değil. Yalnızca başka bir dallamanın kulu olacaksın." der)))
+
+
 Asena talimlerle birlikte kılıcını savurmakta uzmanlaşmıştı. Biçer kullanan rakiplere nasıl yaklaşacağını ve kalkanlarda nasıl açık yakalayacağını çözmüştü. Saf gücünü kullanıyordu çoğunlukla. Karşısına gelen ve kalkanıyla okları bile eksiksiz yakalayabilen bir dövüşçü vardı bir keresinde. Asena birkaç kere kılıcını başarısızca salladıktan sonra vaz geçmiş ve adamın bileği kırılana kadar kalkanına tekme atmıştı. Biçer ve mızrak kullanan acemilerin silahlarına sarıldığı gibi dövüşü bitiryordu. Tekniği yüzünden yaralandığı çok oluyordu. Talim silahları kördü, ancak yine de yüzünde koca bir yarık açabiliyorlardı. Asena cüssesiyle çevikliğini oranlı kullanamya her geçen gün daha da alışıyordu.
 
 Ne yaptıysa biçer ustalarını alt edemiyordu. Gözün yakalayamayacağı bir hızla çevire çevire vurduklarında kılıç tümüyle çaresiz kalıyor, nihayet biçerin ucu boynuna ya da karnına dayanınca da talim bitiyordu. Bu her olduğunda Asena’nın tüyleri dikiliyordu. _Yenildin ve şimdi burada öldün_, diyordu kendisi kamçılamak için. Hazır olmadığı savaşların sancısını şimdi çekmeyi yeğliyordu.

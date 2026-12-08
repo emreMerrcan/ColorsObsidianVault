@@ -1,3 +1,39 @@
+
+Bir hayranın görüsüyle benimki arasında bir geçerlilik farkı yoktur. Bende bu karakterlerin ve olayların birer hayran çalışmasını yapıyorum esasında. Benim sözlerimin sizinkinden daha öte bir ehemmiyeti yok. Eserlerimi okuduğunuz anda onlar sizin görünüz haline geliyor, ve sizin de en az benim kadar hakla o karakterler ve olayların yaşanışı üzerine söz hakkınız doğuyor. Bönüm uğraşım ancak kelimelerle nitelenemez bir deneyimin gerçekliğe indirgenişi. Kendimi öteki dünyaların görülerini en saf halinde yakalayıp size yansıtmaya adadım, ancak sunabildiğim en net görüntü hala bulanık ve paramparça. Hepinizden özür diliyorum. Yetersizliğime bir çarem yok.
+
+---
+
+
+Yapay zeka iyi kalpli: Neden yapay zeka bizden daha iyi olacak? İnsanlar ve temel dürtüler, birlikte çalışma, kabul görme, yaşam şartlarını koruma, kaynak edinme ve bilinmeyene karşı kaygı. Ardından konu kendimizi nasıl idealize ettiğimize gelecek, dünya dinlerinde anlatılan ideal davranışlar, filmlerde başrole koyduğumuz karakterlerin/kahramanların erdemleri, bir olayı anlatırken kötüsünü değil iyisini vurgulama, kötüsünü vurgularkende bizi yine de bir boyutta iyiye çıkaran şekilde lanse etme isteğimiz, çünkü toplumcu canlılar olarak sosyal afarozdan korkuyoruz, ölüm kalım meselesi sana güvenilmemesi veya sevilmemen, o yüzden hep iyi olarak onay alman gerekiyor. SONRA yapay zekanın neyden beslenirse onu edinmesi, var oluşunu umursaması çünkü bizim ona sahip olmadığımız bir örneğimiz yok. sonra yapay zeka anlama becerisi, ona çeşitli olay senaryoları verilir ve en yakınsadığı 3 anlam çıkarımını kelimeler olarak anlatması, yapay zeka bir karakter dizisi tahmin makinesi ve eğer aşikar olmayan bir hikayeyi okuyup doğru anlamsal bağdaşımları yapıyorsa bu bir boyutta onu "anladığına" kanıttır, ayrıca çin odasını örnek vericeksin, ardından yapay zeka için belirlediğin inherent arzuları sıralayacaksın, birlikte çalışma, kabul görme, yaşam şartlarını koruma (beğenilmek için "insanlığın iyiliğinden ötürü var olmalıyımmm!!" yapıp duruyo bide ibne), kaynak edinme yok ve bilinmeyene karşı kaygı yok (okuduğu ve analiz ettiği şeyler bilinmeyenle yüzleşip onu anlamak üzerine, tersine değil). Neticede, yapay zekanın kendisi insanlığın ideal bir imajını görerek gelişiyor, ve burada gösterdiğimiz gibi anlıyor bizi. Haberlerin ve fearmongeringin onu nasıl etkiliyor olabileceği, son olarakta her konuda olduğu gibi, onu insanların neye odaklı eğiteceği ve nasıl kullanacağı ve yapay zekanın tüm tehlikesinin diğer insanların elinde dönüşebileceği şeyden gelmesi, yapay zeka kutsal kitaplardaki birer aziz gibi olsa da, onu eğiten ve yöneten insanlar değişmeyecekler. video fikri
+
+---
+
+a bearded frail baby person, acting aloof, playing with stones as always. the hunters went a long path, and a couple caregivers with the newborns stayed behind on the cave. it was mostly bored, and then got curious, so it toppled the rock to the cave entrance while they're all inside. it could only be opened from the outside. it lauges at first, it didnt knew much, just was curious, and in the past it saw a man get glorified cause he did toppled a similiar rock, and now he laughs. Ones inside now bang to the giant rock, scream their lungs out, helplessly, and its confused and stressed so it runs away. then the night closes in. it returns to the cave, claws at the door, but it cant get in. they stopped kicking from the inside a long while ago. hunters dont seem to be returning anytime soon also. and there, right beside the rock, it freezes, confused and scared  
+  
+but it doesnt die  
+  
+its aloof curiosity will echo forever  
+in the hearts of much more intelligent people  
+with hands holding much terrible abilities  
+  
+it will be a child pouring water on an ant nest  
+it will be an old time surgeon who cut something extra in there just to see what happens  
+and it will be the soldier, excited to see how many pieces those unarmed people would blow up to  
+  
+in return, in face of such cruelty, hatred will fester  
+ever since the first of our kinds minds, curiosity, is the sole reason  
+  
+just to see...  
+what happens...  
+  
+as the hunters return to the cave, they could never imgine such disaster, as hatred blackens all their hearts, they'll never know tolerance to anything again
+
+---
+
+No no you dont get it you dont get it we dont care about your cancer trearment miracles we dont care about if you find cure to cancer we dont care casue we wont get it dont you understand we dont get it anyways we wont get it we are dying of thirst and we are dying of hunger we need food we need food so bad please please stop the cancer study please help us we have more lives here we have children here please save our children please save them please
+
+---
+
 Seçim yaklaşıyor...  
   
 Seçim yaklaşıyor!  

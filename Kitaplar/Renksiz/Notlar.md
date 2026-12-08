@@ -1,3 +1,11 @@
+
+
+---
+
+A not so friendly shadow emerges, and hands you a gift. "What's in it for me?" you ask with excitement. You should've asked "Whats in it for them?".
+
+---
+
 Wisyde duraksadı. "İtiraz etmeni beklerdim, bunca zahmete sürüklenmene karşın."  
   
 Kevin şöyle bir düşündü. Omuz silkti. "Yok. Sana güveniyorum. Kafa yorsamda senden iyi bir planla çıkagelecek değilim ya!" Gülerek yürümeye devam etti. Tam yanından geçerken elini Wisyde'ın omzuna koydu. Duraksadı. Fısıldadı. "Ne yapman gerektiğini biliyorsun, ve yapmak zorundasın. Çünkü neyin geldiğini bilen bir sen varsın, değil mi?" Sonra yoluna devam etti.  

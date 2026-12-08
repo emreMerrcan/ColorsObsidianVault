@@ -5,6 +5,7 @@
 - [ ] Asena'ya ormanda yapılan saldırı
 - [ ] Asena'nın şelale altından itibaren bir günü
 - [ ] Asena ve Issız Köy hikayesi (5 part hikaye)
+- [ ] Red blue button analizi, video fikri, ölebilirim ya da ölmeyebilirim butonu (reds perspective) //// birileri ölebilir ya da herkes kurtulabilir butonu (blues)
 # Diğerleri
 - Din doğru yaşanmıyor videosu
 - Rüyalarımdaki işaretler ve irade videosu
@@ -22,3 +23,5 @@
 - video fikri, how to treat women, how to get people to like you
 - Video fikri, Paul Astreides ve Eren Jeager, mesih konsept incelemesi. Failure ve Prophecy (ereni meydana getiren şeyler, ortadaki kehanet annesinin ölümü ve dünyanın oluşturduğu nefret çemberi. (BUNU DEĞİŞTİRİP, etki tepki kanunundan ve manifestation, self fullfilling propheci üzerine konuşursun, bir mesele üzerine ne kadar düşünürsen o kadar gerçeğe çağırırsın, yalnızca düşünmek bir şeyi yarı var kılar, düşünmek beynini yaşadın kılar (basketbol olayını hatırla))
 - Youtube video fikri, ilk video fantastik haritalar ile alakalı olacak
+
+Dual arguments with pure objectibity but as two characters arguing video formatı fikri

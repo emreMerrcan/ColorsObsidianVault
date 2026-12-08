@@ -298,6 +298,18 @@ Sedine
 
 
 
+((Asena sedine yalnızken Asena "Hayduttan fazlasını istiyorum"u sitemle değil, onu muhabbete alarak söylüyor. "Yarım kalmış hesaplarını kapattık. Gözünü arkada bırakan bir şey kaldı mı?"  
+  
+"Bir iki mevzu... ancak çözümsüzler. Önümüzde bakabiliriz."  
+  
+Ardından asena ona büyük bir adım atmanın vaktinin geldiğini söyler. Bu yaz bir şeyler yapmaları gerektiğinden, ve Asena'yı bu emelde istediği gibi kullanabileceğinden.  
+  
+Sedine gülümser. Daha birkaç gün şehirde olacağından ve bir dizi toplantıya gireceğinden bahseder büyük isimlerle. Kıtlık diyarı yutarken ahali Höreken'den gelecek kararı beklemez oldu. Herkesin atacağı adım anlaşılınca bir plan aklında şekillenecektir.  
+  
+Asena da bastırır. Bekleyecek vakit kalmadı. Kullan beni, dilediğin gibi, ve amacımıza ulaşalım.  
+  
+Sedine kızarır. Başını tamam anlamında sallar.))
+
 
 "Ölümü hak eden hayvanları koruyup duruyorsun. Onları öldürmesi güzel kısmı. Tutkuların en doruğu yaşama isteğinden gelendir. Onu almadan nasıl tatmin olmamı bekliyorsun?"
 
@@ -1639,7 +1651,353 @@ Pahinaz dönüp gülümsedi. "Sarsıldım diyebiliyorsan hakikaten çarpmış ol
 Asena yüzünü ekşitti, ancak birlikte yürümeye başladıkları ilk andan beri yaptığı gibi, ona güvendi. Ağırlığını iyice Hamuroğlan'a verip yürümeye devam etti.  
   
 Oğlan onu taşıyabiliyordu. Pek az kişi onun cüssesinde birini taşıyabilirdi.
+  
+Kemiklerinin içi sızlıyordu. Yaratığın büyüdüğü iskeletin içi şimdi çürük bir diş gibi ağrıyordu. İçindeki ateş hala güçlüydü, ancak bedeni resmen güçten kesilivermişti. *Orada birileri daha yoktur,* diye düşündü. *Daima düşmanından fazlasını beklemelisin. İşlerin gidebileceği en ters şekilde gideceğini var saymalısın. Eğer o cadı bir başına, hala bizden habersiz olsa çok şanslı sayılırdık, ancak daima, şans alsa yanında olmayacak şekilde hareket etmeli.*  
+  
+Bu düşünce onu Ayazan'ın dağlarında hayatta tutmuştu yıllardır.  
+  
+Aklında eski bir dostu vardı. Burada olmasından korktuğu bir kargalı kişi, Ulmak. Asena onun burada olabileceğini ilk baştan beri seziyordu. *Eğer o buradaysa... ne diyeceğiz ki birbirimize? İnandığı şeyleri düşündüğümde, bu dünyanın haline dair ne anlatırdı?*  
+  
+Hamuroğlan can sıkıntısıyla iç çekti. "Eh... sormadan edemeyeceğim. Kızlar... bu iş bittikten sonra nereye gideceksiniz?"  
+  
+"Sonraki hedeflerin peşine düşeceğim." dedi Pahinaz. "Burada olup bitenle bağlantılı ne kaldıysa dışarıda, onları bulup bu meseleye bir son vermem gerekecek."  
+  
+Hamuroğlan ona döndü. Asena dudak büzdü. "Yollara... önceden olduğu gibi."  Oğlanın yüzü düşünce bu sefer gülümsedi ve "Yolumuz kesişene dek en azından." dedi.
+  
+"Bu epey zaman alacak." dedi Pahinaz. "Tabii öncesinde seni başka bir intihar görevinde kaybetmezsek."  
+  
+Asena güldü. "Yok canım. Ben artık intihar görevlerinde kendime mukayet oluyorum."  
+  
+"Daha iyi mukayet olmalısın." Duraksadı. Kelimelerini dikkatle seçti. "Dostlarına da öyle."  
+  
+"Pek çok şehirde pek çok dost edindim. Hepsi gönlü geniş insanlar."  
+  
+"Seni kullanıyorlar."  
+  
+"Ve? Ben kullanılmak için varım. Birilerine faydam dokunuyorsa neden gocunayım?" Duraksadı, ancak kelimelerini hiç seçmeden dümdüz devam etti. "Tıpkı şu an, hakkınızda hiçbir şey bilmeden sen ve ustalarının kirli işini yaptığım gibi. Faydam dokunduysa, memnunum."  
+  
+"Değişmişsin." dedi Hamuroğlan.  
+  
+"Emir vermek yerine dinlemek... daha iyi olmaya çabalıyorum."  
+  
+Pahinaz önde yürürken başını iki yana salladı. "Sedine'e fazla güveniyorsun."  
+  
+Asena aniden durdu. "Ne diyorsun sen?"  
+  
+Hamuroğlan tökezledi. "Sedine mi?" İkisine dönüp dönüp baktı.  
+  
+Birkaç adım attıktan sonra Pahinaz'da ardını döndü. "Ona güveniyorsun. Peki neden? Seni kurtardı diye mi? O sadece ona sağlayacağın faydayı düşünüyordu."  
+  
+"Ona güvendiğimi nereden çıkardın?"  
+  
+"Bu kadar ahmak olamazsın. Onun için bir diğer kaba kaslı haydutsun sadece, öyle dememiş miydi? Onlara ihtiyacım yok, sen varken, demişti, değil mi?"  
+  
+"Siz... her şeyi... dinlediniz mi?"  
+  
+Pahinaz gülümsedi. "Kulağının arkasında, benimkiler durur. Gözlerini kapattığında, benimkiler açılır." Asena'nın etrafında ağır adımlarla dönmeye başladı. "Demem o ki, emin ellerdesin. Dostların her bir yönü gözlüyor senin için. Ama o kadın seni ipiyle gezdirirken, sana gerçekte hala kim olduğunu bile söylemiyor."  
+  
+Asena başını iki yana salladı.  
+  
+Pahinaz, "Onun kim olduğunu bile bilmiyorsan, herhangi bir şey biliyor musun ki bile?" dedi.  
+  
+Asena başını öne eğdi. İçinde bir öfke tutuşmuş, ancak büyümeden yerini utanca bırakmıştı. "Bunları dışarı çıktığımızda konuşalım."  
+  
+Pahinaz önüne döndü. "Nasıl istersen."
 
+Tünelleri birbiri ardına döndüler, nihayet o dönen merdivenli bacaya ulaştılar. Soluk cadı, inciden ağına uzanmış keyifle bekliyordu. "Bizi bekliyor." dedi Pahinaz. Merdivenleri inmeye başladı. Asena oğlandan ayrıldı. Tek sıra halinde indiler. Kat indikçe, odanın boşluğunu kaplayan inci ağlar sıklaştı. Aşağıdaki geniş oda, büyülü malzemeler ve yaklaşınca fark ettikleri onlarca uyuyan canavar cesedi... bu kocaman bir tuzaktı. "Ne yapıyoruz? Onu öldürmeyecek miydik?"  
+  
+Hamuroğlan ardından sırtını sıvazladı. "Söyleyeceği ne var bir duyalım, olmaz mı?"  
+  
+Asena hışımla döndü. "O insanlara ne yaptığını gördün!"  
+  
+"Köpürmene gerek yok. Dinleyelim diyorum sadece. Sonra karar senin zaten."  
+  
+Asena huylandı. Tehlike seziyordu, önünden arkasından, yakından ve uzaktan. Ne oluyor lan burada?  
+  
+Nihayet zemine vardılar. Geniş çembere vuran ay ışığında her şey parıldıyordu. Ortada bir divan masası vardı. Üstü bir ziyafetin artıklarıyla doluydu. Mücevher süslü çanaklar, sürahiler ve havlular.  
+  
+(ortada bir insan ziyafetinin kalıntıları var. burada misafirler ağırlanmış, belli. Asena alarm modunda, etrafı inceliyor.)  
+  
+Dikilen yaratığın uzun, yılan gibi gövdesi neredeyse tamamen dikilmişti. Onlarca çiftli eli yanlara açılmış ve diğer tasarımlara nazaran şaşırtıcı derecede simetrik duruyordu. Boynundan yukarısına henüz et bağlanmamıştı. Kafatası bir öküzünkü, çenesiyse bir albananınki gibi uzun ve dişliydi. Başından kıvrılan boynuzlar yükseliyordu. Göz yuvalarının içinde beyni gözüküyordu. Rengi kömür karasıydı ve suluydu. Kafatası boyunca mavi renkli acayip simgeler kazınmıştı. Bu simgeleri Ulmak'ın kemik tılsımlarında görmüştü Asena defalarca.  
+  
+Yanında onlarca et kukla yığılıyordu. Her birinden inci iplikler çıkıyor ve o geyikimsi canavarın göğsündeki oyuğa toplanıyordu. VE UYKUDAKİ CESETLER  
+  
+(Hayalet süzülerek uzandığı yerden önlerine alçalıyor, kendisi ay ışığında ete kemiğe bürünmüş, soluk tenli bir kadın, yüzü ve vücudu korkunç bir hasarla parçalanmış, ancak tatlı tatlı ışıldıyor, üstünde bir duvak var ve yüzü tam gözükmüyor. geniş eteğinin altından iki, kalem gibi bacağı incecik uzuyor. Sesi tiz, hamuroğlan'ın incileri birbirine vurduğunda çıkan cinsten bir ses, ve her yönden üstüne çullanıyor. Ona "Nihayet gelebildin, yıldız ateşi." diyor çınlayan bir sesle)
+
+"Kim olduğumu biliyorsun."  
+  
+Cadının görüntüsü ay ışığında dalgalanıyordu. Hala bir nebze soyuttu. "Tanırım." diye çınladı. "Asena. Asan. Kesişmiş kader. İki dolanık ağaç. Yangın ve serinlik. İki yüzünü de biliyorum."  
+  
+Asena'nın kalbi sıkıştı. Heyula'nın bakışlarının özünü delip onu incelediğini hissedebiliyordu. Tüyleri dimdikti. Her yönden tehlike seziyordu. Vücudu her an bir saldırı gelecek gibi kasılıyordu. "Ne çeviriyorsun, söyle!"  
+  
+Pahinaz ona gülümsedi. "Sakin ol. Dedim ya sana, sadece konuşmak istiyor."  
+  
+Asena ona bağırdı. "Neden onun adına konuşup duruyorsun?" Ardından Hamuroğlan omzunu sıvazladı. "Tamam, sakin ol!"  
+  
+Asena elinin tersiyle vurup geri çekildi. Yüreği ağzına geldi. "Siz... onun elindesiniz."  
+  
+Farkındalığa erişmesiyle, o an gözüne çarptı inci iplikler. Arkadaşlarının enselerinden omurilikleri boyunca bağlanmış, kılcal, hayal meyal iplikler duruyordu. Gizli dünyanın perdesiyle örtülmüşlerdi de, Asena'nın nazarı ancak şimdi onları açığa çıkarabilmişti.  
+  
+Asena biçerini cadıya doğrulttu. "Arkadaşlarımdan ellerini çek!"  
+  
+Hamuroğlan önüne geçti. "Bir dinlesen olmaz mı?"  
+  
+Pahinaz'ın yüzü ciddileşti. "Başka çaren yok Asena. Ona ulaşmak istiyorsan bizi geçmelisin."  
+  
+Bunu yapabilirim. Tüm yıl kolcuları bayıltarak alt ettim. Onları da edebilirim.  
+  
+Pahinaz sanki düşüncelerini okumuştu. "Gücün kifayetsiz. İplikleri arzuladığı an bizi öldürebilir." Duraksadı. Yüzü ekşidi. "Bir kere bile olsa aklında düşünmeyeceksin değil mi?"  
+  
+Kendileri gibi konuşuyorlar. İradeleri alıkonmuş, ancak konuşan hala onlar.  
+  
+Asena biçerini indirdi. Her geçen an kemiklerindeki ağrı diniyor ve gücü yerine geliyordu. Zaman ondan yanaydı.
+
+
+
+
+
+
+
+
+
+"Hilesen'in kaderi artık halkına yol gösteremiyor. Yıkılışa karşı çaresiz. Kaderi nasıl eğip bükse fayda etmez."  
+  
+Hamuroğlan yüzünü ellerine gömdü. "Hilesen kurban eder. Bilmez misin Asena? Eğer biri ölüp diyerleri yaşayacaksa uygun olan... biliyorsun işte!"  
+  
+"Peki kurban olarak seçilmişsen bir söz hakkın var mı bu konuda? Doğmaktan başka hiçbir kusurun yokken, kıtlığa terk edilmeyi, kendi kaderinle idam edilmeyi kabullenmeli misin?"  
+  
+Asena afalladı.  
+  
+Cadı çınladı. "Hayır!" Ardındaki örülü cesedin çenesini tutup kaldırdı. Omuriliğine gelişigüzel bağlanmış kuru kafa cansızca oynuyordu. "Halk medet umar. Ben yanıtladım. Ölüme bir çare. Ebedi bir diyar. Ebedi bir varlık."  
+  
+Pahinaz ağır adımlarla arkasına dolanmıştı. "Atalarımız da aynını yapmadılar mı? Bu soğuk memlekete çaresizlikten ilk göçtüğümüzde, bizi ve tabiatı baştan yaratmış, yarın nefes almamızı mümkün kılmışlardı. Onlara şimdi minnet borçluyuz, doğduğumuz için."  
+  
+Hamuroğlan ürperiyordu. "Çare... çare... başka bir çare... keşke olsa. Bedenimi seviyorum, ama her mevsim ölüyorum." "Atalarımızın gösterdiği yol bir yere çıkmıyorsa, kendimiz yenisini bulmak zorundayız. Bir yöntem, bir alet işe yaramıyorsa, yeni bir şeyler denemek zorundayız."  
+  
+Pahinaz ekledi. "Ya da bekleriz. Kadere ve hana güveniriz. Kahr-ı Amade'ler nefesleriyle önce toprağı öldürür, sonra rüzgarları içer, ve bir aydın taşımızda kıvılcım bile kalmadığı vakit, halkımızın sonuncusu da leşdoğana dönüşür."  
+  
+Asena dişlerini sıktı. Sizin yönteminiz de pek farklı bir kadere çıkmıyor, demek istedi. Ancak o canavar köyüne uğramıştı. Ne denli acayip ve insan dışı olsalar da, akılları, hisleri olan varlıklardı. Şuursuz bir ceset olmaktan her türlü daha iyiydi.
+
+"Hilesen'in yolunu fırtına kapatmış. Gidecek hiçbir yeri yok. Takip et, ve ölürsün."  
+  
+Cadı yükseldi. "Çaresiz ölceceksin." Bir iğnesini kaldırıp havada koca bir yay çizdi. "Tüm halkın ölecek. Bir iz bile kalmadan."  
+  
+Pahinaz başını salladı. "Tıpkı kadim ırklar gibi. Bir izleri bile kalmadı, üç beş harabeden başka. Dünya değiştikçe, onlar aynı kaldı. Şimdi hepsi unutuldu."  
+  
+"Senin arzun kalbimizdeki ateşi söndürmek ve bizi yürüyen cesetlere dönüştürmek. Bunun ölümden farkı nedir?"  
+  
+"Hatırlayacaksın. Seveceksin. Düşüneceksin. Sadece et... veda edeceksin. Etin zayıflığından arınmadan, diğerlerini unut. Eti feda et, ve ebedi ol."  
+  
+Hamuroğlan başını salladı. "Demir bile yani durumuna göre dövülür değil mi?"  
+  
+Pahinaz sözü aldı. "Tüm tabiat bu değişime hazır. Katranı bir lanet biliyoruz, ancak ağaçlar ve hayvanlar bu ölümsüz durgunluğa bizden önce ayak uyduruyor. Katran bize bir zehir, ancak onların ölümsüz bedenleri gezinmeye devam ediyor. Tabiatın şaşmaz kuralıdır, değişim ve yeniden doğuş."  
+  
+Asena rahatsızca kıpırdandı. Arkadaşlarına mı, cadıya mı bakaracak konuşacağını bilemedi. "Ancak bunun geri dönüşü yok. Mağruz bırakıldığımız değişimi kalıcı kılmaktan bahsediyorsun yalnızca. Bir kere ceset olunca, bir daha hayat üflenemeyecek bize. Hayatta kalmak uğruna her şeyi feda edersek, ceset bedenlere indirgenirsek, ve sonra bir kere daha değişmemiz gerekirse? Bu çözümün kalıcılığı ne malum?"  
+  
+Hamuroğlan yüzünü astı. "Bunu durupta düşünemeyiz ki ama. Durum çok vahim Asena. Bizim köydeki durum, civar köylerdeki durum... tam şu an bir karar almalıyız."  
+  
+Pahinaz devamını getirdi. "Eğer o kararı bir an önce almazsak, açlıktan beter sorunlar doğacak. İnsanlar birbirlerini yiyecek. Belki iç savaş çıkacak. Belki millet olarak dağılacağız ve bir daha asla toparlanamayacağız. Bizi tek vücut tutmanın tek yolu bu. Bir an önce harekete geçmek ve bu kararı herkesin iyiliği için verebilmek."  
+  
+Asena'nın eli indi. Bir an babasının kılıcını belinde hissetmişti. Güldü. "Aceleyle hareket etmek felaket getirir. Hele hele böyle mevzularda..."
+
+
+
+"Sana ihanet etti. Sevdiklerini çeldi." Birkaç bacağı eteğinin altından bükülerek uzadı, iğneleriyle yaratığın göğsündeki inci iplikleri çekiştirdiler. "Sandın mı, bir kere iradeleri vardı? Sandın mı, ihanetleri onlara aitti? Tüm kötülükler onun başından çıktı. Örümcek İlah, kaderi bilinmeze örer."  
+  
+"Örümcek İlah mı? Kimden bahsediyorsun?" Sonra bu lafı kullanan eski dostunu hatırladı. "Hilesen."
+
+
+
+
+"Ben fıtratı baştan yazarım, Alaz'ın kızı. Beden, ruh, kader... değişim mümkün."  
+  
+"teklifin ne?  
+  
+"İradelerimizi örmek." Solgun ağacını okşadı. "Bana katıl. Yiğidim ol. Kudretli yıldız. Şaşmaz yıldız. Hedefe götür bizi!"  
+  
+"Bunlar aklıma yatmıyor... Kağan ordusuyla kapına dayandığında ne yapacaksın?"  
+  
+Pahinaz söz aldı. "Halkı açlıktan kırılır, kolcuları dağılmış haldeyken savaşmaya cüret ederse, toplayabildiği orduyu meydanda alt edeceğiz. Höreken'e kadar girecek hüküm abasını bizzat elçimize giydireceğiz."  
+  
+"Elçi mi?"  
+  
+"Evet, yaşayan bir yüz." Pahinaz kızın sırtına dokundu. "Ölü bir kalp ancak sihirle hükmedebilir. Bu bozulabilir, kırılabilir veya yetersiz kalabilir. Yaşayan bir kalpse istediği mühletçe iradesini sürdürebilir."  
+  
+"Ağacına hükmetmemi mi istiyorsun?"  
+  
+Cadı başını eğdi. Elini salladı, ağaç eğilip dallarını kıvırdı. "Kalbini aç."
+
+
+
+"Hakkımda ne biliyorsun?" Cadının söylemeyi seçtiği ve arkadaşlarının söylediği lafların arasındaki farkı kavradı. Başını dikti. "Onları konuşturuyorsun, ama onlara tümüyle sahip değilsin. Bildiklerini bilmiyorsun."
+
+
+
+Pahinaz araya girdi. "Hilesen'de bunu yapmıyor mu? O kaderi uzun veya kısa biçerken adil mi davranıyor sanıyorsun?"  
+  
+Cadı "Örümcek ilah ağını örer." diye tınladı.  
+  
+Pahinaz devam etti. "Onun ilk amacı mevcut düzeni korumak. Bu uğurda sizi feda etmeye hazır. Onun ağacından büyüyen tüm kaderler, o dilediği gibi kesilip biçilmekte çaresiz."  
+  
+Cadı tınladı. "Yeni bir seçenek..."
+
+
+
+"O iradeye sen sahipsin. Her şeyi yoluna sokabilirsin." dedi Pahinaz.  
+  
+"Benim tanıdığım Asena hiç geri adım atmaz." dedi Hamuroğlan
+
+"Hala tereddüt içerisindesin. Tüm hayatın boyu bu anı beklemiyor muydun?"  
+  
+Hamuroğlan ona sırnaştı. "Komutanlık sana yakışıyor. Herkes sözünü dinlemeye hazır. Ağaçta burada zaten."  
+  
+Asena dizinin üstüne çöktü. Etrafını dikkatle gözlemişti. Oynaması gereken rolün farkına vardı. Sisli köydeki maskeli ruhlarla karşılaştığı günü anımsadı. Onlar Asena'nın özünü açıp baktığında açığa çıkan o dolanık kaderi anımsadı. Sonra da o höyüğün yüzüne nasıl ateş püskürdüğünü...  
+  
+Asena başını eğdi. "Kalbimi açarsam, halkımı kurtarabilecek miyim?"
+
+"Ebediyen!" diye tınladı cadı. Eteğinin altından onlarca bacak püskürdü. İğneleri üstüne titredi. "Kararın nedir?"  
+  
+Asena derin bir nefes aldı. Başını arkaya attı. "Kalbim senindir." dedi.  
+  
+Cadı bir an tereddüt etti. Sonra dikkatle iğnelerini kızın göğsüne batırdı. Bunlar etine değil, ruhuna işliyorlardı. Cadı niyetini anlamak için bekliyordu, ancak Asena tam bir teslimiyetle öylece duruyordu. Dört iğne, aniden birer birer uzuvlarına saplandı Asena'nın. Cadı'nın niyeti değişivermişti. Tıpkı diğerlerine yaptığı gibi, onun uzuvlarını dileğince eğip büktü.  
+  
+Asena iradesinin çekirdeğini gönlünde saklıyordu. Uzuvları eğilip bükülürken, cadının emriyle kendi elbisesinin göğsünü yırtıp açarken karşı gelmedi. İğneler çıplak göğsüne girdi. Ruhunu deldi ve açıp içini kurcalamaya başladı. İradesinin ipliklerini, bir kızıl olanı, bir mavi olanı çekiştirdiler, sündürdüler, ve düğümlediler. Cadı iyice dibine kadar girmişti. Ölü nefesi çürükçeydi. Kara gözleri Asena'nın kıvılcımına hayranlıkla bakıyordu. Işığa çekilen bir güve gibi...  
+  
+Asena bir anda asıl niyetini açığa çıkardı. Özündeki iradesi hırçın bir alevle yükseldi, bedenine ve ruhuna saplanan iğnelere doldu oradan da cadının suretini doldurup onu tümüyle ateşe verdiler. Canhıraş bir tınlamayla ağına tırmandı gölge. Bacakları kül olup dağılırken ağına tutunamadı ve yere çakıldı. Acıyla kıvranıyordu.  
+  
+İplikler hala çevredeki bedenlere bağlanıyordu. Asena, Pahinaz'ın yüzüne bir yumruk geçirdiği gibi kızı bayılttı. Ardından biçerini çekti ve cesetlerle savaştı. Kellelerini aldı ve doğrayıp attı. Hamuroğlan her önüne geçtiğinde tekmeleyip sağa sola fırlatıyordu. Oğlan ona engel olamadı, ve Asena heyulanın tepesinde yükseldi. "Ben dayatılan kadere boyun eğmiyorum." "Başından yanıldığın bir konu vardı. Buraya beni kader getirmedi. Yalnızca benim kaderi değiştirme arzum... ve kalbim ikinizi de inkar ediyor. Örümcek İlah'ta, Heyula Cadı da kaderimin sahibi olamayacaklar."  
+  
+Hamuroğlan çığlık attı. "Ne yaptın Asena, birinden birini seçeceğiz, başka bir seçeneğimiz yok! Çok geç değil! Ona yardım et."  
+  
+"Onların arasında yapılan bir seçim, seçim değil, yalnızca tercihi güçlü bir varlığa teslim edip en iyisini ummaktan ibaret." Alevler saçan biçeriyle onun da inci ipliğini kesip attı. "Hükümdarlara, atalara veya ilahlara sığınmak bizi bu hale düşürdü. Kendi kararımızı vermeliyiz. Cesaret isteyen bir şey, ancak kurtuluşun tek yolu bu."  
+  
+"Aptal çocuk. Küstah çocuk. Canından olacaksın!"  
+  
+"Ve sen... kurduğun düzenin Kahr-ı Amade'lerinkinden bir farkı yok. Yalnızca birkaç gömlek daha hafifti, o kadar." "Sen de, Hilesen'de, bu yok oluşa bir çare bulduğunuzu sanıyorsunuz ancak içine acıdan bir yuva kuruyorsunuz sadece. Bizi öldüren bu dünyada, en azından hayatta kalabilmeyi vaat ediyorsunuz... ancak düzenin bir parçası olmaktan öteye gidemiyorsunuz. Gözünüz kör, göremiyorsunuz. Arikzea'yı... Kahr-ı Amade'leri yeryüzünden kazımadan yok oluşun önüne geçmek mümkün değil!" "Yapacağım şey tamda bu! Ben, bu düzeni, tümüyle alaşağı edeceğim! Gitmesi gereken biz değiliz, onlar!"  
+  
+"Ahmak! Ahmak! Kahr-ı Amade'lerin hükmü mutlak!"  
+  
+"Benim üzerimde değil." Biçerinden ateş kusarak yaktı onu.
+
+((Asena "You are no different then them in your nature. You too seek absolute dominion. You would consume without leaving choice, consideration or negotiation. You would change us to stay alive, but also to be in obedience to you, and only you."))
+
+
+
+Cadı öldü, ve arkadaşları iradelerine geri kavuştu. Toparlandılar, ve etrafı aradılar. Ziyafet masasındaki yazmaları okudukça içi karardı. Bu nişanlar ve geriye kalan eşyalar kargalı kişilerin itimat edeceği şeyler değildi. Ordu nişanları, reislik abaları, pek çok memlekete ait sikkeler... aralarından bir koltuk dikkatini çekti Asena'nın. Masada mücevherlerle işlenmiş bir kadeh duruyordu. Onlar yalnız Oymalı'dan çıkardı, ve başka bir reiste gidip o simgeyi kendi süslemelerinde kullanmazdı. Bu kadeh ancak oymalı valisine ait olabilirdi.  
+  
+"Her yerden gelmişler." dedi Pahinaz. Koca bir haritanın altında dikiliyordu. Birlikte incelediler. Resim açıktı. Memleketin dört bir yanındaki reisler, tüccarlar ve komutanlar medet umarak bu kötülük yuvasını ziyaret etmişti. Altı koltuk kargalı büyücülere ait değil, onların yöntemine bel bağlamış hükümdarlara aitti. "Kayıplarda kargalı kişiler var. Burada eğitim görmüş, dört bir yana saçılmışlar. Kıvılcımları hala çalışmalarının üzerinde tütüyor. Onları bulabilirim."  
+  
+Ardından ay ışığının griliği yerini ılık bir turuncuya bıraktı. Güneş doğmuştu ve şimdi bacadan ışığı doluyordu. Cadının ağları aslında gündüzleri terse döner, içeriyi karanlığa gömer, güneşi ne pahasına olursa olsun dışarı atarlardı. Şimdi emir gelmemiş, onlar da ay ışığını topladığı gibi güneşi topluyordu.  
+  
+Demir çizmelerin spiralin tepesinde koşturuşu duyuldu. "Kolcular!" dedi Asena. "Buradan çıkmalıyız." Koşup kaçmak için bir hamle yaptı ancak Pahinaz onu tuttu. Asena kolunu çekiştirdi. "Saklanacak bir yer bulmalıyız!"  
+  
+"Gözlerinin önünde gizleneceğiz." dedi Pahinaz. "Bırakalım geçip gitsinler." Dokunuşu Asena'nın tenine bir karanlığın yayılmasına sebep oldu. Etraf bulandı, ardından tekrar netleşti. Hamuroğlan şaşkın şaşkın nereye gittiklerine bakınıyordu. Pahinaz ona da dokununca, çocuk yavaşça gözden kayboldu. Havada ancak fark edilir bir ışık kırılması, bir bulanıklık vardı onun olduğu yerde yalnızca.  
+  
+Tek sıra halinde merdivenlerden indi kolcular. Artları kesilmiyordu. Biçerleri ve kılıçları kanla sulanmıştı. Üçlünün girmediği odalara, yaklaşmadığı mağaralara dalmış, canavar neslinden ne buldularsa öldürmüşlerdi. Altılı masanın etrafını sardılar. Komutanları, püsküllü miğferini çıkardı ve cadının ölü yatan suretini inceledi. Bulguları toplamaları için adamlarına emirler yağdırmaya durdu.  
+  
+Kolcular haritaları, masalardaki yazmaları ve eşyaları bir bir defterlere kaydeder, ardından torbalara toplarken üçlü de onların gelip çarpamayacağı bir köşede sessizce dikildi. Hamuroğlan kıkırdamasına engel olamıyordu.  
+  
+Baş komutanın aslarından biri Yatuk'tu. Etrafı didik didik irdeliyor, askerlere eşyaları alıkoymadan önce her şey neredeydi kaydettiriyordu. Komutasındaki askerlerin bazıları Asena'nın karakoldan tanıdığı kişilerdi. Çoğunluk karakolda kalmış, bir avuç adam gelmişti yalnızca. Dehlizköy'ün karakoluna şimdi Sedin bakıyor olmalıydı.  
+  
+Zindandan kurtardıkları birkaç köylü ve kolcu baş komutanın yanında, ona mağruz kaldıkları işkenceleri anlatıyor, cadının tasarımını anlatıyordu. Yatuk varıp o köylülerden birini kuytu bir köşeye, tam Asena'ların saklandığı yere çekti. Yanından ayırmadığı iki kolcu vardı ki, bunlar Asena'nın köyde gördüğü ikiliydi. Kara kaplı defteri sıkı sık tutuyordu oğlan hala.  
+  
+Yatuk köylüye sordu. "Sizi kurtaran kişiler... üç kişi demiştin." Köylü kafasını salladı. Yatuk kaşlarını çattı. "Bana tiplerini tarif et."  
+  
+"Bilemiyorum beyim. Karanlıkta anlamadım. Ama biri kısa, ufak bir şeydi. Diğer ikisiyse iriceydi. Konuşanlar kadındı galiba, ama anlamadık. Ahali kargaşa içindeydi."  
+  
+"Mavi gözlü biri var mıydı aralarında?"  
+  
+Köylü kafasını kaşıdı. "Beyim... vallahi evet... iri olan biri mavi gözlüydü. Buz gibi mavi hemde. Karanlıkta bile parlıyordu."  
+
+Asena bir adım atıp ışığa çıkmayı istedi. İçindeki ateş harlandı. Kendini ilan etmek, "Evet bakın, bu kötülüğe ben engel oldum. Ben canlarınızı kurtardım." demek istedi. Ancak bu arzuyu söndürdü. Başını eğdi. Yatuk'un aklındaki şüphe belirsizlikte kaldı, ve diğer hiç kimse de Asena'nın, kolcu katilinin aslında iyi biri olabileceğini düşünmedi o gün.
+  
+Yatuk başını salladı. Köylüyü saldı, ve araştırmanın başına geri döndü.  
+  
+Bizimkiler çıt çıkarmadı. Nihayet tek sıralık spiral merdivenlerden inan çıkan kesilince, onlar tırmandı. Kolcuların araştırdığı tünelleri kullanmadan, geniş bir yol takip ederek çıkışa ulaştılar.
+
+
+Pahinaz onlara başıyla teşekkür etti, ve yoluna gidecek oldu.
+
+"Bana bir şey söyle. Bütün bu yolculuk boyu yabancılar gibi yürüdük durduk." Ellerini tuttu. "Bana bir şey söyle, ne olursun!" Eğildi, büzüldü, onun hizasına kadar çömdü. "Bu o gün yaşananlarla mı ilgili? Özür dilerim Pahinaz. Tüm yaptıklarım için özür dilerim. Sana söylediklerim için özür dilerim. Seni bırakıp gittiğim için özür dilerim. O gün yaptığım her şey için... ben aptaldım. Zorla güzellik olacağına inandım. İstediğim olmayınca patladım. Ben bir ahmaktım. Özür dilerim. Şimdi görüyorum ve..." Elini göğsüne koydu."Halimi görüyorsun."  
+  
+Pahinaz bakakaldı. Başını eğdi. Gözlerini buluşturmadı. "Sen... olgunlaşmışsın." Derti dertli bastonunu yere vurdu. "Mevzu o değil. Bizim hatalarımızın, kavgalarımızın bir önemi kalmadı. Bu hepimizden daha büyük. Benim bir insan olmama lüzum yok. Bu bir kayıp olurdu. Seninde öyle. Kaybedecek çok şey var."  
+  
+Asena ona sarılmak istedi, ancak durdu. Elini kaldırdı, tutacak mı diye bakarak. Pahinaz cevap vermedi. Asena başını eğdi."Anlıyorum... ancak sen benim hala dostumsun. Eğer bir gün, insan olabilirsek, seni hatırlıyor olacağım."  
+  
+Pahinaz başını salladı. "Teşekkür ederim. Birinin kim olduğumu hatırlamasını isterdim." Bastonunu yere vurdu. "Müsaadenizle."  
+  
+Dönüp gitti. Patikadan çıktı ve ormana yürüdü, kimsenin ayak basmadı en ters yollara...
+
+
+Asena kocaman ıslık çaldı. Dağlardan yankılanıp geldi tiz çığlık. "Yel gibi koş." dedi Asena. Çok geçmeden, tepenin üstünde XXX belirdi ve şaha kalktı. Son sürat Asena'lara vardı.  
+  
+Hamuroğlan ürktü. "Eh... ben arkanızdan uslu uslu yürüsem?"  
+  
+"Güney sınırına kadar mı?" Asena sırıttı. "Uzun yol... seni o kadar bekleyemem ne yazık ki."  
+  
+"Lütfen! Ben korkarım hayvandan biliyorsun!"  
+  
+Asena kızdı. "Seni yemeyecek ya! Onlar cadının inindeydi de oradan bu kadar korkmadın." Eliyle dağı gösterdi. "İstersen dön içeri. Komutan Yatuk, ben atlardan korkuyorum, beni eve bırakır mısınız diye ağla! Bir de onlar gülsün sana."  
+  
+Hamıroğlan yüzünü ellerine gömdü. "Dalga geçme!"  
+  
+Asena kahkahalara gömüldü. XXX bile keyiflenmişti. Sonra sakinledi. Gülümsedi. "Sıkıntı yok." Attan indi. Oğlanın sırtını sıvazladı. "Seni temin ederim yavaş gideceğiz. Hem ikimizin kıçının ağırlığı birleşince hayvancağız istesekte koşamaz. Bana sıkıca tutunursun. Tamam mı?"  
+  
+Hamuroğlan'ın alt dudağı titriyordu. "Yolda düşersem peki... ve fark etmezsen?"  
+  
+"Seni nasıl fark etmeyeyim be şişko!" Oğlanın elini tutup çekiştirdi. "Hadi, birileri yakalamadan yola düşmemiz lazım."  
+  
+Oğlan atiklikten pek uzaktı. Ata bacağını atamayınca, onu Asena iterek yerleştirdi eyerin üstüne. Ardından önüne yerleşti. "Sıkıca tutun. Yavaşça gidiyoruz bak." Dizginleri çekti ve ağır ağır yola koyuldular.
+
+## 5 
+
+Buzdan tipide binlerce donmuş leşdoğana denk gelirler, "Onların vücudu soğuktur, ve donmlarını engelleyen tek şey sürekli hareket etmeleridir. Onlar uyumaz, onlar dinlenmez. Bir kere donarlarsa da, buz kendiliğinden çözülmedikçe, asla uyanmazlar.". Yanlarından geçerken asena birinini gözlerine bakar ve orada baygın ya da bilinçsiz yatmadığını bilmektedir ancak bu zaten asalak yaratık için farklı mıdır ki (how concious is it anyways?). full sarılmış ve kamgırlarla tipide yürüyen uzun kancalı oraklarla kellerini ayırıp bir sepete doldurur ve onlarca kızaklı sepette peşlerindeki bir binek hayvanına kızaklarla bağlı uzun konvoylarla sürüklenmektedir yüzlerce baş vardır onlarca sepette. "İyi işler yoldaşlar" diyor onlarda baş eğiyo. "Ne yapıyorlar?" "Kelle başı altın alıyorlar."  
+  
+Ardından bir bir o vahim haldeki köyleri görürler. Köylüler onun tavsiyesine uyup göç etmişler ve şimdi hepsi bomboş durur. Değişimi ertelemenin bedeli, bu insanlar için yurtlarından olmak, diye düşünür Asena. Herkesin kalkıp gidecek imkanı da yok. Cadının teklifini reddettiğinde, bunun gibi daha nice ahaliyi memleketinden etmiş, bir kısmının da ölüm fermanını imzalamıştı.  
+  
+Değişim mecburiydi. Bunun nasıl olacağını tercih edeceklerdi. Asena ceset olmayı onlara layık görmemişti. Kendisi düşmanla yüzleşmeden, halkın geri dönülemez bir yola girmesini istememişti. Yine başkaları adına karar almıştı ve yine bu karar ölüm getirmişti.  
+  
+Asena ufukta batan güneşi izlerken, elini çabuk tutacağına yemin etti.  
+  
+Hamuroğlan yol boyu her fırsatta istirahate durdurmuştu. Asena bunu fazladan vakit geçirsinler diye yaptığını çabucak fark etmişti. Güney sınırına ulaşmaları on gün kadar alacakken, yol uzayıp gitmişti.  
+  
+sonra akşam kervansaraylarında içip muhabbet ederler. Asena ona haber iletmesi gereken nineden bahseder. Yoldan sapar, Oymalı'yı aşar ve teyzenin yanına varırlar. Asena ona sayfaları verir ve yaşananları anlatır. Kadın ona sarılıp teşekkür eder ve hava da kararacağından akşamı orada geçirirler. Sobalarında Hamuroğlan o dillere destan çöreğinden pişirir ve duman sızdıran sobanın demirini eliyle bükerek tamir eder. Şafakla yola düşerler. Donmuş nehirleri takip ederek güneye giderler.  
+  
+Asena ona benden hoşlanıyor muydun muhabbetini açar.  
+  
+Güneye indikçe şergüzeli duvarını aşar ve yok olmuş köyleri görürler, ardından nihayet dehlizköye varırlar.  
+  
+Kız uzaktan yuvasını izler. Uğramak istediği kişiler vardır. "Herkes hakkımda aynı şeyi mi düşünüyor?" "Düşünmeyenler varsa da saklıyorlardır." Asena hamuroğlana sen ne düşünüyorsun demek istedi, ancak oğlanın böyle bir soruya cevap vermeye zorlamakla yüklemek istemedi.
+
+Her şeyin yıkıldığı o günü anımsar. Kolcular kıçına bir kurt sürüsü gibi yapışmıştır ve izini aylar sonra bile kaybettirememiştir. Dağda taşta uyuyarak geçen aylar... tek bir cümleyi sayıklamıştır hep, "Ne olrusa olsun, hayatta kalmalıyım." Peşinden gelemeyecekleri kadar uzağa, hörekenin bile batısına gider. Ardından kervansaraylarda ve sokaklarda eline ne iş geçerse yaptığı kimsesiz günleri anımsar. Sonra kendine bir biçer alıp en iyi bildiği işi yapmaya koyulur. Ardından ilk buluşmalarında Sedine'in anlattıklarını.  
+  
+Cinayeti çözen Ermen Bey'di. Yatuk ve Sedine'e anlatmıştı öğrendiklerini. Sedine "Konuşurken öyle sakindi ki, hızlıca sadede gelsin diye bağıracaktım az daha." demişti gülerek. O kanlı günün ardından Asena puslu hafızasında Fare adama ne yaptığını bir türlü çıkaramamıştı. Meğer cinayeti aramaya giden kolcular onu kanlar içinde ölümün eşiğindeyken bulmuştu. Onu karakola götürmüş, Ermen Bey'i çağırmışlardı. Yatuk bizzat emretmişti. "Adamın sağ çıkacağı yok, ancak ne olursa olsun, bana onların akıbetini açığa çıkart!"  
+  
+Ermen Bey'de onu aylar boyu sırlı yöntemlerle hayatta tutmuştu. Fare Adam'ın kıvılcımı tümüyle sönmüş, aklı ve benliği kırık bir cam gibi parçalanmıştı. Tüm kış boyu uğraşmış ve ardından yazın gelmesiyle Ermen hedefine ulaşmıştı. Yaşbahar günü, ona uyguladığı bir tedaviyle kıvılcımını geri alevlendirmişti. "Heyecanlandığı tek an oydu. Sönmüş bir kıvılcımı tekrar alevlendirdim demişti." Sonra Fare Adam o balonla yaptıkları gezilerden, Asena'yla tanıştığı güne, ve sonra Podra'yla savaşmasına ve o kolcuları parçalamasından bahsetmişti.  
+  
+Sedine'in gözünde endişe parlamıştı. "İşler çok boka gitti Asena. Söz Valkan'a kadar ulaştı. Bir canavar tehlikelidir. Bir düşman alt edilmelidir. Ancak bir hain varlığa bir tehdittir. İşte onu ibretlik etmeliler, herkes sonu neye benzer anlasın." "Şanslısın ki o vakit odadaydım. Eğer bir işim olsa, ya da senin peşinden dışarı gelmiş olsam, cesedin çoktan idam mahkumlarının yanında çürüyor olurdu."  
+  
+Hamuroğlan'la vedalaştılar. "Ziyarete gel." dedi oğlan. "Denerim." dedi kız. Sonra bir mektup çıkardı. Bunu son konakladıkları mağarada yazmıştı. "Bunu Sedin Hanım'a iletmeni istiyorum."  
+  
+Ardından doğruca, eskiden bir kolcu olarak gezdiği batı ormanlarına yöneldi. Ağaçlar iyice seyrelmişti. Atıyla ilerledi, ve ormanın ta derinlerinde, yalnızca eski korucuların dedikodularından duymuş olduğu o şelaleyi buldu. Burası kayalık bir dağın eteğinde, olaysız bir yer olduğundan kolcuların uğramadığı bir yerdi.  
+  
+Asena onun kıyısına kuruldu. Ateş yaktı ve bir tavşan yakalamayı başardı. Buradaki her hayvan tümüyle kararmış, etleri saman gibi kuru ve çürük olmuştu. Arındırma olmadan yemeğe tahammül edemedi. Tavşanı bir kenara attı ve Sedin'in yiyecek getirmesini umdu.  
+  
+Güneş öğlen parlaklığına kavuşmuş, sönmeye geçmişti ki kızıl saçlı bir kadın belirdi ağaçların arasında. Gelip tepesine dikilince burnunu tıkadı. "Bok gibi kokuyorsun."  
+  
+"Bu sefer iyi bir sebebim var." Her buluştuklarında Asena dağdan indiği, üstüne sinen hayvan kanlarını temizlemediği için kötü kokardı.  
+  
+"Beni izle. O ayırdığın odunları da al."  
+  
+Asena henüz ateşe atmadığı odun yığınını kucakladı. Dağın içine yürüdüler. Kayalıkların arasında bir mağara girişi vardı. Kıvrılan yollarda Sedin ezbere yürüdü dağın üstündeki nehir yüzünden başlarına sürekli su damlıyor, tavandaki açıklıklardan ara ara gün ışığı düşüyordu.  
+  
+Sedine'de gelmeden önce özel bir bildirge asmış, bu bölgeye hiçbir korucunun yaklaşmaması için karakolu uyarmıştı. Ona "Birkaç gün bu dağ çevresinde durabilirsin. Ancak sonra gitmen gerek." dedi.  
+  
+Sonra bir açıklığa vardılar. Konuşunca sesleri yankılanıyordu. Sedin kolunu dans eder gibi bir hareketle salladı ve kızıl rüzgarını mağaraya saçtı. Tavanı süsleyen ve tümüyle karanlıkta kalmış aydıntaşlar kıpkırmızı parladı. Karşılarında kocaman bir yer altı gölü duruyordu.  
+  
+"Bunda yüzülür mü?" dedi Asena.  
+  
+"Onun için getirdim seni." Sırtındaki bohçadan ölü bir tavuk çıkardı. "Bir de ateş yakalım. Kurulanmak için."
 
 # Valkan ve Aybena
 
@@ -1671,29 +2029,6 @@ Cadılar Asena'ya "adanmış" diyecekler, bu ilk başta baş koyduğu için san�
 
 
 
-
-
-Metal olayı, inci formu, bu inci çetesi burada. İncilere ruh sıkıştırarak bildiğin cadı ini kurmuşlar. Söz dinleyen, kontrol yapan kapılar vesaire. Ruhla etkileşime giren aletler. Komple bir kapı mesela, dokunuyosun ve kolu birden çekiliyo ve kapı arası yok oluyo. 
-
-Hamuroğlan'ı almak için ışınlanacaklar. Bir ormana girip yürüyecekler. Özellikle patikadan anında sapıp en gidilmemesi gereken rotayı ve en ters ve saçma yolu seçiyor olacak. Pahinaz ansızın sağa, sonra sola, sonra dönüp geldikleri yola yürür olacak. Yosunlu bir kayadan sağa dönecekler, sorna bir tepeyi aşıp şelalenin yanından zıplayarak inecekler. Asena kuvvetle atlarken Pahinaz yaprak gibi süzülüp yere iniyor o feci yüksekliklerden. Asena bin soru geçiyor aklından ve onu azarlamak istiyor düzgün bir yolda bile gitmediklerinden ancak sessiz kalıyor ve ona tamamen güveniyor. Sonra Asena ağaçların arasından bir dağı görüyor ve tanıyor ve diyor ki şu an ondan beş günlük mesafe uzakta olmalıydık wtf oluyor, Sonra bir harabeye denk geliyorlar, oradaki bir eşikten geçiyorlar, sonra kayalığa varıyorlar, pahinaz kayaların arasına giriyor, çömeliyor, sonra emekliyor, ve asena sıkış tıkış geçemezken tünel açılıyor, ucundan çıkınca iki kayanın arasından çıkıyor ve karşısında dehlizköy ve kuleleri. Asena "Tek bir kolcu bile yok civarda" diyince Hamuroğlan "Yatuk komutan ve on adamı buyruk üstüne kuzeye göreve gittiler" der.
-
-"Bununla güneye götürebilir misin beni?" "Hayır. Esrarengiz yollar gerçek yolları kullanırlar. Kahr-ı Amade'lerin toprakları bizimkinden kopuk bir dünyadır." "Leşdoğanlar tek bağlantımız mı öyleyse?" Pahinaz gözlerini kıstı. "Ölümle örülmüş bir yol, seni nereye çıkarır dersin?"
-
-Döndüklerinde akşam ve koca bir ateş görüyorlar karşı tepelerde bir kolcu kampı burası ve "Thats a big ass fire" diyor asena bir düzineden fazla "Olamaz buraya gelicekler."
-
-Pahinaz'ın kaşları çatık. "Bu hiç iyi değil." diyor. Asena sorunca "Cadıların kurbanları ayaklarına geliyor." "Buna izin veremeyiz. Kahretsin. Bunu bir an önce halletmeliyiz." Hamuroğlan "Belki buraya gelmiyorlardır." Asena "Buraya geliyorlar. Muhtemelen şafakta hareket ederler."
-
-Hamuroğlan geliyo ve gözlerine inanamıyor "Abi ne yapmışlar burada? Vay anasını!" diyor. Kapıyı elleriyle yarıp açıyor çünkü bir metal bükücü olmuş demirci yıllarında. Onlara şarkılar mırıldanıyor ve elindeki çeşitli boyutlardaki zilleri çalarak onların titreşmesine sebep oluyor, bir nevi sahteden girdi ile hacklemiş gibi oluyor acayip bir teknoloji "Araçları farklı tınıları dinlesinler diye şifrelemişler. Onu bulsam yeterli." Dinng. Sonra TIIING, sonra DOOONG! diyo ve metaller tı tı tı tı diye açılıyo ışıklar yanıyor bildiğin koridor boyunca metalden lambalar ve içine sızıyorlar.
-
-Leşdoğan köleler geziniyor hollerde ve pahinaz basit dalgalanmalar tetikleyerek onları gerçeklikten soyutluyor görünmez halde aralarından geçiyorlar. Uvulon bazlı becerileri içeriden görme
-
-Herkes becerilerini kullanıyor.  Cadı locası 8 koltuklu, burada 3 ünü yakalıyorlar ve öldürüyorlar, diğerler dördünün secelesini elde ediyorlar ve bunların peşine düşme mevzusu geçiyor (yatuka verecekler) ve biri ise tamamen gizemli.
-
-CADININ ana motivasyonu yeni ölümden arınmış bir insanoğlu kurmak ve bu neslin hükümdarı olarak diyarı yönetmek. Baş cadıları ipliklere bağlı iğneler atarak kişinin uzuvlarını kontrol altına alıyor ve kargı gibi bir mızrağı kalbinden sokarak seni anında kalıcı kölesi haline getirebiliyor asenalar önce tutsak mahkumları kurtarıyorlar ve onlardan bazıları bu mumeleyi yiyip asenalara saldırıyor falan. Mektubu bırakan asker çoktan işlemden geçmiş ve korkunç bir mahluğa evrilmiş durumda ve ne yazıkki aklı yerinde, onu öldürmek ya da annesine döndürmek hakkında bir seçim yapacaklar derken Pahinaz elini alnına koyuyor ve konuşmaktan aciz bu yaratığın sadece hayatının sonlanmasını dilediğini söylüyor. Asena da yine öldürüyor.
-
-Yapının alnındaki delikten şafak güneşi vuruyor. Demir çizme sesleri koridorları yutuyor.((bence bizimkiler saklansın bunun yerine)) Yatuk buraya geliyor açık kapıdan giriyorlar bunların yüzüne ışık tutuyor. Hamuroğlan "Merhaba komutanım." diyor, pahianz deadass ve Asena'nın kalbi ağzında saklandığı yerden çıkmıyor. Bir ordu kolcu var orada.
-
-Pahinaz dışarı çıktıklarında onlara veda edip ortadan kaybolur bir kelebek sürüsüne. Diğerleri de yürür. Dev bir çayırda puzdan tipide binlerce donmuş leşdoğana denk gelirler, "Onların vücudu soğuktur, ve donmlarını engelleyen tek şey sürekli hareket etmeleridir. Onlar uyumaz, onlar dinlenmez. Bir kere donarlarsa da, buz kendiliğinden çözülmedikçe, asla uyanmazlar.". Yanlarından geçerken asena birinini gözlerine bakar ve orada baygın ya da bilinçsiz yatmadığını bilmektedir ancak bu zaten asalak yaratık için farklı mıdır ki (how concious is it anyways?). full sarılmış ve kamgırlarla tipide yürüyen uzun kancalı oraklarla kellerini ayırıp bir sepete doldurur ve onlarca kızaklı sepette peşlerindeki bir binek hayvanına kızaklarla bağlı uzun konvoylarla sürüklenmektedir yüzlerce baş vardır onlarca sepette. "İyi işler yoldaşlar" diyor onlarda baş eğiyo. "Ne yapıyorlar?" "Kelle başı altın alıyorlar." Asena onu atı bağladığı son yere yürürler, sonra akşam kervansaraylarında içip muhabbet ederler. Asena ona benden hoşlanıyor muydun muhabbetini açar. Güneye indikçe şergüzeli duvarını aşar ve yok olmuş köyleri görürler, ardından nihayet dehlizköye varırlar. 
 
 Kız uzaktan yuvasını izler. Uğramak istediği kişiler vardır. "Herkes hakkımda aynı şeyi mi düşünüyor?" "Düşünmeyenler varsa da saklıyorlardır." Asena hamuroğlana sen ne düşünüyorsun demek istedi, ancak oğlanın böyle bir soruya cevap vermeye zorlamakla yüklemek istemedi. 
 
