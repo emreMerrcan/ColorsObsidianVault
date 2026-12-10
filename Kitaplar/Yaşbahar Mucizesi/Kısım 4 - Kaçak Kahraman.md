@@ -1979,9 +1979,15 @@ Sedine'in gözünde endişe parlamıştı. "İşler çok boka gitti Asena. Söz 
   
 Hamuroğlan'la vedalaştılar. "Ziyarete gel." dedi oğlan. "Denerim." dedi kız. Sonra bir mektup çıkardı. Bunu son konakladıkları mağarada yazmıştı. "Bunu Sedin Hanım'a iletmeni istiyorum."  
   
-Ardından doğruca, eskiden bir kolcu olarak gezdiği batı ormanlarına yöneldi. Ağaçlar iyice seyrelmişti. Atıyla ilerledi, ve ormanın ta derinlerinde, yalnızca eski korucuların dedikodularından duymuş olduğu o şelaleyi buldu. Burası kayalık bir dağın eteğinde, olaysız bir yer olduğundan kolcuların uğramadığı bir yerdi.  
+Ardından doğruca, eskiden bir kolcu olarak gezdiği batı ormanlarına yöneldi. Ağaçlar iyice seyrelmişti. Atıyla ilerledi, ve ormanın ta derinlerinde, yalnızca eski korucuların dedikodularından duymuş olduğu o şelaleyi buldu. Burası kayalık bir dağın eteğinde, olaysız bir yer olduğundan kolcuların uğramadığı bir yerdi.
+
+Asena'nın içinde dönüp duran bir kurt vardı. Pahinaz'ın Sedin hakkında söylediği şeyler... hemde cadının etkisinde olsa bile, söylediği şeyler onun gerçek düşünceleriydi. Cadının emirleri sadece düşüncelerini açığa çıkartmıştı.  
   
-Asena onun kıyısına kuruldu. Ateş yaktı ve bir tavşan yakalamayı başardı. Buradaki her hayvan tümüyle kararmış, etleri saman gibi kuru ve çürük olmuştu. Arındırma olmadan yemeğe tahammül edemedi. Tavşanı bir kenara attı ve Sedin'in yiyecek getirmesini umdu.  
+Asena düşündü. Gerçekten hiç tanımadığı birine ne kadar bel bağladığını düşündü. Yanına bir düzine kolcu alıp onu haklamaya çalışsa ne yapacaktı? Yatuk'un yokluğunda karakolun amiri oydu. Sözü kanundu. Kolcu katilini yakalamak onun için pek çok kapıyı açabilirdi.  
+  
+Asena rahatsızca kımıldandı. Geldiği zaman göreceğiz artık, diye düşündü.
+  
+Asena gölün kıyısına kuruldu. Ateş yaktı ve bir tavşan yakalamayı başardı. Buradaki her hayvan tümüyle kararmış, etleri saman gibi kuru ve çürük olmuştu. Arındırma olmadan yemeğe tahammül edemedi. Tavşanı bir kenara attı ve Sedin'in yiyecek getirmesini umdu.  
   
 Güneş öğlen parlaklığına kavuşmuş, sönmeye geçmişti ki kızıl saçlı bir kadın belirdi ağaçların arasında. Gelip tepesine dikilince burnunu tıkadı. "Bok gibi kokuyorsun."  
   
@@ -1998,6 +2004,96 @@ Sonra bir açıklığa vardılar. Konuşunca sesleri yankılanıyordu. Sedin kol
 "Bunda yüzülür mü?" dedi Asena.  
   
 "Onun için getirdim seni." Sırtındaki bohçadan ölü bir tavuk çıkardı. "Bir de ateş yakalım. Kurulanmak için."
+
+Çakıllı zemine çömdüler. Asena ateşi hazırlarken Sedin soyundu. Asena onu çıplak görünce hemen önüne döndü. Ateş avucundan odunlara püskürtecekken gücüne hakim olamadı ve koca bir ateş dalgası saçtı. Sedin "Bohçaları yakacaksın, dikkat etsene!" diye azarladı. "Neyse, hadi yaktın artık. Gelde girelim."  
+  
+Asena'da soyundu. Sedin'in arkası dönüktü. Suyu eliyle yokluyor, sıcaklığına bakıyordu. Yanına varınca Sedin doğruldu. Boyu ancak Asena'nın omuzuna geliyordu. Asena afalladı. Onun bu kadar ufak olduğunu hiç fark etmemişti. Sedin başkalarına kıyasla uzundu, ancak Asena'nın yanında küçük kalıyordu. Yine de, Asena sanki hep o kendisiyle boydaşmış, hatta biraz daha uzunmuş gibi hissetmişti. Şimdi onu tüm cılızlığıyla görmek boyunu da fark etmesine sebep olmuştu.  
+  
+Sedin önünü dönünce, göğsünü kaplayan acayip dövmeler açığa çıktı. O gizemli simgelerle tam göğsünün ortasında, kıvılcımının, ocağının etrafında çemberler çizilmişti.  
+  
+"Donuyor." dedi Sedin.  
+  
+Asena sırıttı. "Sıcak banyolarına benzemedi mi?"  
+  
+"Önden sen gir."  
+  
+"Nedenmiş o?"  
+  
+"İçeride bir şey varsa önce seni kapsın."  
+  
+"Emriniz üstüne."  
+  
+Asena buz gibi suya yürüdü. Ayaklarını soktuğu gibi, bileklerinden buhar tüttü, ve battıkça ruhu soğukla savaşmak için ocağını harladı. Suya tamamen girdiğinde küçük kabarcıklar etrafından yükseliyor ve yüzeye varınca buhar oluyordu.  
+  
+Sedin'se küfürler ederek ve zangır zangır titreyerek girdi. Zavallının vücudunda ne yağ vardı ne bir şey... soğuk kemiklerine giriveriyordu. Bel hizasına kadar varmıştı ki hassas bölgelerinin acısına dayanamadığından sudan koşarak çıktı. Ağız dolusu küfür etti. Hemen ateşin başına oturdu. Titriyordu.  
+  
+Asena birkaç kulaç attı. Suya tümüyle dalıp çıktı. Ardından saçlarını taradı. Ardı dönük oturan Sedin'e bakınca üzüldü. Üstüne yünlü elbisesini geçirmişti çoktan ve bacakları kurusun diye uğraşıyordu. Asena sudan çıktı ve yanına oturdu.  
+  
+İlgisini çekecek bir şey aradı. Sonra omzunu dürttü ve "Yatuk'u gördüm." dedi.  
+  
+(Asena cadılar mevzusunu atlayarak anlatır, en önemli detaylarını. Olaya yatuk u gördüğünü anlatarak başlar hevesle ama sonra Pahinaz'ın onun hakkında söylediklerini hatırlayıp sedin e her şeyi açıklamamamnın iyi bir fikir olabileceğini düşünür, çünkü ona güvense, onun güvenilmez biri olduğunu o da özünde bilmektedir. Cadılar mevzusunu açıklar ve ülkenin nasıl zıvanadan çıktığını, insanların karanlık alternatiflere yöneldiğine değinir.  
+Sedin "Savaşın üç çağıyla alakalı bir öğreti vardır. Kahr-ı Amade'ler uygarlığı yıkarken, adım adım bu şekilde mücadele edilmiştir. İlki büyük savaştır. Bu aşamada ülkeler tüm kudretleriyle çarpışırlar ve kesin bir kazanan belirlenir. Ardından kahramanlar savaşı başlar. Düşen memleketlerin yiğitleri, bilginleri ve kaçak yaşayan halkı parçalanarak direnişine devam eder."  
+"Topyekün savaşı da, kahramanlarımızı da kaybettik." "Peki sonra?"  
+"Gizler savaşı başlar. Mücadele ruhu dini bir inanca dönüşür. Konuşulmaz, anılmaz, tartışılmaz. Pek azının kalbinde çarpar ve onları tek bir emele yönlendirir. Aradan asırlar geçse de bu kişiler tek bir hamle bile yapmayabilir. Ancak kaybettikleri dünyanın tınısını taşırlar ve güçlerinden geldiği yerde, ufak adımlarla, şimdiki dünyayı ona dönüştürürler. Yapının içinde, yabancı bir düşünce, yavaşça yayılır."  
+"İnfazı beklemek gibi. Pek etkili değil."  
+"Kimileri bu savaşı bambaşka bir boyutta savaşır. Öğretilerini silahlaştırırlar. Ülkeleri içeriden, tek bir kan dahi damlamadan ele geçirirler. Uhrevi yöntemlerle düzeni bozarlar. Yüz yüze savaştan sonraki en etkili yöntemdir, ve asırlardır içinde bulunduğumuz savaş o."  
+Asena, Pahinaz'ın hocalarını, kendilerini 'kadim dünyanın cadıları' diye adlandıran gölgeleri düşündü. "Ana amaçları da savaşın bir üst haline dönmek, yani kahramanlar savaşı başlatmaktır, değil mi?"  
+Sedin başını salladı. "Aynen öyle. Dengeler değişecek. Büyük bir fırsat anı bizi bekliyor." der
+Asena "Bekleyecek halimiz kalmadı. Harekete geçmemiz gerek."  
+"Geçeceğiz, merak etme ancak harekete geçen tek biz olmayacağız. Çok büyük bir hazırlık var Asena, ve bu işi başından yakalamam lazım. Bunun elde etmem gerek."  
+"Ne kadar büyük."  
+Sedin sırıttı. Gözleri yıldızlar gibiydi. "Bu beyliğin bir sonraki baş kentinin kurucusu olma şansı." "Valkan sınırın ötesinde bir şehir kurmak için hazırlanıyor. Bu işte bana lazımsın."  
+
+Asena başını iki yana salladı. "En tepeye yerleşmek için bir fırsat diyorsun."  
+  
+"Aynen öyle. Büyük bir kumar, ancak sonra dilediğimizi yapabiliriz."  
+  
+"Peki bu uğurda ne feda etmeye hazırsın?" Derin bir nefes aldı. "Bu ipin ucunda çok fazla can sallanıyor. Amacımız denk gelirse kabul edeceğimiz bir fırsat mı, yoksa ne olursa olsun onu elde edeceğiz dediğimiz bir kalkışım mı? Bilmem gerekiyor."  
+  
+"Hamlelerimizi doğru yaparsak, hiçbir şey feda etmemize gerek yok."  
+  
+"Peki gerekirse diye soruyorum."  
+  
+"Ne gerekiyorsa yapacağız."  
+  
+Asena ayağa kalktı. Elini çenesine koydu. "Sende mi?"  
+  
+"Bir itirazın mı var?"  
+  
+"Evet var! Daha az önce anlattıklarımı duymadın mı? Cadı bana canavarlardan bir ordu vadetti. Höreken'in hükmünü vadetti. Amacımıza daha kolay ulaşabilirdik değil mi?" Ellerini savuruyordu. "Bıktım artık hüküm arayışından. Sana hayalimi anlattığımda, bana ortak olacağını söylediğinde biz böyle konuşmadık! Kahr-ı Amade'leri durdurmamız gerekiyor. Bir şey yapmamız gerekiyor ve sen henüz kurulmamış bir şehrin valiliğinden bahsediyorsun!"  
+  
+"Her şeyin bir sırası var Asena. Sana yardım edeceğimi söyledim, ancak bu bahsettiğin delilik. Eğer deneyimimi dinleyeceksen söylüyorum, bu girişimlerini tek başına yapman imkansız. Senin gibi yüz kişiyle yapmakta imkansız. Bunu en başında konuştuk. Bize bir ordu gerekiyor. Bize Kağan'ın muhtaç olması gerekiyor. Seni önce ordunun gözünde aklamamız, eğer yapamıyorsak kimliğini örtüp yeniden tanıtmalıyız. Bunların hepsini anlatmıştım."  
+  
+"O günün geleceği ne malum?"  
+  
+"Adım adım, elbet bir gün. Destanlar bir günde yazılmıyor. Hikayeyi oturup dinlemesi kolay tabii."  
+  
+"Ondan bahsetmiyorum." Asena lafı ağzında dolandırdı. "Neticede bu yoldan vaz geçmeyeceğini nereden bileyim?"  
+  
+Sedin kaşarını kaldırdı. "Vaz geçmeyeceğimi mi?" Güldü. "Sadece sözüme güvenmek zorundasın. En başından beri söylediğim gibi."  
+  
+Asena derin nefesler alıyordu. İç güdüleri onu uyarıyordu. Cadının teklifini dinlerken içinde duyduğu o ürpertinin aynını seziyordu. "Bana yalan söylüyordu, bunu biliyorum. Cadı bana ordularını vadedip irademi ağacına bağlamamı istiyordu. Çünkü beni hükmü atlına alamıyordu. Kararımı verirsem kuklalarını aşıp onu alt edebileceğimi biliyordu. O yüzünden bir kapan kurdu. İradelerimizi birleştirecektik, ve ikimizde amacımıza ulaşacaktık. O ölüler ordusuna hükmedecek kanlı canlı bir savaşçıya sahip olacaktı. Bende ardından diyarı savunmak için, hayalimdeki isyanı gerçekleştirmek için bu kudreti kullanabilecektim. Akla yatar bir teklif gibi geliyor başta, ancak bu bir kapan olduğu gerçeğini değiştirmiyor. Onun teklifini kabul ettiğim an, Kahr-ı Amade'lerin karşısına çıkmam imkansız olacaktı. O asla buna kalkışmazdı. Tek istediği, Hilesen'in yerini almak ve ebediyete kadar hüküm sürmekti."  
+  
+"Cadın gibi olduğumu mu düşünüyorsun?"  
+  
+Asena gözlerini kıstı. Sonra başını salladı. "Hayır, ancak seni tanımıyorum hala. Herhangi bir şey olabilirsin diye düşünüyorum." Yumruklarını sıktı. "Atalar aşkına! Kimlerdensin, ailen var mı, onu bile bilmiyorum! Düpuzuk'lu olduğunu biliyorum, şivenden ve hareketlerinden orası aşikar. Bu savaş hakkında anlattıkların... ya da cadılar ve Kahr-ı Amade'ler hakkında anlattıkların, bunları nereden biliyorsun? Neden her kanunun istisnası sensin? Neden... içimden bir ses beni sana karşı uyarıyor, o sırlar perdesini aralamam için zorluyor?" Yalvarır gibiydi sesi. "Kimsin sen Sedin?"  
+  
+Sedin ateşe döndü. Ellerini uzatıp ısındı. "Kimse bilmesin." diye fısıldadı. Avucundan kızıl esintiyi saldı. Işıltılar ateşe karışıp yükseldi ve dans eden görüntüler oluşturdular. Alev tatlı tatlı dalgalanırken, bir insan biçimi belirdi en tepesinde kıvılcımdan. Koşuyordu. Zıplıyordu. Sonra bir dalgalanma daha vurdu ve altında dört nala koşan bir at belirdi. Sedin elini çekince görüntü anında dağılıp yok oldu.
+
+"Biri sadece sözüme güven dese... bende güvenmezdim herhalde." Tavandaki aydıntaşlar bir an söner gibi oldu. İçlerinde Sedin'in kıvılcımı yandığından onun yüreğini dinliyorlardı. Sedin doğruca Asena'nın gözlerine baktı. "Bilmen gereken şey şu ki... bunu sana güvenmediğimden saklamıyorum. Bunu... ne olursa olsun saklamam gerek. O yüzden kusuruma bakma."  
+  
+Asena öylece dikildi. "Sana güvenmek istiyorum."  
+  
+Sedin hiçbir şey demedi. Öylece ateşi izledi. Dudaklarıyla oynuyor, düşünceli nefesler alıp veriyordu. Tüm hayatını değiştirebilecek bir kararı gözden geçiriyordu. Onun ruh halini takip eden aydıntaşlar, yaldızlı yaldızlı, karmaşa içinde ışıldıyordu. Ardından gözlerini kapadı. "Anlatacağım." dedi. "Bu uzun bir hikaye. Sen tavuğunu yiyedur istersen."  
+  
+Asena tavuğu kaptığı gibi kadının yanına oturdu. Onu ateşin üstüne yerleştirdiği demire güzelce soktu. Eti çıtırdıyordu.  
+  
+Asena şimdi onun gözlerine bakıyordu. Sedin'in kalbi sıkıştı. Başını eğdi. Yapmak üzere olduğu şeyden ötürü babasından özür diledi. Derin bir nefes aldı. Dudakları aralandı.  
+  
+"Evet, ben Düpuzuk'luyum. Orası ayrı bir beylikken ve henüz Ayazan Kağan'ı orayı beyliğine katmamışken doğmuş ve çocukluğumu geçirmiştim. Ben o beyliğin varisiyim. Babam UUU'da Düpuzuk Kağan'ıydı."  
+  
+***
+
 
 # Valkan ve Aybena
 

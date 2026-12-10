@@ -1,4 +1,9 @@
-
+Renksiz  
+Kevin - Self  
+Melanie - Truth of being  
+Unknown - Truth of heart  
+Wisyde - Truth of other  
+Martin - Truth of beyond
 
 ---
 
